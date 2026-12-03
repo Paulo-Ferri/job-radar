@@ -34,5 +34,11 @@
     "ats": "lever",
     "id": "weloglobal.",
     "first_seen_at": "2026-11-27T10:17:50.257Z"
+  },
+  {
+    "name": "Think Ahead",
+    "ats": "lever",
+    "id": "thinkahead",
+    "first_seen_at": "2026-12-03T10:17:50.948Z"
   }
 ]
