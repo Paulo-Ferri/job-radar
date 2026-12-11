@@ -1,13 +1,166 @@
 {
-  "generated_at": "2026-12-10T10:17:53.055Z",
+  "generated_at": "2026-12-11T10:18:01.237Z",
   "window_hours": 72,
   "stats": {
     "boards_ok": 183,
     "boards_failed": 2,
-    "jobs_seen": 11508,
-    "jobs_in_window": 27
+    "jobs_seen": 11487,
+    "jobs_in_window": 19
   },
   "jobs": [
+    {
+      "id": "himalayas:indra/desarrollador-cells-frontend-remoto-cem-bbva",
+      "source": "himalayas",
+      "company": "Indra",
+      "title": "Desarrollador Cells/Frontend/Remoto - cem/bbva",
+      "url": "https://himalayas.app/companies/indra/jobs/desarrollador-cells-frontend-remoto-cem-bbva",
+      "location": "Peru",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-11T05:35:54.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Temporary",
+      "salary": "4000 - 5500 PEN monthly",
+      "hints": {
+        "years": [],
+        "mentions_react": false,
+        "mentions_typescript": false
+      },
+      "description": "Estamos en la búsqueda de este puesto para que sea nuestro representante frente a una empresa del rubro financiero.\n( 1) Desarrollador Cells/Remoto\n🎯 ¿Qué buscamos en ti?\n\n- Profesional universitario o técnico de Ingeniería de Sistemas, Informática o carreras afines.\n\n- Experiencia de 2 años como Desarrollador Cells.\n\n- Experiencia en Polymer 2, Litelement, Cells.\n\n💡 Beneficios exclusivos\n\n- Horario: Lunes a Viernes de 9:00 am a 6:30 pm\n\n- Modelo de trabajo: Remoto.\n\n- EPS cubierto al 100% en Plan Base\n\n- Udemy acceso total\n\n- Línea de Carrera\n\n- Kit ergonómico para laborar desde casa\n\n¡Anímate y postula con nosotros!\nRequisitos\nEstudios\nTécnico\nValorado\nExperiencia profesional\n2 años\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:stability-ai/senior-full-stack-engineer-visual-research-product",
+      "source": "himalayas",
+      "company": "Stability AI",
+      "title": "Senior Full Stack Engineer, Visual Research Product",
+      "url": "https://himalayas.app/companies/stability-ai/jobs/senior-full-stack-engineer-visual-research-product",
+      "location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador, Greenland, Grenada, Guadeloupe, Guatemala, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Virgin Islands, British, Virgin Islands, U.S.",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-11T03:48:36.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": "136500 - 214500 USD annual",
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "About the Role\nWe are looking for a Senior Full Stack Engineer to build and ship a new AI product for professional creative teams, turning our research models into tools that studios and artists use every day.\nThis role sits at the intersection of engineering, applied AI, and product. Most of your time will go into building the product end to end, from model serving and backend services to media pipelines and the interfaces people use every day. The rest goes to our studio partners: adapting models to their workflows and helping their teams run our tools in their own production environments.\nYou'll be the senior engineer on a small research pod, so you'll work autonomously, challenge requirements when something doesn't add up, and help shape technical decisions with the team. The ideal candidate is a full stack engineer who has shipped production applications, is comfortable working with AI models, and enjoys taking a product from prototype to something people rely on.\nYou'll be building an industry-leading product with strong interest from major film and game studios. You'll have more ownership, freedom, and impact than at a large lab, and you'll work closely with a research team at the frontier of visual AI.\nScope of Work\n\n- Build and own full stack applications around AI models, including APIs, backend services, job processing, and web interfaces for submitting, reviewing, and approving work.\n\n- Design and run scalable pipelines for processing large image and video assets, including GPU orchestration, queuing, storage, and monitoring.\n\n- Take the product from early prototype to launch, contributing to key architecture and deployment decisions.\n\n- Integrate and adapt models from our research team for partner use cases, and evaluate them on quality, controllability, consistency, and reliability.\n\n- Partner with studio teams to integrate our tools into their creative pipelines and production environments, including deployment and CI/CD support.\n\n- Diagnose technical issues across models, APIs, data pipelines, infrastructure, and partner integrations.\n\n- Work with research, product, and design to turn partner needs into technical requirements, and document what you build so others can build on it.\n\nQualifications\n\n- 5+ years of software engineering experience, including full stack applications you built and shipped to production.\n\n- Strong full stack skills across backend services, APIs, and a modern frontend framework such as React and TypeScript.\n\n- Strong programming skills in Python, including experience integrating AI or ML models into production applications.\n\n- Experience turning prototypes and experiments into reliable production systems.\n\n- Familiarity with cloud infrastructure, containers, CI/CD, data pipelines, and model serving.\n\n- Ability to work autonomously, challenge requirements, and balance speed, technical quality, and scalability.\n\n- Strong communication skills and experience working with both technical and non-technical stakeholders.\n\nHighly Desirable\n\n- Experience with image and video processing tools such as FFmpeg or OpenImageIO.\n\n- Experience with professional image and video formats, high bit depth, and color-managed pipelines.\n\n- Experience integrating AI models into creative tools or content-production pipelines, including plugins for professional creative applications such as DaVinci Resolve.\n\n- Experience with PyTorch, model customization, fine-tuning, or model evaluation.\n\n- Experience in professional creative domains such as VFX, games, animation, film and television, or 3D production.\n\n- Experience working directly with external partners or customers, for example in forward deployed or solutions engineering.\n\n- Willingness to travel periodically for partner workshops and strategic engagements.\n\nBenefits & Compensation\n\n- A remote-first company with teammates across multiple countries who bring diverse perspectives, and flexibility built into how we collaborate.\n\n- Health coverage for you and your family. Choose from PPO and HMO plans, including select plans where Stability AI covers 100% of premiums for you and your eligible dependents.\n\n- HSA and FSA accounts to set aside pre-tax dollars for healthcare and other eligible expenses.\n\n- Company-paid life insurance, with the option to add voluntary coverage for yourself, your spouse, and your children.\n\n- Short- and long-term disability coverage, to protect part of your income if illness or injury keeps you from working.\n\n- 401(k) with company match of up to 4%.\n\n- Paid parental leave to support you as your family grows.\n\n- Flexible paid time off, plus paid company holidays.\n\n- The equipment you need to do your best work, provided by Stability AI .\n\nAt Stability AI , we aim to pay fairly and competitively, and we believe you should know what a role pays before you invest time in getting to know us. The annual base salary range for this role is $136,500 – $214,500 USD . It reflects our good-faith expectation for the role as posted and applies to candidates hired within the United States.\nWhere you fall within that range depends on the depth and relevance of your experience, your skills, and how you perform in our interview process. Because great candidates don’t always map neatly to a single level, we may also consider someone for a level above or below the one posted. If we do, the range will be adjusted to match, and we’ll talk it through with you openly.\nBase salary is also just one part of your total compensation. Eligible employees take part in our equity program and receive the benefits described above. We’d rather talk about all of this early than leave you guessing, so your recruiter is happy to walk you through the range, how offers come together, and anything else that matters to you, at any point in the process.\nPrivacy Policy\nTo learn how we collect, use, and protect your information during the hiring process, see our Privacy Policy.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:transvip-spa/desarrollador-full-stack-senior",
+      "source": "himalayas",
+      "company": "Transvip SPA",
+      "title": "Desarrollador Full Stack - Senior",
+      "url": "https://himalayas.app/companies/transvip-spa/jobs/desarrollador-full-stack-senior",
+      "location": "Chile",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-11T03:47:32.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "En TRANSVIP reconocida empresa de transportes de pasajeros y carga con más de 20 años de experiencia en la gestión, administración de flota, sistema de reservas, tráfico e implementación de tecnología en nuestros procesos operativos, nos encontramos en búsqueda de un Desarrollador Full Stack Senior.\nFunciones:\n\n- Diseñar, desarrollar y mantener APIs Node/TypeScript, microservicios Docker y front-end React.\n\n- Refactorizar módulos legacy (AngularJS 2, JS sin tests) aplicando patrones de clean architecture.\n\n- Proponer, adoptar y promover el uso de buenas prácticas de desarrollo dentro del equipo, como documentación de código, tests unitarios e integración (Jest, Playwright), prácticas clean code, etc.\n\n- Participar activamente en code-reviews, proponiendo mejoras y alineando código a los estándares definidos por Líder Técnico.\n\n- Colaborar con Product Owners y UX/UI para convertir requisitos de negocio.\n\nRequisitos:\n\n- 5+ años construyendo aplicaciones Node/TypeScript y React o Angular 2+.\n\n- Mantenimiento o migración de monolitos legacy a microservicios Dockerizados.\n\n- Implementación de pipelines CI/CD (GitLab, GitHub Actions o similares).\n\n- Node.js avanzado con TypeScript.\n\n- React 16+ o Angular 2+ sólido.\n\n- MySQL y MongoDB (queries complejas, optimización).\n\n- Docker, GitLab CI/CD, patrones SOLID y TDD/BDD.\n\nRequisitos\nEstudios\nUniversitaria / I.P. / C.F.T.\nValorado\nExperiencia profesional\n3-4 años\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:indra/desarrollador-frontend-react-js-cem-la-positiva",
+      "source": "himalayas",
+      "company": "Indra",
+      "title": "Desarrollador Frontend/React.js - cem/la positiva",
+      "url": "https://himalayas.app/companies/indra/jobs/desarrollador-frontend-react-js-cem-la-positiva",
+      "location": "Peru",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-10T19:18:26.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Temporary",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "Buscamos profesionales de Desarrollador Frontend para nuestro cliente del sector seguros.\n🔎 ¿Qué buscamos?\n\n- Profesional de Ingeniería de Sistemas, Ingeniería Informática o carreras afines.\n\n- Mínimo de 3 años de experiencia como Desarrollador Frontend con experiencia en React.js.\n\n- Experiencia avanzada con React.js y su ecosistema (Hooks, Context, Redux Toolkit, React Query, Router, etc.).\n\n- Conocimiento y aplicación de Server-Side Rendering (SSR), Static Site Generation (SSG) y Hydration en frameworks modernos (Next.js, Remix, Astro, etc.).\n\n- Aplicación de patrones de diseño (Factory, Singleton, Observer, Module) y patrones de arquitectura (MVC, MVVM, Flux, Clean Architecture).\n\n- Capacidad para definir y mantener arquitecturas frontend escalables, promoviendo separación de responsabilidades y reutilización de componentes.\n\n- Dominio avanzado de JavaScript (ES6+), con comprensión profunda de su ciclo de vida en aplicaciones single-page, closures, scoping, event loop, y polyfilling.\n\n- HTML5 y CSS3 a nivel experto, aplicando semántica, accesibilidad (WCAG, ARIA), y diseño responsivo avanzado.\n\n- Competencia en preprocesadores CSS (Sass, Less) y en la aplicación de metodologías escalables como BEM, SMACSS o arquitectura 7-1.\n\n- Experiencia en testing automatizado de componentes con Jest, React Testing Library, Cypress, y uso de mocks o snapshots.\n\n- Contribuye a la calidad del código mediante revisión de PRs, análisis estático y cumplimiento de estándares de linters y Sonar.\n\n- Capacidad para traducir interfaces complejas en componentes reutilizables y responsivos, incluyendo navegación, paginación, grillas y elementos interactivos.\n\n- Experiencia colaborando con diseñadores en Figma, interpretando componentes, variables, tokens y animaciones para construir interfaces consistentes.\n\n- Aplica principios de UX y realiza A/B testing, métricas de interacción y etiquetado analítico (Google Tag Manager, Segment, etc.).\n\n- Capacidad para cuestionar y mejorar diseños desde un enfoque técnico y de usabilidad, aportando criterio visual y funcional.\n\n- Uso avanzado de Git y control de versiones (branching strategy, rebase, cherry-pick, revert, stash, code review).\n\n- Promueve estándares de desarrollo, revisa código de pares y asesora a perfiles más junior.\n\n- Desarrolla, documenta y mantiene sistemas de diseño escalables basados en componentes reutilizables y tokens de estilo (color, tipografía, espaciado, sombras), asegurando consistencia visual y semántica entre productos. Domina herramientas como Storybook, Figma Tokens, Style Dictionary o Bit, y aplica versionamiento, automatización de builds y pruebas visuales\n\n🚀 ¿Cuáles serán tus principales retos?\n\n- Diseñar e implementar nuevas funcionalidades orientadas al usuario, asegurando una experiencia fluida, accesible y coherente con los lineamientos de UX/UI definidos.\n\n- Desarrollar código frontend limpio, modular y reutilizable, creando componentes, librerías y patrones escalables que faciliten la mantenibilidad del producto.\n\n- Asegurar la viabilidad técnica de los diseños UI/UX, colaborando activamente con los equipos de diseño y producto durante la definición e implementación.\n\n- Optimizar el rendimiento, estabilidad, seguridad y escalabilidad de las aplicaciones, aplicando buenas prácticas de performance y estándares de desarrollo seguro.\n\n- Participar en todo el ciclo de vida del software, incluyendo desarrollo, pruebas, despliegue, monitoreo y soporte postproducción.\n\n- Implementar pruebas unitarias y de interfaz (UI) para validar componentes críticos y garantizar la calidad del código entregado.\n\n- Realizar análisis de causa raíz (RCA) ante incidentes o defectos, asegurando una respuesta oportuna y soluciones definitivas.\n\n- Cumplir y promover los estándares de calidad del CoE, participando en revisiones de código (code reviews) y asegurando que el código nuevo y heredado mantenga la calidad esperada.\n\n- Gestionar procesos de control de versiones, incluyendo merges, resolución de conflictos y aprobación de Pull Requests en repositorios colaborativos.\n\n- Documentar de forma ágil y clara las implementaciones, decisiones técnicas y dependencias asociadas, manteniendo trazabilidad y comprensión del código.\n\nBeneficios:\n\n- Modalidad de trabajo: 100% remoto.\n\n- 🚑 EPS cubierta al 100%.\n\n- 📚 Acceso ilimitado a Udemy.\n\n- 🔖 Descuentos corporativos.\n\n- 📈 Línea de carrera.\n\n- 💆 ♀️ Kit ergonómico para trabajo en casa.\n\n- 🧠 Atención psicológica.\n\n- 🥦 Atención nutricional.\n\nRequisitos\nEstudios\nTécnico\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "wwr:upstart-senior-software-engineer-white-label-platform",
+      "source": "wwr",
+      "company": "Upstart",
+      "title": "Senior Software Engineer, White Label Platform",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Anywhere in the World",
+      "workplace": "remote",
+      "region_hint": "worldwide",
+      "published_at": "2026-12-10T18:32:28.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Full-Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.\n\nWe’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.\n\nIf you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.\n\nThe Team:\n\nThe Capital Marketplace vertical is the fuel that powers Upstart’s AI based lending operations. Spread across multiple dynamic high performance teams; Capital Marketplace is in charge of onboarding and maintaining Capital Marketplace relations with both our Lending Partners and Investors. The White Label Platform team owns the end to end white label offering at Upstart. The team’s mission is to make White Label offering increasingly configuration-driven and reusable, where onboarding new partners becomes more about enabling capabilities than building net-new flows every time. This team is one of the pillars of the Capital Marketplace organization which is a B2B side of the business with direct impact to revenue.\n\nAs the Senior Software Engineer at Upstart, you will contribute to shape up the platform, collaborate with engineers and cross-functional teams such as Product, Pricing, Analytics, Lending Partnerships, and Capital Marketplace on a wide range of projects that grow your skills in full stack development, cloud platforms, and financial systems.\n\nHow you’ll make an impact\n\n- Collaborate with product managers, engineers, and business stakeholders to deliver projects that align with business goals\n\n- Assist in the design, development, and maintenance of self-service tools that enhance the investor experience\n\n- Work with business stakeholders to identify opportunities for process optimization and build solutions that improve business workflows\n\n- Develop scalable, reliable systems that meet the needs of both internal users and external investors\n\n- Ensure security, performance, and availability of our critical platforms\n\n- Participate in code reviews, testing, and the deployment of high-quality code\n\nMinimum Qualifications\n\n- 5+ years of experience in software development, with a strong focus on full-stack development, distributed systems, and APIs\n\n- Design, build, and maintain scalable APIs, services, and UIs that enable partners to access performance data, operational workflows, and program controls.\n\n- Experience with some or many of the following: Ruby on Rails, Kotlin, PostgreSQL, React, Next.js, Vercel, Python\n\n- Experience with cloud platforms (AWS, GCP, Azure) and deploying applications in a cloud native environment\n\n- Experience with microservices architecture and real-time data processing pipelines (Kafka, Spark, or similar)\n\n- Familiarity with database technologies such as SQL and data warehousing solutions\n\n- Good communication and teamwork skills, with the ability to work effectively with cross-functional teams\n\nPreferred Qualifications\n\n- Experience with building robust platform\n\n- Experience in capital markets, financial services, or a related industry, with a strong understanding of market structures and regulations\n\n- Prior experience or demonstrated enthusiasm for working on internal tools\n\n- History of thriving in a variety of work environments: both collaborative and self-directed; remote and in-person\n\n- Experience with Ruby on Rails, Kotlin, or React\n\nPosition location This role is available in the following locations: Remote\n\nTravel requirements As a digital first company, the majority of your work can be accomplished remotely. The majority of our employees can live and work anywhere in the U.S but are encouraged to to still spend high quality time in-person collaborating via regular onsites. The in-person sessions’ cadence varies depending on the team and role; most teams meet once or twice per quarter for 2-4 consecutive days at a time.\n\n#LI-REMOTE\n\n#LI-Associate\n\n#LI-MidSenior\n\nAt Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n\nIn addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).\n\nUnited States | Remote - Anticipated Base Salary Range\n$166,900 — $230,900 USD\n\nWhat you'll love\n\nAt Upst"
+    },
+    {
+      "id": "himalayas:soho/desarrollador-fullstack-sr",
+      "source": "himalayas",
+      "company": "SOHO",
+      "title": "Desarrollador Fullstack Sr",
+      "url": "https://himalayas.app/companies/soho/jobs/desarrollador-fullstack-sr",
+      "location": "Chile",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-10T13:25:10.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Somos SOHO , una compañía con más de 30 años de trayectoria, experta en diseño, innovación y desarrollo de experiencias digitales. Nos apasiona crear experiencias memorables centradas en el cliente, buscando impactar positivamente en negocios, organizaciones y sociedad.\nEn esta oportunidad nos encontramos en búsqueda de un/a Desarrollador/a Full Stack Senior (Node.js / AWS).\nPrincipales Responsabilidades\n\n- Diseñar y desarrollar soluciones end-to-end con Node.js y TypeScript para productos digitales de alto tráfico.\n\n- Construir y mantener APIs REST y microservicios serverless sobre AWS (Lambda, API Gateway, DynamoDB).\n\n- Desarrollar interfaces de usuario performantes y mantenibles en React o Angular.\n\n- Configurar y mejorar pipelines de CI/CD que aseguren despliegues confiables.\n\n- Monitorear aplicaciones en producción y resolver incidentes con foco en estabilidad.\n\n- Participar en code reviews y aportar a la calidad técnica del equipo.\n\n- Colaborar con equipos de producto, diseño y QA dentro de una célula ágil.\n\nRequisitos:\n\n- 5+ años de experiencia en desarrollo de software.\n\n- Node.js con TypeScript en producción (3+ años).\n\n- React o Angular (experiencia reciente).\n\n- AWS: Lambda, API Gateway, DynamoDB, S3, CloudWatch.\n\n- APIs REST y arquitectura de microservicios.\n\n- CI/CD (GitHub Actions o similar) y Git.\n\n- Experiencia trabajando con Scrum o Kanban.\n\nDeseables:\n\n- NestJS.\n\n- PostgreSQL / RDS.\n\n- Docker e infraestructura como código (Serverless Framework, CDK o Terraform).\n\n- Testing con Jest o Jasmine.\n\n- Uso de herramientas de desarrollo asistido por IA (Copilot, Cursor, Claude).\n\n- Experiencia en retail o e-commerce.\n\n¿Qué podemos ofrecerte?\nQueremos que vivas una experiencia única, por eso te proponemos:\n\n- Integrar un equipo multidisciplinario de alta calidad humana.\n\n- Expandir tu desarrollo profesional mediante formación, coaching y mentoring.\n\n- Promover el equilibrio entre vida personal y laboral.\n\n- Ser parte de una empresa reconocida regionalmente con presencia global.\n\n- Trabajar en una cultura multicultural que promueve inclusión y diversidad.\n\nPromovemos nuestros valores día a día, lo que hace que nuestra cultura organizacional se viva a piel. ¡Queremos que seas parte de nuestro equipo y construyamos juntos tu camino profesional!\n¡Te esperamos!\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:phdata/senior-full-stack-web-developer",
+      "source": "himalayas",
+      "company": "phData",
+      "title": "Senior Full Stack Web Developer",
+      "url": "https://himalayas.app/companies/phdata/jobs/senior-full-stack-web-developer",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-10T07:32:38.000Z",
+      "first_seen_at": "2026-12-11T10:18:01.237Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Join phData , a remote-first data and AI consultancy company with employees across the United States, Latin America, and India. We partner with industry leaders, including Snowflake, AWS, Anthropic, Glean, and dbt, to solve the complex data and AI challenges that slow large enterprises.\n\nWe're growing fast, and we give our people real ownership over their work. We hire top performers and trust them to deliver results.\n\nWhy phData ?\n\n- Snowflake Implementation Partner of the Year — 7 consecutive years, and 2026 Snowflake AI Partner of the Year\n\n- AWS Premier Tier Services Partner — the highest tier of recognition in the AWS Partner Network\n\n- 2025 Fivetran Partner of the Year (4th consecutive year)\n\n- 2025 dbt Labs Partner of the Year (3x winner) with Visionary partner status\n\n- 2026 KNIME Customer Excellence Partner of the Year\n\n- Preferred Partner in the Anthropic Claude Partner Network\n\n- #1 Partner in Snowflake Advanced Certifications\n\n- 600+ Expert Cloud Certifications (Sigma, AWS, Azure, Dataiku, and more)\n\n- Recognized as an award-winning workplace in the US, India and LATAM\n\nAbout the Role\nphData 's website is where a prospect decides whether we're worth a call. If it's slow, broken, or invisible to search, that decision gets made against us before anyone on our team knows it happened. You'll own both sides of it: the front end people see, the back end that carries every form fill into the CRM, and the technical SEO that decides whether anyone finds the site at all. The platform (WordPress, Optimizely, Framer, or a headless stack) is still being finalized, so you'll help shape the answer instead of inheriting one. Timelines are tight, your stakeholders are in Marketing, Design, and Content, and they're counting on you to tell them what's possible before promises are made.\nAbout You\nYou are a developer who treats a marketing deadline as a real engineering constraint. The traits below aren't aspirational; they describe who you already are:\n\n- You've told a stakeholder that the design they love will cost them a page speed score, and you stayed in the conversation until they made that decision.\n\n- You would rather own a site that quietly works than a launch that gets applauded and breaks on Tuesday.\n\n- Production ownership: A broken form is a lost lead. You find out before Marketing does, and you don't wait for a ticket to start fixing it.\n\n- Written clarity: Your team works in US hours and you may not. Your status updates leave no one guessing, and you raise the problem on day two, not day nine.\n\n- Fast ramp: You can walk into a CMS you've never touched and be useful by the end of the first sprint. Platform loyalty is a liability to you, not an identity.\n\nIf none of that landed, this probably isn't your role, and that's fine. If more than a couple did, keep reading.\nWhat You'll Own\n\n- Design, build, test, and deploy responsive, cross-browser front-end interfaces from mockups and wireframes.\n\n- Build and maintain the back-end services, APIs, and integrations (forms, CRM and marketing automation, analytics, personalization) behind our marketing and web experiences.\n\n- Own the technical implementation and ongoing maintenance of phData 's website(s) on the CMS/platform.\n\n- Scope, estimate, and deliver landing pages, campaign microsites, and site enhancements on tight timelines, in partnership with Content, Design, and Brand.\n\n- Own technical SEO: site speed and Core Web Vitals, semantic markup, structured data and schema markup, canonicalization, XML sitemaps, robots.txt, redirects, crawlability, and indexation health.\n\n- Diagnose and resolve technical SEO issues surfaced in audits (broken links, duplicate content, missing metadata, slow pages) and turn SEO tooling recommendations into code.\n\n- Monitor performance, uptime, and security. Resolve bugs, regressions, and production incidents.\n\n- Integrate third-party tools and APIs: analytics platforms, marketing automation, CRM, chat, and personalization engines.\n\n- Document technical decisions, code, and processes so the next person can pick them up.\n\n- Keep a distributed marketing team informed with clear status updates and proactive communication across time zones.\n\nThe Table Stakes\nSkills and experience get you in the room. The traits above are what get you the job.\n\n- 5+ years of professional experience as a full stack web developer, with demonstrated ownership of both front-end and back-end work.\n\n- Experience supporting a B2B marketing or content organization (nice to have).\n\n- Front end: HTML5, CSS3/SASS, JavaScript/TypeScript, and at least one modern framework (React, Vue, or similar).\n\n- Back end: at least one server-side language/framework (Node.js, PHP, Python, or .NET) and RESTful/GraphQL API development.\n\n- Hands-on experience with at least one major CMS or web platform (WordPress, Optimizely, Framer, Webflow, or a comparable headless/composable stack).\n\n- Responsive design, cross-browser compatibility, and web accessibility standards.\n\n- Technical SEO: Core Web Vitals, structured data (schema.org/JSON-LD), canonical tags, XML sitemaps, robots.txt, 301/302 redirect strategy, crawl budget, and indexation troubleshooting. Experience with SEO auditing and monitoring tools, and turning findings into code-level fixes.\n\n- Git-based version control and collaborative development workflows.\n\n- Third-party API and marketing/analytics integrations (for example Claude, GA4, HubSpot, Marketo, Salesforce).\n\n- Nice to have: Figma and translating design systems into code, cloud hosting/CDN platforms, and a basic understanding of AI-assisted development tooling.\n\n- Strong written and verbal English for close collaboration with a US-based marketing team.\n\n- Remote / nearshore, with overlapping hours for daily collaboration with US stakeholders.\n\nBenefits at phData\n\nLATAM\n\n- Remote-First Work Environment\n\n- Casual, award-winning small-business work environment\n\n- Collaborative culture that prizes autonomy, creativity, and transparency\n\n- Competi"
+    },
     {
       "id": "greenhouse:gympass:8939321002",
       "source": "greenhouse",
@@ -274,331 +427,6 @@
         "mentions_typescript": true
       },
       "description": "Estamos en búsqueda de un profesional Senior para ocupar el puesto de Desarrollador FullStack. Como Desarrollador FullStack, tu misión será llevar a cabo el desarrollo y mantenimiento de aplicaciones web, manejando tanto el frontend como el backend del proceso.\nEl candidato ideal es una persona apasionada por la tecnología y con experiencia demostrada en proyectos de desarrollo web.\nTrabajarás de forma remota en un ambiente dinámico, colaborativo y orientado a resultados.\nSi buscas un desafío en el área de desarrollo web, esta es tu oportunidad para formar parte de un equipo apasionado por la tecnología y la innovación. ¡Únete a nuestro equipo y sé parte de la transformación digital que ofrecemos a empresas de todos los tamaños!\nRequisitos\nExperiencia Técnica\n\n- Experiencia sólida en arquitecturas basadas en microservicios .\n\n- Diseño, desarrollo y mantenimiento de servicios escalables y desacoplados.\n\n- Implementación de buenas prácticas de desarrollo (clean code, SOLID).\n\n- Manejo de versionamiento de código y flujos de trabajo colaborativos (Git).\n\nCloud y AWS\n\n- Uso y configuración de servicios AWS , tales como: (API Gateway, AWS Lambda, Amazon S3, DynamoDB, Cognito.\n\n- Infraestructura como código CloudFormation / Serverless Framework .\n\n· Experiencia en despliegues serverless.\n\n- Monitoreo, logging y troubleshooting en entornos cloud.\n\n- Seguridad básica de servicios y APIs en AWS (roles, policies, autenticación).\n\nCI/CD y DevOps\n\n- Conocimientos en CI/CD para despliegue continuo.\n\n- Conocimientos de contenedores Docker .\n\n- Despliegue en entornos cloud (dev, QA, producción).\n\n- Soporte y resolución de incidentes post-despliegue.\n\nFrontend y Arquitectura Web\n\n- Desarrollo frontend con React.js .\n\n- Conocimientos en microfrontends y Module Federation .\n\n- Integración frontend–backend mediante APIs REST.\n\nLenguajes y Frameworks\n\n-\nJavaScript / TypeScript (nivel avanzado).\n\n-\nReact.js para aplicaciones web modernas.\n\n-\nJava con Spring Boot para servicios backend.\n\n- Desarrollo de servicios RESTful con Spring Boot.\n\nHabilidades Blandas\n\n- Comunicación clara con perfiles técnicos y funcionales.\n\n- Pensamiento analítico y resolución de problemas.\n\n· Proactividad y autonomía.\n\n- Orientación a resultados y cumplimiento de objetivos.\n\n- Capacidad de adaptación a entornos dinámicos.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:gi-group-holding/desarrollador-fullstack",
-      "source": "himalayas",
-      "company": "Gi Group Holding",
-      "title": "Desarrollador Fullstack",
-      "url": "https://himalayas.app/companies/gi-group-holding/jobs/desarrollador-fullstack",
-      "location": "Mexico",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-08T10:04:12.000Z",
-      "first_seen_at": "2026-12-08T10:17:52.783Z",
-      "date_confidence": "feed",
-      "employment_type": "Temporary",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": false
-      },
-      "description": "Hard Skills:\n\n- Licenciatura en Ciencias en Ingeniería Eléctrica o Ciencias de la Computación.\n\n- Mínimo 2 a 4 años de experiencia en desarrollo.\n\n- +2 años desarrollando APIs, Servicios Web o Microservicios (REST / SOAP) en Python / PHP.\n\n- +2 años desarrollando FrontEnd en React.\n\n- +2 años Uso e implementación de Framework base PHP.\n\n- Laravel - Symfony - Yii 2 - CakePHP - CodeIgniter - Zend Framework -Phalcon - Slim Framework - FuelPHP - PHPPixie - Wrapping up.\n\n- Uso metodologías para el desarrollo de código seguro modelo OWASP.\n\n- Manejo de base de datos: POSTGRESQL - MySQL.\n\n- Infraestructura: Docker, Docker Compose, Coolify.\n\n- Versionado: GIT / SVN / Team Fundation\n\n Organización: Atlassian / GitHub\n Pruebas unitarias: Symfony / pytest / Django / Vitest / Mock Service Worker\n Documentación: Swagger / Archi / Drawio / Ofimática\n🤖 Responsabilidades:\n\n- Desarrollo de interfaces para proyectos digitales.\n\n- Optimización y adecuación de interfaces para proyectos digitales.\n\n- Conceptualización y definición de los flujos de navegación para proyectos digitales (Web / Escritorio / Móvil).\n\n- Brindar herramientas de apoyo (Presentaciones, diagramas, flujos, etc.…) al área de desarrollo para clarifica, especificar o\n\n- demostrar funcionamientos o definiciones a las áreas involucradas para proyectos.\n\n- Participación en células de trabajo ágil, con el fin de dar solución a las necesidades de producto, utilizando los marcos de referencia, metodologías y artefactos de colaboración.\n\na. Descubrimiento de historias de usuario.\nb. Diseño de pruebas de usabilidad.\nc. Garantizar calidad de diseño en las aplicaciones.\nd. Colaborar con el equipo de desarrolladores.\ne. Proponer mejoras a las aplicaciones.\nf. Saber recibir retroalimentación y ajustar los prototipos de acuerdo con ella.\n\n- Generar, mantener y promover la funcionalidad; así como la calidad de los flujos y del funcionamiento de los aplicativos a desarrollar.\n\n- Elaboración de análisis cualitativos y cuantitativos de productos, usuarios, componentes y herramientas que brinden directrices elementales para los proyectos.\n\n- Manejo y organización de grupos de trabajo utilizando herramientas que brinden un valor agregado al entorno de desarrollo y proyectos en curso.\n\n- Promover el conocimiento de modelos y mejores prácticas para el desarrollo.\n\n- Mantener y reforzar la seguridad de los aplicativos que conforman parte del ecosistema tecnológico.\n\nEspecificaciones del puesto:\n\n- Modalidad 100% remota.\n\n- Esquema de contratación nomina + prestaciones de ley.\n\n- Duración de proyecto 3 a 6 meses.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:auten-energy-ltda/desenvolvedor-a-full-stack-pleno-senior",
-      "source": "himalayas",
-      "company": "AUTEN ENERGY LTDA",
-      "title": "Desenvolvedor(a) Full Stack Pleno/Sênior",
-      "url": "https://himalayas.app/companies/auten-energy-ltda/jobs/desenvolvedor-a-full-stack-pleno-senior",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-07T21:53:12.000Z",
-      "first_seen_at": "2026-12-08T10:17:52.783Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [
-          1,
-          4
-        ],
-        "mentions_react": false,
-        "mentions_typescript": true
-      },
-      "description": "A Auten Energy nasceu com o propósito de revolucionar o consumo de energia renovável, garantindo que residências e empresas tenham acesso a uma energia mais barata e limpa, de forma simples, prática e sem burocracia.\nNós conectamos as mais diversas usinas nos estados de SC e RS diretamente ao consumidor final, gerando descontos automáticos na fatura da distribuidora local.\nEstamos em busca de um Desenvolvedor(a) Full Stack Pleno/Sênior (PJ) para atuar diretamente na plataforma core da empresa , responsável pela gestão de cobranças e pagamentos de usinas. Também irá atuar na integração entre sistemas da empresa.\nBuscamos alguém autônomo, autodidata e com pensamento sistêmico , capaz de compreender as demandas de\nnegócio e construir as melhores soluções técnicas de forma independente.\nEssa pessoa será a referência técnica da empresa , com envolvimento direto com todos os stakeholders (comercial, CS, produto, operação e financeiro) e reportará diretamente ao CEO .\nO desafio envolve integrar sistemas utilizados e manter, evoluir e otimizar um sistema já robusto e que é crítico para a operação da empresa.\nResponsabilidades:\n● Manter e evoluir a plataforma central de billing e integração (Asaas, Way2 e outros sistemas).\n● Desenvolver e otimizar APIs RESTful em Node.js e NestJS .\n● Criar e manter interfaces Angular para acompanhamento e gestão de processos.\n● Garantir performance, segurança e estabilidade do sistema core.\n● Propor melhorias de arquitetura e fluxo de dados , com foco em eficiência.\n● Interagir diretamente com stakeholders internos , traduzindo necessidades de negócio em soluções técnicas.\n● Atuar na integração entre sistemas da empresa.\n● Ser o ponto de referência técnica e apoio estratégico nas decisões de produto.\nRequisitos:\n● Mínimo de 4 anos de experiência comprovada com Node.js.\n● Domínio sólido de TypeScript .\n● Experiência com PostgreSQL (queries complexas, índices e otimização).\n● Conhecimento em Angular e Docker .\n● Capacidade comprovada de trabalhar com autonomia e entregar soluções ponta a ponta .\n● Habilidade de comunicação para interagir com áreas não técnicas.\nDiferenciais:\n● Experiência com NestJS .\n● Experiência com integrações (Pipedrive, Asaas, Pagar.me, Iugu, Plataformas de assinaturas, etc) .\n● Experiência com integrações energéticas (Way2 ou similares) .\n● Conhecimento em AWS / Serverless / CI/CD pipelines .\n● Histórico em sistemas críticos e de alto volume transacional .\nO que oferecemos:\n● Wellhub (antigo Gympass).\n● Guia da Alma (terapias online gratuitas 2x ao mês).\n● Day-off no mês do aniversário\n● Presente de aniversário\n● Recesso coletivo de final de ano\n● Recesso remunerado de duas semanas após 1 ano de contrato.\nBenefícios\n\n- Plataforma Guia da Alma (terapias 2x/mês)\n\n- Wellhub\n\n- Day-off no mês de aniversário\n\n- Presente de aniversário\n\n- Recesso coletivo de final de ano\n\n- Recesso após 1 ano de contrato\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:aevium/desenvolvedor-a-fullstack-senior",
-      "source": "himalayas",
-      "company": "AEVIUM",
-      "title": "Desenvolvedor (a) Fullstack Sênior",
-      "url": "https://himalayas.app/companies/aevium/jobs/desenvolvedor-a-fullstack-senior",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-07T20:32:51.000Z",
-      "first_seen_at": "2026-12-08T10:17:52.783Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "A Aevium é uma consultoria de tecnologia criada por CTOs que acreditam que tecnologia deve ser uma alavanca real para o crescimento dos negócios. Atuamos conectando estratégia, inovação e execução para ajudar empresas a transformar desafios complexos em resultados concretos.\nValorizamos pessoas que unem profundidade técnica, visão de negócio e senso de responsabilidade. Acreditamos que grandes resultados são construídos por profissionais que colaboram, aprendem continuamente e buscam gerar impacto em tudo o que fazem.\nMais do que desenvolver soluções tecnológicas, ajudamos nossos clientes a transformar tecnologia e inteligência artificial em vantagem competitiva, eficiência e crescimento sustentável.\nSe você procura um ambiente que valoriza autonomia, aprendizado e excelência técnica, queremos conhecer você!\nConfira as principais responsabilidades da vaga:\n\n- Desenvolver, evoluir e manter aplicações web escaláveis e performáticas\n\n- Criar, documentar e manter APIs REST utilizando .NET\n\n- Desenvolver interfaces modernas e responsivas com React e TypeScript\n\n- Participar de definições de arquitetura e desenho de soluções\n\n- Garantir a qualidade do código por meio de testes, code reviews e boas práticas de desenvolvimento\n\n- Atuar na identificação e resolução de problemas técnicos complexos\n\n- Colaborar com times multidisciplinares em um ambiente ágil\n\n- Apoiar tecnicamente desenvolvedores(as) menos experientes, compartilhando conhecimento e promovendo a melhoria contínua\n\nRequisitos\nConhecimentos obrigatórios:\n\n- Experiência sólida como desenvolvedor(a) Fullstack Sênior\n\n- Back-end: C#, .NET / .NET Core, ASP.NET Web API\n\n- Criação e manutenção de APIs REST\n\n- Entity Framework Core e SQL Server\n\n- Boas práticas: SOLID, Clean Architecture, Design Patterns\n\n- Autenticação/autorização (JWT, OAuth)\n\n- Front-end: React.js com TypeScript\n\n- Hooks, gerenciamento de estado (Context, Redux ou similar)\n\n- HTML, CSS, layouts responsivos\n\n- Testes unitários e de integração\n\n- Metodologias ágeis (Scrum/Kanban)\n\n- Experiência com Docker e cloud (Azure/AWS/GCP)\n\n- Capacidade de atuar com autonomia e apoiar tecnicamente o time\n\nBenefícios\nBenefícios que apoiam seu bem-estar e qualidade de vida:\n\n- 20 dias de ausência programada e remunerada por ano, para você descansar, viajar ou aproveitar momentos importantes com tranquilidade\n\n- TotalPass, com acesso a academias, nutricionistas e psicólogos para cuidar da sua saúde física, mental e do seu bem-estar\n\nAcreditamos que profissionais de alta performance também precisam de equilíbrio para evoluir de forma sustentável.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:omelete-company/desenvolvedor-fullstack-pleno",
-      "source": "himalayas",
-      "company": "Omelete Company",
-      "title": "Desenvolvedor Fullstack Pleno",
-      "url": "https://himalayas.app/companies/omelete-company/jobs/desenvolvedor-fullstack-pleno",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-07T10:21:37.000Z",
-      "first_seen_at": "2026-12-08T10:17:52.783Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Como parte do nosso time de tecnologia, você vai colocar a mão na massa no desenvolvimento e evolução dos nossos sites e sistemas, com autonomia para propor soluções e impactar diretamente a experiência de milhões de usuários da Omelete Company .\n\n- Desenvolver novas funcionalidades e evoluir as já existentes, sempre com foco em qualidade de código e compromisso com prazos\n\n- Participar ativamente dos briefings de novos produtos e funcionalidades, contribuindo com sua visão técnica desde o início\n\n- Identificar, analisar e corrigir bugs, garantindo estabilidade e performance\n\n- Realizar deploys em ambientes de staging e produção com segurança\n\n- Praticar refactoring, otimização de código e testes como parte do dia a dia\n\n- Fazer code review, colaborando com o time para elevar o padrão de qualidade coletivo\n\n- Documentar funcionalidades, facilitando a manutenção e o conhecimento compartilhado\n\n- Estimar horas e apoiar a análise técnica de projetos especiais\n\n- Monitorar proativamente os sistemas, garantindo alta disponibilidade\n\n🚀 O que buscamos em você\n\n- Capacidade de agir rapidamente para recuperar serviços em caso de incidentes, minimizando impacto\n\n- Curiosidade genuína por tecnologia: você estuda, testa e aplica novas ferramentas e tendências\n\n- Espírito colaborativo, gosta de compartilhar conhecimento e boas práticas, elevando o nível técnico do time\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:xtent-group/desenvolvedor-a-frontend-next-js",
-      "source": "himalayas",
-      "company": "XTENT Group",
-      "title": "Desenvolvedor(a) Frontend (Next.js)",
-      "url": "https://himalayas.app/companies/xtent-group/jobs/desenvolvedor-a-frontend-next-js",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-07T02:44:40.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Sobre a vaga\n\nBuscamos um(a) Desenvolvedor(a) Frontend para desenvolver interfaces modernas e performáticas em Next.js, consumindo APIs e garantindo uma experiência fluida do usuário.\n\nResponsabilidades\n\n- Desenvolver interfaces web com Next.js\n\n- Criar componentes reutilizáveis e manter padrões de UI\n\n- Integrar o frontend com APIs REST do backend\n\n- Implementar formulários, validações e fluxos de CRUD\n\n- Garantir performance e responsividade\n\n- Corrigir bugs e evoluir telas existentes\n\n- Trabalhar junto ao time backend para alinhar contratos de API\n\nRequisitos\n\n- Experiência sólida com Next.js\n\n- Experiência com consumo de APIs REST\n\n- Experiência com telas e fluxos de CRUD\n\n- Organização de código, componentização e boas práticas\n\n- Conhecimento de Git\n\nDiferenciais\n\n- Noções de backend (Quarkus/Java) para facilitar integrações\n\n- Docker (rodar ambiente local, compose)\n\n- Noções de Kubernetes\n\n- Python básico (e/ou contato com YOLO)\n\nBenefícios\n\n- Assistência médica\n\n- Assistência odontológica\n\n- Clube de descontos\n\n- Seguro de vida\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:software-mind/iso-senior-front-end-software-engineer-with-ai-experience-react-5075539781",
-      "source": "himalayas",
-      "company": "Software Mind",
-      "title": "[ISO] Senior Front-end Software Engineer with AI experience (React)",
-      "url": "https://himalayas.app/companies/software-mind/jobs/iso-senior-front-end-software-engineer-with-ai-experience-react-5075539781",
-      "location": "Moldova",
-      "workplace": "remote",
-      "region_hint": "worldwide",
-      "published_at": "2026-12-07T00:54:26.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [
-          5
-        ],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "Project – the aim you’ll have\n\nThis project focuses on developing solutions that support global organisations in protecting their workforce and ensuring business continuity. It aims to strengthen health, safety, and risk-management capabilities by leveraging modern technology, real-time insights, and preventive strategies. The team works on building reliable, secure, and scalable systems that help companies maintain operational resilience and respond effectively to critical events.\nExpectations – the experience you need\n\n- 5+ years of professional experience as a Front-end Software Engineer;\n\n- Expert-level React and TypeScript development;\n\n- Enterprise UI framework expertise (Radix UI, shadcn/ui, or similar);\n\n- Design system implementation and component library development;\n\n- Responsive and mobile-first design (cross-device layouts and adaptive interfaces);\n\n- Modern CSS architecture (CSS-in-JS, Tailwind, styled-components, etc.);\n\n- Strong visual design sense and UI/UX principles;\n\n- API integration with .NET backend services (REST);\n\n- Understanding of .NET API patterns and data contracts;\n\n- AWS frontend infrastructure knowledge (CloudFront, S3, Amplify)\n\n- Practical experience working with AI technologies and integrating AI capabilities into software solutions.\n\nImportant Skills:\n\n- Accessibility standards (WCAG compliance, semantic HTML, ARIA);\n\n- Modern frontend architecture patterns and state management (Zustand, Jotai, Context API, or similar);\n\n- Performance optimization and bundle management (Webpack, Vite);\n\n- Familiarity with animation and micro-interaction libraries when needed (Motion, GSAP, or similar);\n\n- Real-time data handling and WebSocket integration;\n\n- Frontend testing frameworks (Vitest, React Testing Library, Playwright);\n\n- Git workflow and CI/CD pipelines for frontend deployments;\n\n- Understanding of design tools and workflows (Figma collaboration);\n\n- Familiarity with AI/LLM feature integration from a frontend perspective;\n\n- Experience with enterprise content management systems (Strapi, Sitecore);\n\nAdditional skills – the edge you have\n\n- Ability to make an application look professional without dedicated design resources;\n\n- Strong attention to detail in UI implementation and visual polish;\n\n- Ability to translate design concepts into production-ready React components;\n\n- Excellent communication with both technical and non-technical stakeholders.\n\nWhat we offer:\n\n- Flexible and remote cooperation options\n\n- International projects with leading global clients\n\n- Travels related to international projects\n\n- Non-corporate atmosphere\n\n- Access* to language classes\n\n- Access* to knowledge-sharing initiatives\n\n- Access* to private healthcare and life insurance\n\n- Access* to multisport card\n\n*The availability and terms of individual benefits may vary depending on the chosen form of cooperation.\nSoftware Mind develops solutions that make an impact for companies around the globe. Tech giants & unicorns, transformative projects, emerging technologies and limitless opportunities – these are a few words that describe an average day for us. Building cross-functional engineering teams that take ownership and crave more means we’re always on the lookout for talented people who bring passion and creativity to every project. Our culture embraces openness, acts with respect, shows grit & guts and combines cooperation with enjoyment.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:accenture/desarrollador-frontend",
-      "source": "himalayas",
-      "company": "Accenture",
-      "title": "Desarrollador Frontend",
-      "url": "https://himalayas.app/companies/accenture/jobs/desarrollador-frontend",
-      "location": "Colombia",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-06T22:46:45.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": true
-      },
-      "description": "Accenture es una compañía global líder en servicios profesionales con una amplia gama de soluciones en estrategia y consultoría, tecnología, operaciones y capacidades digitales, brindando un servicio integral a nuestros clientes para que alcancen su máximo rendimiento.\n\nEn nuestro equipo de #Tecnología , trabajamos con nuestros clientes acompañándolos a afrontar los múltiples desafíos de la transformación digital. Ayudamos a aprovechar el poder de las tecnologías digitales para ser más efectivas, innovadoras y disruptivas.\n\nActualmente nos encontramos en la búsqueda de Desarrolladores Frontend.\n\nRequerimientos del puesto:✅\n\n-\n+2 años de experiencia en desarrollo Frontend.\n\n- Conocimiento sólido de JavaScript, Typescript, Java.\n\n- Experiencia en Frameworks como Angular, Nx, Ionic, Cordova, Flutter.\n\n- Experiencia en Marco de pruebas unitarias como Jest.\n\n- Conocimiento avanzado de CSS (grid y flexbox) y (Sass o Less).\n\n- Manejo de herramientas como Xcode, Android Studio, Jenkins, Azure, Jira entre otras..\n\n¡Enfocamos nuestra búsqueda en profesionales flexibles, proactivos, orientados a trabajar en equipo, con ganas de aprender y un espíritu innovador!\n\nEn Accenture , estamos convencidos de que la diversidad es la fuente más importante de innovación y competitividad para las organizaciones y las economías que la promueven.\n\nTodas las decisiones de Accenture se tomarán sin discriminar por motivos de raza, religión, color, sexo, edad, discapacidad, nacionalidad, orientación sexual, identidad o expresión de género, ni por ninguna otra razón cubierta por la legislación local.\n\nRequisitos\n\nEstudios\n\nUniversidad / Carrera tecnológica\n\nHabilidades\n\nAngular\n\nJavaScript\n\nHTML\n\nAWS\n\nValorado\nExperiencia profesional\n2 años\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:premiersoft/desenvolvedor-react-senior-remoto",
-      "source": "himalayas",
-      "company": "Premiersoft",
-      "title": "Desenvolvedor React Sênior | Remoto",
-      "url": "https://himalayas.app/companies/premiersoft/jobs/desenvolvedor-react-senior-remoto",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T16:41:28.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "Na Premiersoft , transformamos desafios em soluções reais!\nCom mais de uma década de atuação em desenvolvimento, somos movidos por um propósito claro: criar experiências tecnológicas que impulsionam negócios e aceleram a transformação dos nossos clientes.\nNosso time, formado por mais de 200 #Heroes , une excelência técnica ao nosso DNA: Team Player, Growth Driven e Problem Solver . Somos movidos por desafios, guiados pela inovação e comprometidos com a entrega de soluções de alto impacto , todos os dias.\nSobre a oportunidade:\nVocê fará parte de um projeto estratégico em uma empresa brasileira de grande porte do setor agroindustrial, contribuindo para a construção de uma plataforma corporativa de dados.\nA iniciativa envolve o desenvolvimento de um portal proprietário de BI, criado para centralizar o acesso a dashboards e dados analíticos com governança, segurança e padronização. Como parte do time de frontend, você atuará na evolução da camada de experiência da plataforma, ajudando a tornar o consumo de dados mais eficiente, intuitivo e performático.\nSeu trabalho terá impacto direto na usabilidade do produto, na integração com serviços analíticos e na evolução contínua de uma solução utilizada em um contexto corporativo de alta relevância para o negócio.\nVocê será responsável por:\n\n- Desenvolver e evoluir interfaces com React.js e TypeScript;\n\n- Construir componentes reutilizáveis e escaláveis;\n\n- Atuar na evolução da experiência do usuário (UX);\n\n- Integrar com APIs REST e serviços corporativos;\n\n- Garantir performance, responsividade e qualidade da aplicação;\n\n- Contribuir com a arquitetura frontend e boas práticas (Clean Code/Architecture);\n\n- Atuar em conjunto com times de backend, dados e negócio.\n\nO que você precisa ter:\n\n- Experiência sólida com React.js e TypeScript;\n\n- Domínio de integração com APIs REST;\n\n- Conhecimento em boas práticas de arquitetura frontend (Clean Code / Clean Architecture);\n\n- Experiência com Git Flow (versionamento, branches e resolução de conflitos);\n\n- Vivência com testes e qualidade de código;\n\n- Conhecimento em bancos de dados (MongoDB, Oracle, Redis);\n\n- Familiaridade com Docker e SonarQube.\n\nSerá um diferencial se você tiver:\n\n- Experiência com plataformas de dados/BI ou produtos orientados a analytics;\n\n- Vivência em produtos enterprise e ambientes de alta escala;\n\n- Experiência com UX para sistemas corporativos;\n\n- Integração com Tableau ou Power BI;\n\n- Atuação em contextos de dados, supply chain ou agroindústria.\n\n📍 Contratação Remota.\n🔵 O que oferecemos:\n\n- Ambiente colaborativo , com troca constante de conhecimento ;\n\n- Cultura aberta à inovação, ideias e protagonismo ;\n\n- Uso de tecnologias atuais e boas práticas de mercado;\n\n- Foco em excelência técnica e impacto real nas entregas;\n\n- Incentivo contínuo ao aprendizado e desenvolvimento profissional .\n\n🔵 Nossos benefícios:\n\n-\nTotalPass: acesso a academias, estúdios e práticas de bem-estar;\n\n- Convênio com clínica de saúde mental ;\n\n-\nDescanso remunerado: 10 dias úteis para recarregar as energias e cuidar de você;\n\n- Gifts via Flash - birthday gift e time in company gift ;\n\n- Bônus por indicação de talentos - R$ 2.000,00 por contratação ;\n\n- Desenvolvimento contínuo com PDI, feedbacks e apoio a certificações ;\n\n-\nAulas de inglês gratuitas: preparando você para atuação em oportunidades internacionais;\n\n🎯 Veja como é fazer parte do time Premiersoft\n🎯 Saiba mais sobre nós\nA comunicação ao longo do processo seletivo acontece por e-mail ou WhatsApp. Para não perder nenhuma atualização, adicione o domínio @premiersoft.net à sua lista de remetentes confiáveis e fique de olho na sua caixa de entrada e spam.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:ctc/desenvolvedor-apex-sr",
-      "source": "himalayas",
-      "company": "CTC",
-      "title": "Desenvolvedor Apex SR",
-      "url": "https://himalayas.app/companies/ctc/jobs/desenvolvedor-apex-sr",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T16:39:01.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": false
-      },
-      "description": "Sobre a oportunidade\n\n- Suporte técnico de infraestrutura, sistemas e atividades administrativas para o Brasil e demais países da América Latina, atuando no atendimento e resolução de chamados, administração de acessos de usuários, gerenciamento do parque de equipamentos de TI, incluindo controle, substituição e manutenção de ativos. Atuação no suporte a hardware, software, redes, infraestrutura e sistemas corporativos, garantindo a continuidade operacional e o alinhamento com os padrões e políticas da organização.\n\nPrincipais responsabilidades\n\n- Desenvolver, evoluir e manter aplicações corporativas em Oracle APEX, PL/SQL e Oracle Database.\n\n- Analisar requisitos, propor soluções técnicas e estimar esforços em conjunto com usuários, áreas de negócio e equipe de desenvolvimento.\n\n- Atuar como referência técnica, apoiando o time em decisões de arquitetura, padrões de desenvolvimento, revisão de código e resolução de problemas complexos.\n\n- Desenvolver e manter integrações com sistemas internos e externos por meio de APIs REST, SOAP e integrações com SAP.\n\n- Planejar, executar e acompanhar implantações em produção, incluindo validações técnicas, planos de rollback e comunicação com as partes envolvidas.\n\n- Realizar sustentação das aplicações, análise de incidentes, correção de bugs e identificação de causa raiz.\n\n- Monitorar e otimizar performance de aplicações, consultas SQL, procedures e rotinas de banco de dados.\n\n- Participar de todo o ciclo de desenvolvimento: levantamento, desenho técnico, desenvolvimento, testes, homologação, implantação e pós-produção.\n\n- Colaborar com UX/UI na construção de interfaces intuitivas, responsivas e aderentes às necessidades dos usuários.\n\n- Produzir e manter documentação técnica, incluindo especificações, integrações, padrões e procedimentos operacionais.\n\n- Garantir a adoção de boas práticas de desenvolvimento, segurança, controle de versão e qualidade de código.\n\n- Contribuir para a evolução da arquitetura da solução e para a melhoria contínua dos processos de engenharia.\n\nRequisitos obrigatórios\n·inglês ou espanhol fluente.\n\n- Experiência sólida no desenvolvimento de aplicações com Oracle APEX, Oracle SQL e PL/SQL.\n\n- Conhecimento avançado em modelagem e administração lógica de dados no Oracle Database.\n\n- Experiência com desenvolvimento e consumo de APIs REST e SOAP, utilizando JSON e XML.\n\n- Vivência com integrações corporativas, preferencialmente com sistemas SAP.\n\n- Domínio de SQL ANSI, construção e otimização de consultas, procedures, functions, packages, triggers e jobs.\n\n- Conhecimento em JavaScript, jQuery, HTML5, CSS e JSON para customização de aplicações APEX.\n\n- Experiência com análise de logs, depuração, troubleshooting e tratamento de incidentes em produção.\n\n- Conhecimento de versionamento com Git e práticas de revisão de código.\n\n- Capacidade de traduzir requisitos de negócio em soluções técnicas claras, sustentáveis e escaláveis.\n\n- Comunicação efetiva, autonomia, organização e habilidade para colaborar com diferentes públicos.\n\nDiferenciais\n\n- Experiência com Oracle ORDS, Oracle Integration Cloud ou outras soluções de integração Oracle.\n\n- Conhecimento em segurança de aplicações Oracle APEX, autenticação, autorização e proteção de dados.\n\n- Vivência com CI/CD, automação de deploy e práticas DevOps.\n\n- Conhecimento em frameworks front-end, como React, Angular ou Bootstrap.\n\n- Familiaridade com metodologias ágeis, como Scrum e Kanban.\n\n- Certificações Oracle, especialmente Oracle Database SQL Certified Associate ou certificações Oracle APEX.\n\n- Experiência prévia nos segmentos financeiro, seguros, crédito ou gestão de risco.\n\nCompetências esperadas\n\n- Visão sistêmica e capacidade de tomada de decisão técnica.\n\n- Senso de prioridade e responsabilidade sobre a qualidade das entregas.\n\n- Perfil analítico, investigativo e orientado à resolução de problemas.\n\n- Postura colaborativa, capacidade de mentoria e apoio técnico ao time.\n\n- Compromisso com melhoria contínua, estabilidade e evolução das aplicações.\n\nModelo de atuação\nAtuação integrada a times técnicos e áreas de negócio, com participação ativa na sustentação, evolução de produtos e decisões de arquitetura da solução.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:atlas-technologies/pessoa-desenvolvedora-front-end-senior-vue-js-home-office",
-      "source": "himalayas",
-      "company": "Atlas Technologies",
-      "title": "Pessoa Desenvolvedora Front-end Sênior (Vue.js) - Home Office",
-      "url": "https://himalayas.app/companies/atlas-technologies/jobs/pessoa-desenvolvedora-front-end-senior-vue-js-home-office",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T16:11:31.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [
-          5
-        ],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "Estamos em busca de uma Pessoa Desenvolvedora Front-end Sênior (Vue.js) para atuar na construção, evolução e sustentação de produtos digitais de alto impacto.\nBuscamos alguém com forte senso de qualidade técnica, visão de produto, autonomia e capacidade de atuar em ambientes de alta complexidade técnica e de negócio.\nSe você gosta de resolver problemas, trabalhar de forma colaborativa, evoluir constantemente e contribuir para decisões técnicas relevantes, essa oportunidade pode ser para você.\nResponsabilidades:\n\n- Desenvolver soluções front-end escaláveis, performáticas e sustentáveis, com foco na geração de valor para o produto;\n\n- Desenvolver componentes, aplicações e fluxos reutilizáveis com foco em simplicidade, performance e manutenção;\n\n- Participar de decisões de arquitetura, escalabilidade e estratégia técnica;\n\n- Implementar interfaces com alta fidelidade visual, seguindo guidelines de UX/UI;\n\n- Garantir a viabilidade técnica das soluções de interface;\n\n- Atuar na análise de demandas, estimativas e planejamento técnico das entregas;\n\n- Participar ativamente de refinamentos, planejamentos e discussões técnicas;\n\n- Realizar code reviews, contribuindo para qualidade, padronização e evolução técnica do time;\n\n- Colaborar com times multidisciplinares, incluindo produto, design e engenharia;\n\n- Resolver problemas técnicos com agilidade, senso de prioridade e visão de impacto;\n\n- Pesquisar, aplicar e disseminar boas práticas, tendências e melhorias contínuas em front-end;\n\n- Utilizar ferramentas de IA de forma estratégica no apoio ao desenvolvimento, debugging, refatoração, documentação e ganho de produtividade técnica;\n\n- Avaliar criticamente códigos, sugestões e automações geradas por IA, garantindo aderência aos padrões de qualidade, segurança e arquitetura da empresa.\n\nRequisitos:\n\n- Experiência sólida como Desenvolvedor(a) Front-end (mínimo de experiência 05 anos);\n\n- Experiência com Vue.js (versões 2 e 3);\n\n- Experiência com NuxtJS;\n\n- Experiência com TypeScript;\n\n- Experiência com gerenciamento de estado utilizando VueX ou Pinia;\n\n- Conhecimentos sólidos em HTML5, CSS3 e JavaScript;\n\n- Experiência com SCSS/SASS e TailwindCSS;\n\n- Experiência com consumo de APIs;\n\n- Experiência com Git e fluxo de versionamento;\n\n- Vivência com metodologias ágeis (Scrum ou Kanban);\n\n- Experiência com desenvolvimento Mobile First e construção de interfaces responsivas;\n\n- Conhecimento sobre boas práticas de performance web e SEO técnico;\n\n- Conhecimento do ciclo completo de desenvolvimento, incluindo build, deploy e manutenção;\n\n- Familiaridade com ferramentas de IA aplicadas ao desenvolvimento de software.\n\nDiferenciais:\n\n- Experiência com React, Angular ou outras bibliotecas/frameworks JavaScript;\n\n- Conhecimento em PHP (Laravel/Blade);\n\n- Experiência com Docker no ambiente de desenvolvimento;\n\n- Experiência com Design System e Storybook;\n\n- Conhecimento em Core Web Vitals e observabilidade front-end;\n\n- Experiência com testes automatizados (Jest ou similares);\n\n- Conhecimento em padrões de CSS escalável, como BEM;\n\n- Experiência com Conventional Commits e boas práticas de versionamento;\n\n- Experiência com ferramentas de IA como Copilot, ChatGPT, Claude, Cursor, Lovable ou similares;\n\n- Conhecimento sobre engenharia de prompts, automação assistida por IA ou fluxos de produtividade com LLMs;\n\n- Interesse em tendências de IA aplicada à engenharia de software;\n\n- Capacidade de orientar tecnicamente o time sobre uso eficiente, seguro e estratégico de IA no desenvolvimento.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:oraex-consultoria-em-informatica-ltda/desenvolvedor-fullstack-senior",
-      "source": "himalayas",
-      "company": "ORAEX CONSULTORIA EM INFORMATICA LTDA",
-      "title": "Desenvolvedor Fullstack Sênior",
-      "url": "https://himalayas.app/companies/oraex-consultoria-em-informatica-ltda/jobs/desenvolvedor-fullstack-senior",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T15:55:27.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Quer trabalhar num projeto de modernização real, com autonomia técnica, time sênior e impacto direto em um produto usado por milhões de pessoas?\nNa ORAEX Cloud Consulting, estamos selecionando Desenvolvedores Fullstack Sênior para compor uma squad de alta performance em projeto estratégico de longa duração.\nO que você vai fazer:\n→ Desenvolver novos serviços e componentes dentro de uma arquitetura moderna e\ndesacoplada\n→ Participar ativamente do refatoramento e modernização de sistemas legados\n→ Implementar automação de testes unitários, integrados e funcionais\n→ Colaborar com Tech Leader e Arquiteto na tomada de decisões técnicas\n→ Contribuir para a documentação técnica seguindo boas práticas de mercado\nO que esperamos de você:\n→ Sólida experiência com desenvolvimento fullstack em projetos de alta complexidade\n→ Conhecimento em microsserviços, APIs REST/GraphQL e boas práticas de\nengenharia\n→ Experiência com automação de testes e cultura de qualidade\n→ Capacidade de trabalhar com código legado e entender contexto de negócio\n→ Perfil proativo, comunicativo e comprometido com a entrega\nDiferenciais:\n→ Experiência no setor financeiro ou de meios de pagamento\n→ Vivência com desenvolvimento AI-driven e ferramentas de produtividade com IA\n→ Conhecimento em engenharia de dados ou pipelines de dados\nAtuação 100% remota\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:machine-learning-reply/ai-native-software-developer-frontend-engineering",
-      "source": "himalayas",
-      "company": "Machine Learning Reply",
-      "title": "AI-Native Software Developer – Frontend Engineering",
-      "url": "https://himalayas.app/companies/machine-learning-reply/jobs/ai-native-software-developer-frontend-engineering",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T14:14:44.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "About the position\nWe are looking for an AI-Native Software Developer with a strong frontend engineering background to support the evolution and customization of an enterprise application.\nThe professional will work on the rebranding, customization and enhancement of an application, collaborating with an international AI Enablement team and leveraging AI-assisted development tools to accelerate software delivery.\nActivities\n\n- Develop, customize and maintain frontend components for an enterprise application.\n\n- Rebrand and adapt the Hermes Agent desktop application according to customer requirements and corporate identity guidelines.\n\n- Implement responsive, accessible and intuitive user interfaces.\n\n- Develop reusable components and contribute to frontend architecture.\n\n- Integrate frontend applications with backend services, APIs and AI Agent capabilities.\n\n- Leverage AI-assisted development tools throughout the software development lifecycle.\n\n- Analyze existing codebases and implement enhancements with a high degree of autonomy.\n\n- Rapidly develop prototypes and validate new functionalities.\n\n- Implement automated tests and ensure software quality, performance and maintainability.\n\n- Participate in technical discussions, code reviews and architectural decisions.\n\n- Collaborate directly with international stakeholders and distributed development teams.\n\n- Contribute to continuous improvement of software engineering practices.\n\nRequisitos\nRequirements\n\n- At least four years of professional experience with JavaScript frameworks and modern web technologies.\n\n- At least four years of hands-on experience with AWS.\n\n- Strong knowledge of JavaScript, TypeScript, HTML and CSS.\n\n- Experience with modern frontend frameworks such as React, Angular, Vue.js or equivalent technologies.\n\n- Solid hands-on experience with AI-assisted development tools such as Claude Code, OpenAI Codex or equivalent solutions.\n\n- Ability to effectively use AI tools for code generation, refactoring, debugging, testing and documentation.\n\n- Good understanding of software architecture, design patterns and component-based development.\n\n- Experience integrating frontend applications with REST APIs and backend services.\n\n- Knowledge of frontend testing, version control and software engineering best practices.\n\n- Ability to critically review and validate AI-generated code.\n\n- Ability to work independently in a fast-paced and continuously evolving technical environment.\n\n- Strong problem-solving, communication and collaboration skills.\n\n- Advanced English, with the ability to communicate directly with international customers.\n\n- Availability to work during US Eastern Time-compatible business hours.\n\nDesirable Skills\n\n- Experience with Hermes Agent or similar AI Agent harnesses.\n\n- Experience customizing and rebranding existing software applications.\n\n- Experience developing conversational interfaces and AI-powered applications.\n\n- Knowledge of streaming APIs, WebSockets and real-time user interfaces.\n\n- Knowledge of UX/UI principles, design systems and accessibility standards.\n\n- Experience with Generative AI, LLM integration and AI Agents.\n\n- Knowledge of Node.js or Python.\n\n- Experience with CI/CD pipelines and automated deployment.\n\n- AWS certifications.\n\nEngagement Details\n\n- Full-time allocation.\n\n- Remote work from Brazil.\n\n- International project with US and European teams.\n\n- Initial three-month engagement, with potential extensions.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:xtent-group/desenvolvedor-a-fullstack-next-js-quarkus-postgresql",
-      "source": "himalayas",
-      "company": "XTENT Group",
-      "title": "Desenvolvedor(a) Fullstack (Next.js + Quarkus + PostgreSQL)",
-      "url": "https://himalayas.app/companies/xtent-group/jobs/desenvolvedor-a-fullstack-next-js-quarkus-postgresql",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-06T13:58:13.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Sobre a vaga\n\nBuscamos um(a) Desenvolvedor(a) Fullstack para atuar no desenvolvimento end-to-end de aplicações web, trabalhando desde o banco de dados (PostgreSQL), passando por APIs em Quarkus (Java), até o frontend em Next.js.\n\nResponsabilidades\n\n- Desenvolver funcionalidades completas: banco → backend → frontend\n\n- Modelar e evoluir estruturas no PostgreSQL\n\n- Criar e manter APIs REST em Quarkus (Java)\n\n- Implementar CRUDs completos e bem estruturados\n\n- Integrar serviços com APIs externas (integrações dentro dos serviços)\n\n- Criar telas, fluxos e componentes no Next.js\n\n- Garantir qualidade: validações, tratamento de erros, consistência de dados\n\n- Trabalhar com versionamento e entrega contínua em equipe\n\nRequisitos\n\nExperiência com Next.js\n\nExperiência com Java + Quarkus\n\nExperiência com PostgreSQL\n\nDomínio de CRUDs, APIs e integrações\nCapacidade de atuar no fluxo completo (DB, backend e frontend) Conhecimento de Git (branch, merge, PR, resolução de conflitos) Boas práticas: organização de código, padrões, testes básicos\n\nDiferenciais\n\nPython (principalmente com YOLO / visão computacional)\n\nDocker\n\nKubernetes\n\nConhecimento básico de DevOps (build, deploy, logs, troubleshooting)\n\nBenefícios\n\n- Assistência médica\n\n- Assistência odontológica\n\n- Clube de descontos\n\n- Seguro de vida\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:pentafon/desarrollador-fullstack-giro-financiero",
-      "source": "himalayas",
-      "company": "Pentafon",
-      "title": "Desarrollador Fullstack Giro Financiero",
-      "url": "https://himalayas.app/companies/pentafon/jobs/desarrollador-fullstack-giro-financiero",
-      "location": "Mexico",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-06T12:36:04.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": true
-      },
-      "description": "¡Vacante de Desarrollador Senior Full-stack en el emocionante mundo de las finanzas y las criptomonedas!\nSi eres un apasionado del desarrollo web y deseas unirte a un equipo innovador que está revolucionando la industria financiera, ¡esta es tu oportunidad!\nDescripción del puesto:\nComo Desarrollador Senior Full-stack, formarás parte de un equipo dedicado a construir una plataforma financiera que combina lo mejor de las finanzas tradicionales con el emocionante mundo de las criptomonedas. Tus principales responsabilidades incluirán la integración de servicios financieros de terceros y liderar el desarrollo constante de esta plataforma.\nRequisitos clave:\nExperiencia con TypeScript: Intermedio a Avanzado.\nConocimientos de NestJS: Intermedio.\nHabilidad en SQL: Intermedio.\nAmplia experiencia en REST APIs: Avanzado.\nConocimientos de Dart/Flutter son opcionales, pero preferidos.\nLo que ofrecemos:\nLa oportunidad de formar parte de un equipo líder en el sector financiero y criptográfico.\nUn entorno de trabajo colaborativo y estimulante.\nDesarrollo profesional y crecimiento en una industria en constante evolución.\nSi eres un apasionado del desarrollo Full-stack y te entusiasma la idea de trabajar en un entorno de rápido crecimiento que desafía constantemente los límites, ¡te invitamos a postularte! ¡Esperamos conocerte y explorar juntos el emocionante futuro de las finanzas y las criptomonedas!\n\nOfrecemos esquema 100% Nominal\nEsquema Remoto!!\nRequisitos\n\nEstudios\n\nEducación superior - Licenciatura\n\nValorado\nExperiencia profesional\n3-4 años\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:hellohello/sr-creative-front-end-engineer",
-      "source": "himalayas",
-      "company": "hellohello",
-      "title": "Sr. Creative Front-end Engineer",
-      "url": "https://himalayas.app/companies/hellohello/jobs/sr-creative-front-end-engineer",
-      "location": "Argentina, Uruguay",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-06T10:39:43.000Z",
-      "first_seen_at": "2026-12-07T10:17:53.246Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [
-          5,
-          10
-        ],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "ABOUT US\n++ hellohello is a digital experience agency where exceptional talent comes together to design and build brands and products that stand out and transform companies. We work with ambitious clients looking to redefine what's possible in their industries.\nAt ++ hellohello , great design is our obsession.\nIf you're one of us, you'll find the best kind of reward here: work you're genuinely proud of.\nYou'll also find a team that checks their egos at the door. We believe in assuming the best of each other, fighting for excellence in everything we do, supporting one another when things get hard, and taking real ownership of our work.\nSound like you? Good.\nWe hope you crush it here.\nOUR VALUES\n\n- Care: We give a sh*t, with a passion.\nWorking with a positive attitude in what we are passionate about makes the work feel less like a job. We put the same love into the design of an app as we do into a spreadsheet or a line of code. We show up for the small things just as hard as the big ones.\n\n- Respect: We're wonderfully human.\nWe've got each other's backs, no exceptions. We want you to show up as yourself, we embrace differences and care about making each team member feel comfortable and safe. We know how to have a good time and laugh at ourselves, without punching down.\n\n- Collaboration: We send our egos to the beach.\nWe do not believe in private ownership of knowledge. What we know, we share. We always work as a team, so when we win, we all win. We are confident enough to trust the quality of our work and humble enough to accept different opinions.\n\n- Transparency: We do real talk.\nWe do not negotiate integrity, transparency, respect or equality. We care for each person and believe that the best way to do this is to talk and tell each other when something is working and when it is not. Each person is an integral part of the team.\n\n- Non-conformism: We learn every day, we go again.\nCuriosity and restlessness are in our nature. We know that what we know today is not enough, and that what we will know in 10 years is not enough either. We are uncomfortable with comfort. We are not satisfied and we are always looking to learn something new and thinking about what we are going to do next\n\nABOUT THE ROLE\nA Sr. Creative Front-End Engineer at ++ hellohello leads the implementation of visually ambitious digital experiences with exceptional attention to detail, motion quality, and frontend craftsmanship.\nRESPONSIBILITIES\n\n- Lead development of high-end interactive web experiences.\n\n- Drive technical and visual quality across animations, transitions, and interactions.\n\n- Partner deeply with design, brand, and product teams.\n\n- Mentor engineers on frontend craft and implementation quality.\n\n- Push experimentation with emerging web technologies and creative tooling.\n\nREQUIREMENTS\n\n- 5+ years of frontend engineering experience.\n\n- Based in Uruguay or Argentina\n\n- Expert-level frontend skills with strong visual and interaction sensibility.\n\n- Deep experience building polished and animation-heavy web experiences.\n\n- Strong attention to detail across motion, timing, layout, typography, and micro-interactions.\n\n- Advanced proficiency in at least one animation framework or creative technology stack (GSAP, Framer Motion, Three.js, WebGL, Lottie, etc.).\n\n- Strong portfolio showcasing sophisticated frontend experiences.\n\nAI EXPECTATIONS\n\n- Strong fluency with AI-assisted engineering and creative workflows.\n\n- Ability to leverage AI tools for rapid prototyping, iteration, and production acceleration.\n\n- Strong judgment and taste when refining AI-generated outputs.\n\n- Familiarity with AI-powered creative tooling and generative workflows.\n\n- Experience exploring AI-native interactive experiences is a plus.\n\nOUR TEAM PRIORITIES\n\n- Talent, execution, commitment, and quality.\n\n- People first\n\n- Making things happen — being proactive, autonomous, and taking initiative.\n\n- Excellent remote communication skills.\n\n- Positive and motivating spirit.\n\n- Constant learning, always willing to take on new challenges.\n\n- Being a team player, showing up for and supporting the people around you.\n\nOriginally posted on Himalayas"
     }
   ]
 }
