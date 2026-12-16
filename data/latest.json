@@ -1,13 +1,164 @@
 {
-  "generated_at": "2026-12-15T10:17:52.975Z",
+  "generated_at": "2026-12-16T10:17:56.590Z",
   "window_hours": 72,
   "stats": {
     "boards_ok": 183,
     "boards_failed": 2,
-    "jobs_seen": 11386,
-    "jobs_in_window": 16
+    "jobs_seen": 11224,
+    "jobs_in_window": 15
   },
   "jobs": [
+    {
+      "id": "himalayas:clicksign/desenvolvedor-a-front-end-senior",
+      "source": "himalayas",
+      "company": "Clicksign",
+      "title": "Desenvolvedor(a) Front End Sênior",
+      "url": "https://himalayas.app/companies/clicksign/jobs/desenvolvedor-a-front-end-senior",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T06:27:42.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "Sobre a Clicksign\n\nSomos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes.\nComo trabalhamos:\nNossa essência é o Trust. Trabalhamos com foco, ritmo, comunicação clara e dados para nos apoiar. Trabalhamos com capricho; colocamos cuidado e qualidade em tudo que fazemos. Empatia e respeito são pilares da nossa equipe.\nDescrição da vaga\nEstamos em busca de uma pessoa Front End Sênior , com forte domínio técnico e visão de produto, para atuar no desenvolvimento de experiências web escaláveis, performáticas e centradas no usuário. Procuramos alguém com protagonismo técnico, capacidade de influenciar decisões, elevar o nível do time e atuar de forma colaborativa em um ambiente remoto e estratégico. Essa pessoa terá papel ativo não só na implementação, mas também na definição de soluções, boas práticas, padrões de código e evolução técnica da base front-end.\n\n- Desenvolver, evoluir e manter aplicações web complexas utilizando , e TypeScript;\n\n- Atuar na definição de arquitetura front-end , padrões de código e decisões técnicas;\n\n- Arquitetar ou manter front-ends independentes (por domínio ou contexto de negócio);\n\n- Garantir alta qualidade técnica com foco em performance, acessibilidade e usabilidade ;\n\n- Trabalhar em parceria com design, produto e back-end desde a concepção das soluções;\n\n- Ser referência técnica para o time, apoiando revisões de código, discussões técnicas e boas práticas;\n\n- Identificar e propor melhorias contínuas na base de código e na experiência do usuário;\n\n- Atuar com mentalidade AI-first , utilizando ferramentas de IA para acelerar desenvolvimento, revisão e aprendizado;\n\n- Garantir compatibilidade entre navegadores, dispositivos e diferentes contextos de uso;\n\n- Contribuir para a evolução dos processos de desenvolvimento front-end.\n\n- Experiência sólida como Desenvolvedor(a) Front-End Sênior ;\n\n- Domínio avançado de , e TypeScript ;\n\n- Conhecimento profundo de HTML5 e JavaScript moderno ;\n\n- Experiência com arquitetura de aplicações front-end , componentes reutilizáveis e gestão de estado;\n\n- Forte prática com Git , versionamento e fluxos de colaboração;\n\n- Capacidade de tomar decisões técnicas de forma autônoma, avaliando trade-offs;\n\n- Experiência com microfrontend ;\n\n- Vivência com testes automatizados (unitários e/ou e2e).\n\nDiferencial:\n\n- Experiência com performance web, acessibilidade (a11y) e observabilidade front-end .\n\n- Uso recorrente de ferramentas de IA como GitHub Copilot, Claude ou similares no dia a dia.\n\n- Experiência influenciando tecnicamente outros desenvolvedores (mentoria, liderança técnica informal).\n\n-\nAutomatizar fluxos de trabalho de desenvolvimento . Ex.: github actions.\n\n- Conhecimento nas linguagens Golang e/ou Rails.\n\n- Experiência com migração de monolito para microfrontend .\n\nInformações adicionais\nO que você pode esperar da gente?\n\n- Trabalho 100% remoto.\n\n- Cultura de confiança, focada em resultados e com muito desafio e aprendizado.\n\n- Autonomia e protagonismo, em um ambiente cheio de colaboração e empatia.\n\n- Cultura de feedback e 1:1 com uma liderança humana e sem microgerenciamento.\n\n- Benefícios completos como: vale refeição/alimentação, auxílios creche, home office, saúde, educação e cultura, gympass, day-off de aniversário, descontos em terapia e cursos de inglês, entre outras parcerias.\n\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:fortive/senior-software-engineer-ai",
+      "source": "himalayas",
+      "company": "Fortive",
+      "title": "Senior Software Engineer AI",
+      "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineer-ai",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T04:39:28.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Senior Software Engineer AI\nIntelex Technologies | Remote, Brazil | Full-Time\nWhy Should You Join Intelex?\nAt Intelex Technologies , we're passionate about helping organizations create safer, healthier, and more sustainable workplaces through innovative Environmental, Health, Safety, and Quality (EHSQ) software.\nOur solutions empower more than 1,300 customers and 1.6 million users worldwide , and we're proud to have been recognized as a Great Place to Work for over seven consecutive years .\nAs a Senior Software Engineer, you'll join a collaborative, people-first engineering team where your ideas, expertise, and curiosity make a real difference. You'll have the opportunity to develop innovative enterprise SaaS solutions, contribute to AI-powered capabilities, and influence technical decisions that shape the future of our products.\nWe believe great engineering happens when talented people feel empowered to innovate, collaborate, and continuously grow.\nWhat This Role Entails\nAs a Senior Software Engineer AI, you'll play a key role in designing, developing, and delivering scalable, high-quality software solutions that create meaningful value for our customers.\nYour key responsibilities will include:\n\n-\nBuild innovative solutions: Design, develop, test, and deliver full-stack applications using TypeScript, Node.js, React, and C#, ensuring scalability, reliability, and performance.\n\n-\nDrive AI innovation: Contribute to the design and development of AI-powered features and intelligent agents, helping integrate emerging AI capabilities into our products.\n\n-\nShape technical solutions: Collaborate with Product Management, Design, and Engineering teams to translate customer needs into effective technical solutions and influence architectural decisions.\n\n-\nOwn engineering excellence: Design and enhance distributed services and APIs while supporting CI/CD pipelines, infrastructure as code, monitoring, security, and continuous improvement.\n\n-\nCollaborate and mentor: Participate in technical discussions, lead code and design reviews, and support fellow engineers through knowledge sharing, mentorship, and technical guidance.\n\nYou'll work within a collaborative, remote engineering environment that values open communication, technical excellence, shared ownership, and continuous learning.\nWhat We Are Looking For\nWe're looking for an experienced software engineer who enjoys solving complex challenges, exploring emerging technologies, and collaborating with others to deliver impactful solutions.\nQualifications and Technical Experience\n\n-\n5+ years of professional software development experience , including ownership of production-ready applications or features throughout the development lifecycle.\n\n- Strong hands-on experience with TypeScript, Node.js, and modern front-end frameworks such as React , along with practical experience using C# and .NET .\n\n- Experience designing, developing, and maintaining distributed systems, microservices, and APIs in production environments.\n\n- Familiarity with CI/CD practices, infrastructure as code, and cloud-based development , preferably including hands-on exposure to Terraform.\n\n- Experience or working knowledge of Large Language Models (LLMs) and AI development concepts, such as model APIs, prompt engineering, or Retrieval-Augmented Generation (RAG).\n\nPersonal and Professional Skills\n\n- Strong analytical thinking and problem-solving skills, with the ability to approach complex technical challenges thoughtfully.\n\n- Effective written and verbal communication skills, particularly when collaborating with cross-functional and remote teams.\n\n- A collaborative mindset and willingness to share knowledge, provide constructive feedback, and mentor fellow engineers.\n\n- Ability to take ownership of technical initiatives, balance competing priorities, and contribute to informed engineering decisions.\n\n- Curiosity, adaptability, and enthusiasm for continuous learning and exploring new technologies.\n\nWhat You'll Get\nAt Intelex, you'll have the opportunity to:\n\n-\nMake a meaningful impact by developing technology that helps organizations improve workplace safety, health, and sustainability.\n\n-\nWork remotely from Brazil , collaborating with talented colleagues in an environment that values trust, communication, and teamwork.\n\n-\nExplore emerging technologies , including AI-powered solutions, modern SaaS architecture, and advanced software engineering practices.\n\n-\nGrow professionally through technical challenges, knowledge sharing, mentorship, and opportunities to expand your expertise.\n\n-\nBe part of a people-first culture that values diverse perspectives, continuous improvement, and innovative thinking.\n\nAbout Intelex\nIntelex Technologies develops innovative EHSQ software that helps organizations improve operational performance, manage risk, and build safer, more sustainable workplaces.\nAs part of the Fortive family of companies, Intelex contributes to a broader mission of developing essential technologies that make the world stronger, safer, and more effective.\nJoin us and help build technology that makes a difference.\n#NL-Remote\n\nFortive Corporation Overview\nFortive 's essential technology makes the world safer and more productive. We accelerate transformation in high-impact fields like workplace safety, build environments, and healthcare.\nWe are a global industrial technology innovator with a startup spirit. Our forward-looking companies lead the way in healthcare sterilization, industrial safety, predictive maintenance, and other mission-critical solutions. We're a force for progress, working alongside our customers and partners to solve challenges on a global scale, from workplace safety in the most demanding conditions to advanced technologies that help providers focus on exceptional patient care.\nWe are a diverse team 10,000 strong, united by a dynamic, inclusive culture and energized by limitless learning and growth. We use the proven Fortive Business System (FBS) to accelerate o"
+    },
+    {
+      "id": "himalayas:raisemyfunds/full-stack-developer",
+      "source": "himalayas",
+      "company": "RaiseMyFunds",
+      "title": "Full Stack developer",
+      "url": "https://himalayas.app/companies/raisemyfunds/jobs/full-stack-developer",
+      "location": "Tunisia",
+      "workplace": "remote",
+      "region_hint": "unknown",
+      "published_at": "2026-12-16T03:04:33.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "IT Recruitment – 4 Positions Available\nAt Raise Group, we empower traders to succeed through RaiseFX (our broker) and RaiseMyFunds (our prop firm).\nAs specialists in CFDs, we combine cutting-edge trading conditions with bilingual support (FR/EN) and a team of expert traders dedicated to guiding clients on their investment journey.\nOur mission: bring a modern, dynamic, and supportive vision of trading to every trader.\nAs we continue to grow, we are looking to expand our IT team and recruit 4 talented and passionate developers to contribute to shaping the future of online trading.\n🔎 Open Positions:\nWe are currently recruiting for:\n\n- 2 Developers – Maintenance & Development: Focused on maintaining, improving, and developing our existing platforms and systems.\n\n- 2 Full Stack Developers – React.js / Java Spring Boot: Focused on developing new features, building applications, and contributing to our technical infrastructure.\n\nRequired Profile – Full Stack Developers\nEducation:\n\n- Degree in Computer Science (Bac+5/Master's in Web Development, Software Engineering, or equivalent) or a Bachelor's with significant experience.\n\nExperience:\n\n- Proven experience in Full Stack development, with strong expertise in React.js and its ecosystem.\n\nTechnical Skills:\nBackend Skills:\n\n- Java Spring Boot (MVC, Security, Data, Cloud)\n\n- REST API (Swagger, JWT, OAuth2)\n\n- Databases: PostgreSQL, MySQL, MongoDB, Hibernate\n\n- Testing: JUnit, Mockito\n\n- DevOps: Docker, Kubernetes, CI/CD (GitHub Actions, Jenkins)\n\n- Tools: Maven, Gradle, Git, RabbitMQ/Kafka\n\n- Bonus: Microservices, Event-driven architecture, WebSockets, Spring WebFlux\n\nFrontend Skills:\n\n- JavaScript (ES6+), TypeScript\n\n- React.js (Hooks, Redux, Context API)\n\n- UI: MUI, Skeleton Loading\n\n- API & Data: Axios, React Query, GraphQL\n\n- Performance: Lazy loading, Memoization\n\n- Bonus: UI/UX Design (Figma, Adobe XD), Next.js (SSR, ISR), WebSockets, Cypress, Storybook\n\n💼 What We Offer:\n\n- A dynamic and supportive work environment.\n\n- Exciting and innovative projects where your creativity will be valued.\n\n- Partial remote work and flexible hours.\n\n- Competitive salary based on experience and profile (€31K–€40K).\n\n📍 Location: Remote\n📆 Start Date: Immediate\nSalary: 31k - 40k\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:cashme/desenvolvedor-full-stack-pleno-100-remoto",
+      "source": "himalayas",
+      "company": "CashMe",
+      "title": "Desenvolvedor Full Stack Pleno [100% remoto]",
+      "url": "https://himalayas.app/companies/cashme/jobs/desenvolvedor-full-stack-pleno-100-remoto",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T02:20:28.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Desenvolvedor(a) Full Stack Pleno [100% remoto]\nPropósito Permanente\nDesenvolver e evoluir as soluções digitais da CashMe , conectando interfaces em React a aplicações backend em Java. Contribuir para produtos seguros, eficientes e sustentáveis, com qualidade técnica e foco nas necessidades do negócio.\nResponsabilidades\n\n- Desenvolver e manter aplicações fullstack, implementando interfaces em React e serviços backend em Java.\n\n- Implementar funcionalidades e correções conforme os requisitos e as diretrizes técnicas do time.\n\n- Contribuir para discussões técnicas e propor soluções para os desafios do dia a dia, alinhando mudanças de maior impacto com o time.\n\n- Escrever e executar testes automatizados para verificar a qualidade das entregas.\n\n- Participar de revisões de código e aplicar os feedbacks recebidos para aprimorar as soluções.\n\n- Colaborar com o time na investigação de problemas e na melhoria contínua dos produtos e das práticas de desenvolvimento.\n\nCompetências de Adaptação\nSoft skills e comportamentos esperados:\n\n- Capacidade analítica para investigar problemas e avaliar alternativas técnicas.\n\n- Autonomia e organização para conduzir atividades e acompanhar entregas.\n\n- Compromisso com a qualidade, atenção aos detalhes e responsabilidade sobre o código entregue.\n\n- Boa comunicação, colaboração e disposição para compartilhar conhecimento com o time.\n\nHard skills e conhecimentos técnicos:\n\n- Experiência com Java, Spring Boot, JPA e bancos de dados relacionais.\n\n- Domínio de JavaScript, TypeScript e React, incluindo Hooks, gerenciamento de estado e consumo de APIs.\n\n- Conhecimento de CSS Modules, Styled Components, Sass ou Bootstrap.\n\n- Experiência com testes usando JUnit, Mockito, Jest e React Testing Library.\n\n- Conhecimento de SOLID, padrões de projeto, Clean Code e boas práticas de segurança web.\n\n- Vivência com Git, revisão de pull requests e resolução de conflitos.\n\nProtagonismo Digital:\nAtua como referência técnica no uso criterioso de IA e ferramentas digitais no time. Orienta colegas sobre onde essas ferramentas agregam valor e onde o julgamento humano é indispensável, avaliando criticamente os resultados antes de aplicá-los.\nAbertura para atualização contínua:\nDemonstra disposição para aprender novas ferramentas, metodologias e práticas à medida que o contexto da área e da empresa evolui.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:flexq/contract-full-stack-engineer-electron-typescript",
+      "source": "himalayas",
+      "company": "FlexQ",
+      "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+      "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "location": "Worldwide",
+      "workplace": "remote",
+      "region_hint": "worldwide",
+      "published_at": "2026-12-16T01:14:04.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": "45 - 60 USD hourly",
+      "hints": {
+        "years": [],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the call as a bot. People use it for interviews and for work calls.\nWe ship for macOS and Windows on a two-person budget, and that is the problem we are hiring against. One platform gets the care, the other gets what is left over, and every release is manual. We want a contractor to change that with us.\nThe work is ordinary product engineering on a real desktop app: features end to end, packaging and release work for both platforms, and bringing the Windows build up to where macOS already is. A good part of it is unglamorous.\nYou have shipped Electron or another desktop shell to real users, and you can test on a real Windows machine. Four hours of overlap with UTC-6. TypeScript.\n45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. You invoice us monthly. Remote.\nWrite to with three lines: what you shipped, what Windows machine you can test on, when you could start. We answer everyone within three business days.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "greenhouse:encora10:5327488007",
+      "source": "greenhouse",
+      "company": "Encora",
+      "title": "Senior Full Stack Developer",
+      "url": "https://job-boards.greenhouse.io/encora10/jobs/5327488007",
+      "location": "Costa Rica",
+      "workplace": "unknown",
+      "region_hint": "latam",
+      "published_at": "2026-12-15T17:11:21.000Z",
+      "first_seen_at": "2026-12-16T10:17:56.590Z",
+      "date_confidence": "ats",
+      "employment_type": null,
+      "salary": null,
+      "hints": {
+        "years": [
+          7
+        ],
+        "mentions_react": false,
+        "mentions_typescript": false
+      },
+      "description": "Job Title: Senior Full Stack Developer\nKey Skills: Java 11, Spring Boot 2, Microservices, REST APIs, Angular, Oracle, MongoDB, Apache Kafka, Kubernetes, CI/CD\nExperience: 7+ YOE\nLocation: San José, Costa Rica\nMode: Hybrid – 4 days per week on-site\n\nWe at Coforge are hiring Senior Full Stack Developer (#006fu00000QeELXAA3-7) with the following skill set.\n\nKey Responsibilities\n\n-\nDesign, develop, and maintain secure backend services using Java 11, Spring Boot 2, and microservices architecture.\n\n-\nDesign and implement secure REST APIs and collaborate with frontend developers to integrate user-facing solutions using Angular or modern component-based frameworks.\n\n-\nManage and optimize Oracle relational databases and MongoDB NoSQL databases, while implementing Apache Kafka for real-time event streaming.\n\n-\nSupport CI/CD processes and Kubernetes-based deployments while applying software development and digital commerce best practices.\n\nRequired Skills & Qualifications\n\n-\n7+ years of relevant software development experience.\n\n-\nBachelor’s degree in Computer Science, Engineering, or a related field.\n\n-\nStrong proficiency in Java 11 and Spring Boot 2.\n\n-\nHands-on experience with microservices architecture.\n\n-\nStrong knowledge of designing and implementing secure REST APIs.\n\n-\nFrontend development experience with Angular or a modern component-based UI framework.\n\n-\nExperience with Oracle relational databases and MongoDB NoSQL databases.\n\n-\nExperience with Apache Kafka for event streaming and real-time data processing.\n\n-\nKnowledge of CI/CD practices and tools, including Git and Kubernetes.\n\n-\nStrong problem-solving, communication, teamwork, and attention-to-detail skills.\n\nPreferred Skills:\n\n-\nExperience in B2B and B2C digital commerce environments.\n\n-\nPractical exposure to AARI.\n\n-\nKnowledge of commerce technologies and industry best practices.\n\n-\nProven experience delivering high-quality software solutions in complex environments.\n\nPosted On: 15-12-2026\n\nAt Coforge, we hire professionals based solely on their skills and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality."
+    },
+    {
+      "id": "ashby:truelogic:53c2731f-8bb9-47ab-8a93-6849ff435ae7",
+      "source": "ashby",
+      "company": "Truelogic",
+      "title": "Senior Full-Stack Engineer (TypeScript/AI Automation) - Real Estate - LATAM",
+      "url": "https://jobs.ashbyhq.com/truelogic/53c2731f-8bb9-47ab-8a93-6849ff435ae7",
+      "location": "LatAm",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-15T16:55:23.425Z",
+      "first_seen_at": "2026-11-17T10:17:50.800Z",
+      "date_confidence": "ats",
+      "employment_type": "FullTime",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "ABOUT TRUELOGIC\n\nAt Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n\nOur team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n\nBy applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n\nOUR CLIENT\n\nThis company is far more than a traditional real estate brokerage — it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a completely new industry approach; its ecosystem spans luxury residential real estate, a powerful education platform, and an in-house creative agency, forming a vertically integrated model that is reshaping the real estate landscape, while offering engineers the opportunity to join an organization that treats technology as a core strategic differentiator, empowers small, autonomous, high-impact teams with full ownership, and values great design, clean code, and exceptional user experience, all within a company that is actively building the future of real estate.\n\nJob Summary\nWe are seeking a Senior Full-Stack Engineer to join a fast-growing, tech-driven company that is transforming the real estate experience through innovative digital products and AI-powered solutions. This role is ideal for a highly autonomous “Unicorn” Generalist who thrives in fast-paced environments, takes ownership of end-to-end product development, and leverages AI coding tools to accelerate delivery without compromising engineering quality. The engineer will work across frontend, backend, and AI systems to build scalable production-grade applications, custom AI agents, and reliable LLM-powered workflows while contributing to a culture focused on execution speed, clean code, and product excellence.\n\nRESPONSIBILITIES\n\n- Build and ship end-to-end web and backend features with production-grade quality\n\n- Develop AI-powered systems, including custom agents, RAG pipelines, and state-machine-driven workflows\n\n- Create scalable frontend experiences using SvelteKit, React, Vue, or similar modern frameworks\n\n- Design and implement backend services using Node.js and TypeScript\n\n- Engineer reliable AI systems with guardrails, traceability, and confidence measurement frameworks\n\n- Rapidly transform product requirements into functional solutions with a strong bias toward execution\n\n- Use AI coding tools such as Cursor and Claude Code to improve productivity and accelerate development\n\n- Collaborate within a highly autonomous, async-first remote engineering environment\n\n- Integrate APIs, authentication systems, analytics platforms, and third-party services\n\n- Contribute to data pipelines, analytics tooling, and dynamic asset generation when needed\n\nQUALIFICATIONS AND JOB REQUIREMENTS\n\n- Expert-level proficiency in TypeScript, including advanced concepts such as Generics and Discriminated Unions\n\n- Strong experience with Node.js backend development\n\n- Proven full-stack engineering experience across frontend and backend systems\n\n- Experience with React, Vue, or Svelte/SvelteKit\n\n- Hands-on experience building and deploying AI/LLM-powered features or agentic systems\n\n- Strong understanding of APIs, authentication flows, and token-based security\n\n- Experience working with PostgreSQL databases\n\n- Cloud experience with AWS or Azure\n\n- Practical experience using AI coding assistants such as Cursor or Claude Code\n\n- Ability to work independently in a remote, highly autonomous environment with strong English communication skills\n\nPREFERRED SKILLS\n\n- Experience with Fastify, Hono, or Express frameworks\n\n- Familiarity with Slack API integrations and analytics platforms such as PostHog or Metabase\n\n- Experience with PDF generation tools like PDFKit or Puppeteer is a plus\n\n- Experience building or optimizing data pipelines and transformation workflows is a plus\n\nWHAT WE OFFER\n\n- 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection.\n\n- Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings.\n\n- Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed.\n\n- Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock.\n\n- Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Industry-Leading U.S. Companies.\n\nWHY YOU’LL LIKE WORKING HERE\n\n- A Culture That Values You: We prioritize well-being and work-life balance, offering engagement activities and fostering dynamic teams to ensure you thrive both personally and professionally.\n\n- Diverse, Global Network: Connect with over 600 professionals in 25+ countries, expand your network, and collaborate with a multicultural team from Latin America.\n\n- Team Up with Skilled Professionals: Join forces with senior talent. All of our team members are seasoned experts, ensuring you're working with the best in your field.\n\nApply now!"
+    },
     {
       "id": "greenhouse:monks:6292438004",
       "source": "greenhouse",
@@ -179,176 +330,6 @@
         "mentions_typescript": true
       },
       "description": "Crescer muda tudo. Muda os desafios, as decisões e a forma como o trabalho acontece no dia a dia.\nNa Projectiva Holding , a gente acredita que esse movimento precisa acontecer junto com as pessoas, com espaço para aprender, se desenvolver e assumir protagonismo em projetos que realmente geram impacto.\nVenha fazer parte do time Projectivers!\nA Nex2AI desenvolve soluções de inteligência artificial que rodam em produção em grandes empresas. Nosso squad constrói agentes de IA, integrações e automações, usando IA em todo o fluxo de desenvolvimento. Procuramos quem queira construir e sustentar esses sistemas com autonomia.\nSeu dia a dia:\n\n- Desenvolver sistemas e agentes de IA usando ferramentas de desenvolvimento com\nIA, como Claude Code.\n\n- Desenvolver e sustentar integrações com ERPs e plataformas de documentos fiscais\neletrônicos.\n\n- Investigar e resolver incidentes em produção, medindo antes de concluir.\n\n- Entregar evoluções a partir da necessidade do negócio, propondo a melhor solução.\n\n- Fazer deploys e migrations com plano de rollback.\n\n- Explicar problemas técnicos em linguagem simples para as áreas de negócio e de TI.\n\nO que buscamos:\n\n- Python backend em produção: FastAPI e testes com pytest.\n\n- SQL avançado e PostgreSQL, incluindo migrations.\n\n- Uso diário de Claude Code, Cursor ou similar em projeto real.\n\n- Linux, Docker e Docker Compose, Git (branches, rebase, PRs).\n\n- Integração de sistemas: APIs REST, filas, retry e reprocessamento.\n\n- Experiência sustentando sistema em produção.\n\n- Inglês técnico para leitura.\n\nDiferenciais que nos impressionam:\n\n- ERP, de preferência TOTVS Protheus.\n\n- Documentos fiscais eletrônicos (NF-e, NFS-e, SEFAZ, certificado digital) e XML.\n\n- Agentes com LLM em produção (tool use, RAG) e MCP.\n\n- Oracle, React e TypeScript, Playwright, GitHub Actions.\n\n- Observabilidade (logs estruturados, métricas, alertas), OCR e extração de PDF.\n\nComo é trabalhar na Projectiva:\nSomos uma holding com empresas especializadas que atuam de forma integrada para resolver desafios reais de negócio. Ao fazer parte do nosso ecossistema, você encontrará um ambiente colaborativo, com troca constante, aprendizado contínuo e espaço para evoluir sua carreira.\nO que oferecemos:\n\n- Oportunidade de desenvolvimento\n\n- Modelo de trabalho remoto\n\n- Contratação PJ ou cooperado\n\n- Day off no mês de aniversário\n\n- Descanso remunerado após 1 ano de contrato\n\nVenha construir essa jornada com a gente. Venha ser um Projectiver.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:making-sense/fullstack-developer",
-      "source": "himalayas",
-      "company": "Making Sense",
-      "title": "FullStack developer",
-      "url": "https://himalayas.app/companies/making-sense/jobs/fullstack-developer",
-      "location": "Argentina",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-13T08:27:07.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "We are looking for a Senior Full-Stack Developer with deep roots in Python and React who uses AI as a daily engineering multiplier. You will own features from database and API architecture all the way to the user interface, stepping outside your comfort zone whenever the product demands it. Instead of treating AI as a novelty, you will use it to accelerate discovery, ramp up quickly on unfamiliar parts of the stack, and ship high-quality software at high velocity.\nThe Impact You'll Have\n\n-\nOn the delivery team: Own features from the database and Python API layer all the way to the React UI—and absorb adjacent work (data pipelines, cloud infra, third-party glue) without waiting for another specialist, keeping velocity high.\n\n-\nOn the DEV Department: Model what AI-augmented Python/React engineering looks like in practice, share effective agentic workflows and prompts with peers, and raise the bar on how much one senior engineer can credibly deliver.\n\n-\nOn our customers: Ship reliable, working software quickly and adapt seamlessly as product requirements shift, delivering higher speed-to-market without sacrificing architectural quality.\n\nWhat You'll Do\nFull-Stack Delivery (Python, React & Beyond)\n\n- Architect, build, test, and ship end-to-end features across Python backends (FastAPI, Django, or Flask) and modern React frontends (TypeScript, state management, component architecture).\n\n- Move fluidly across layers—APIs, relational/NoSQL databases, async workers, frontend performance, and deployment glue—picking up whatever the product demands.\n\n- Own work from discovery to production: translating ambiguous requirements into clean technical designs, implementing, writing meaningful tests, and monitoring post-deploy.\n\n- Write modular, readable code that both humans and AI coding agents can easily parse, maintain, and extend—clear typing, sensible abstractions, and solid test coverage.\n\nAI-augmented problem solving\n\n- Use AI coding assistants and agentic environments (e.g., Cursor, Claude Code, GitHub Copilot) daily as a core engineering tool for scaffolding, refactoring, debugging, test generation, and code review.\n\n- Step outside your comfort zone deliberately: use AI to ramp up rapidly on unfamiliar libraries, cloud configurations, or adjacent domains, validating output and shipping with confidence.\n\n- Apply senior engineering judgment to AI output—critically reviewing, profiling, and testing generated code rather than accepting it blindly; knowing when the model hallucinates or over-engineers and stepping in to course-correct.\n\n- Accelerate the unglamorous work: mapping legacy codebases, drafting API documentation, generating edge-case test suites, and spinning up functional prototypes in hours instead of days.\n\nAdaptability & learning\n\n- Treat unfamiliar tools or shifting priorities as normal operating conditions rather than blockers.\n\n- Bring an outcome-first mindset over dogma—choosing the right pattern or tool for the job, whether AI-assisted or hand-crafted.\n\n- Stay current with the evolving AI developer tooling landscape and fold practical improvements into your daily workflow.\n\nCollaboration & enablement\n\n- Share proven AI prompts, context-setting techniques, and Python/React tooling tips with the squad so the whole team compounds in speed.\n\n- Communicate clearly in English with teammates, Product Managers, and clients—explaining architectural trade-offs and timelines simply.\n\n- Pair with teammates across UX, QA, and DevOps, and provide constructive code reviews (including reviewing AI-assisted PRs).\n\nRequisitos\nExperience\n\n- Solid senior-level experience building and shipping production web applications with Python on the backend and React on the frontend.\n\n- Proven track record of owning features end to end across multiple layers of the stack and quickly picking up new technologies when needed.\n\n- Hands-on, mature use of AI coding tools in real production delivery (not just surface-level experimentation).\n\nTechnical knowledge\n\n-\nBackend (Python): Strong command of modern Python (3.x), REST/GraphQL API design, async programming, ORMs, and relational/non-relational databases (e.g., PostgreSQL, Redis).\n\n-\nFrontend (React): Deep understanding of React, TypeScript/JavaScript (ES6+), hooks, state management, responsive UI integration, and frontend testing.\n\n-\nEngineering Fundamentals: Data structures, system design, clean architecture, Git workflows, automated testing (pytest, Jest/Playwright), CI/CD, and cloud/container basics (Docker, AWS/GCP).\n\n-\nAI Workflow Mastery: Practical skill in context engineering, structured prompting, validating AI-generated code, and integrating AI agents into local dev workflows.\n\nSkills & mindset\n\n- Adaptive and genuinely energized by complex, ambiguous problems.\n\n- High autonomy paired with the judgment to collaborate or escalate early when needed.\n\n- Strong written and spoken communication skills in English.\n\n- Healthy skepticism and critical thinking when evaluating AI-generated solutions.\n\nNice to Have\n\n- Experience building AI-powered product features (LLM integrations, RAG pipelines, embeddings, or agentic workflows using Python SDKs).\n\n- Familiarity with multiple AI coding agents and a clear point of view on where each shines or falls short.\n\n- Experience with rapid prototyping to validate product hypotheses before full-scale implementation.\n\n- Background in customer-facing consulting, discovery sessions, or technical pre-sales.\n\nBeneficios\n\n- 📚English lessons.\n\n- 🧘‍♀️Stretching classes.\n\n- 🎂Birthday Gift\n\n- 🌟Flex Day per month\n\n- 🤳🏼Employee Assistance Program with financial, nutritional, psychological, legal, and pet support\n\n- 🤩Discount platforms for premium Argentine brand products\n\n- 🏢Coworking Credits\n\nReady to make an impact and shape the future? Apply now and become a Senser!\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:applaudo-studios/senior-ai-engineer-full-stack",
-      "source": "himalayas",
-      "company": "Applaudo Studios",
-      "title": "Senior AI Engineer – Full Stack",
-      "url": "https://himalayas.app/companies/applaudo-studios/jobs/senior-ai-engineer-full-stack",
-      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-13T06:40:52.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Temporary",
-      "salary": null,
-      "hints": {
-        "years": [
-          5
-        ],
-        "mentions_react": true,
-        "mentions_typescript": false
-      },
-      "description": "About you\nYou are an experienced Full Stack Engineer passionate about building AI-powered applications and delivering production-ready solutions. You bring strong hands-on expertise in React or Next.js, Python, FastAPI, and LLM integrations, with the ability to develop features end to end, from document processing and model interactions to intuitive user experiences.\nYou thrive in environments where you can independently translate business challenges into technical solutions, investigate feasibility, and make informed implementation decisions. You enjoy collaborating with Product, Engineering, and AI teams while continuously improving the reliability, performance, and usability of AI-powered features.\nNote: This is a full-time, remote opportunity open to candidates across LATAM, with two available positions. The engagement is for 4 months, with the possibility of extension, and requires availability during EST business hours.\nYou bring to Applaudo the following competencies:\n\n- Bachelor’s Degree in Computer Science, Software Engineering, or a related field is desired, or equivalent professional experience.\n\n- 5+ years of professional experience in Software Engineering, including hands-on Full Stack development in production environments.\n\n- Strong experience developing frontend applications using React or Next.js and backend services using Python and FastAPI.\n\n- Production experience integrating LLM APIs into document processing workflows, including information extraction, classification, and model interactions.\n\n- Ability to navigate existing Node.js/JavaScript codebases and understand prompt implementations and integrations.\n\n- Experience with REST API design, SQL databases, Git, CI/CD, and automated testing.\n\n- Ability to independently plan and implement features, investigate technical feasibility, and communicate risks and trade-offs.\n\n- Strong analytical, problem-solving, and cross-functional collaboration skills.\n\n- Strong written and spoken English proficiency.\n\nNice to Have:\n\n- Experience integrating Claude through the Anthropic API.\n\n- Experience developing MCP servers, tools, resources, or authentication integrations.\n\n- Familiarity with AI evaluation techniques, prompt comparisons, and regression testing.\n\n- Experience with multi-document context management, chunking, summarization, and prompt optimization.\n\n- Experience deploying or supporting applications in Microsoft Azure.\n\n- Experience migrating live applications while maintaining parallel environments.\n\nYou will be accountable for the following responsibilities:\n\n- Design and implement AI-powered features across React/Next.js frontends and Python/FastAPI backend services.\n\n- Integrate LLM APIs into document workflows, including file processing, information extraction, classification, context preparation, and result presentation.\n\n- Develop and maintain MCP integrations to support AI-powered application functionality.\n\n- Analyze existing Node.js implementations and reuse relevant prompts and integrations when appropriate.\n\n- Translate business requirements into technical implementation plans, identifying dependencies and potential risks.\n\n- Conduct feasibility investigations, validate technical assumptions, and recommend practical solutions.\n\n- Monitor and improve AI-powered features in production, adapting implementations as prompts, models, and data evolve.\n\n- Collaborate with Product, Engineering, and ML teams to deliver secure, reliable, and maintainable solutions.\n\n- 5+ years of professional Software Engineering experience, with end-to-end Full Stack development expertise.\n\n- Strong hands-on experience with React/Next.js frontend and Python/FastAPI backend development, not backend-only.\n\n- Production experience integrating LLM APIs (Claude/Anthropic preferred), including document ingestion, extraction, classification, and model interactions.\n\n- Ability to navigate and work within existing Node.js/JavaScript codebases.\n\n- Strong knowledge of REST API design, SQL, Git, CI/CD, and automated testing.\n\nAbout Us\nWe Are Engineered Different.\nAt Applaudo, talented people design, build, and scale meaningful, AI-powered solutions that create real business impact. As an AI-native organization, we collaborate across design, development, cloud, data, and artificial intelligence to turn ideas into scalable products that transform how companies operate, make decisions, and grow.\nWe are building a high-performance culture grounded in five values: Empowering Excellence, Collaborative Teamwork, Unsolicited Respect, Consistent Transparency, and Efficient Communication . These define how we work, how we support one another, and how we hold ourselves accountable.\nApplaudo is a place for people who want to learn fast, take ownership, and work alongside strong teams they are proud to belong to. Joining us means being part of an organization that is evolving intentionally, investing in modern ways of working, and leading AI-native transformation at scale.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:cakto-pay-ltda/desenvolvedor-a-full-stack-senior-i",
-      "source": "himalayas",
-      "company": "CAKTO PAY LTDA",
-      "title": "Desenvolvedor (a) Full Stack - Sênior I",
-      "url": "https://himalayas.app/companies/cakto-pay-ltda/jobs/desenvolvedor-a-full-stack-senior-i",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-13T02:48:04.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "Sobre a vaga\nBuscamos um(a) Desenvolvedor(a) Full Stack para atuar no desenvolvimento e na evolução da nossa plataforma de pagamentos digitais, contribuindo com soluções escaláveis, seguras e de alta performance, com maior foco em backend.\nPrincipais responsabilidades\nDesenvolver e evoluir funcionalidades no backend e frontend.\nCriar e manter APIs e integrações com sistemas e parceiros financeiros.\nAtuar no desenvolvimento de soluções para pagamentos, estornos, saques, repasses e assinaturas.\nModelar bancos de dados e otimizar consultas SQL.\nDesenvolver testes automatizados e participar de revisões de código.\nMonitorar aplicações e identificar possíveis falhas em produção.\nContribuir com melhorias técnicas e utilizar ferramentas de Inteligência Artificial no desenvolvimento.\nRequisitos\nExperiência sólida em desenvolvimento backend, preferencialmente com Python.\nConhecimento em JavaScript ou TypeScript e React.\nExperiência com bancos de dados relacionais e SQL.\nConhecimento em testes automatizados e integração de APIs.\nVivência com sistemas de alto volume de transações.\nDiferenciais\nExperiência em fintechs, bancos ou meios de pagamento.\nConhecimento em Pix, cartões, split de pagamentos e conciliação financeira.\nExperiência com Docker, Kubernetes e serviços em nuvem.\nConhecimento em Next.js ou React Native.\nInglês para leitura técnica.\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:brivia/desenvolvedor-a-full-stack-agentes-llm-ai-remoto",
-      "source": "himalayas",
-      "company": "Brivia",
-      "title": "Desenvolvedor(a) Full Stack – Agentes LLM/AI | Remoto",
-      "url": "https://himalayas.app/companies/brivia/jobs/desenvolvedor-a-full-stack-agentes-llm-ai-remoto",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-12T23:00:53.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Buscamos um(a) profissional para atuar como parceiro da Brivia .\nSomos um ecossistema especializado na transformação de marcas, ajudando nossos clientes a superar desafios em transformação digital, tecnologia e marketing. Para isso, buscamos constantemente expandir nossas capacidades, contando com os melhores especialistas em diversas áreas.\nA Brivia _Group quer contar com o seu talento para fortalecer ainda mais nosso ecossistema de transformação digital!\nConhecimento Técnico Requerido:\n\n- Buscando nível Expecialista ou Senior\n\n- Desenvolvimento Python\n\n- Metodologia Ágil\n\n- Langfuse / langchain\n\n- Experiência desenvolvimento Agentes LLM / RAG\n\n- Integração com uso de MCP\n\n- Desenvolvimento Front Web com uso de SDD (Spec-Driven Development)\n\n- Conhecimento em GIT\n\n- Liderança técnica com desenho de arquitetura, padrões de desenvolvimento, orientação de equipe\n\n- Inglês avançado.\n\nInformações Adicionais:\n\n- Contratação no modelo PJ (CNPJ ativo necessário).\n\n- Equipamento próprio.\n\n- Tempo do Projeto: 6 meses.\n\n- Modelo de trabalho: Remoto.\n\nJunte-se a um ecossistema dinâmico e faça parte da revolução do mercado!\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:gsb-solutions/adv-fullstack-ai-remote-in-mexico",
-      "source": "himalayas",
-      "company": "GSB Solutions",
-      "title": "Adv. fullstack + AI | Remote in Mexico",
-      "url": "https://himalayas.app/companies/gsb-solutions/jobs/adv-fullstack-ai-remote-in-mexico",
-      "location": "Mexico",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-12T22:27:15.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": true,
-        "mentions_typescript": false
-      },
-      "description": "Important IT company At the Latin American level, growth requires:\nAdv. fullstack + AI\nKey responsibilities\n\n- Design, develop, and maintain full-stack applications using React, Java Spring Boot, and Python.\n\n- Leverage AI tools such as Claude and GitHub Copilot to support and enhance software development productivity.\n\n- Work with MCP Servers and Agentic AI to support AI-driven development solutions.\n\n- Develop and maintain cloud-based solutions using Microsoft Azure.\n\n- Design, develop, and optimize SQL and NoSQL database solutions.\n\n- Apply Domain-Driven Design principles to develop scalable and maintainable software architectures.\n\n- Design and implement REST APIs and microservices.\n\n- Manage source code and version control using Git.\n\n- Implement and maintain CI/CD pipelines.\n\n- Work with Docker and Kubernetes for application containerization and orchestration.\n\n- Collaborate with cross-functional teams to define and deliver technical solutions\n\nTechnologies\n\n-\nAI: Claude, GitHub Copilot, MCP Servers, Agentic AI.\n\n-\nFull Stack: React, Java/Spring Boot, Python.\n\n-\nCloud: Microsoft Azure.\n\n-\nData: SQL, NoSQL.\n\n-\nArchitecture: Domain-Driven Design, REST APIs, Microservices.\n\n-\nDevOps: Git, CI/CD, Docker, Kubernetes.\n\nADVANCED CONVERSATIONAL ENGLISH AND SPANISH ESSENTIAL (Will be evaluated).\nIf you are a foreingner residing in Mexico, you must have a valid INE, CURP, NSS and RFC.\nJob type: Remote.\nLocation : Mexico -This position is fully remote; however, candidates must be currently residing in Mexico.\nSalary : Open.\nBenefits : Excellent superior benefits.\nHighlights\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:ecomit/desenvolvedor-full-stack-agentes-llm-ai",
-      "source": "himalayas",
-      "company": "EcomIT",
-      "title": "Desenvolvedor Full Stack – Agentes LLM / AI",
-      "url": "https://himalayas.app/companies/ecomit/jobs/desenvolvedor-full-stack-agentes-llm-ai",
-      "location": "Brazil",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-12T11:52:05.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Contractor",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "Desenvolvedor Full Stack – Agentes LLM / AI | PJ | Remoto\nA ecomm|it está em busca de Desenvolvedores Full Stack – Agentes LLM / AI , em nível Sênior ou Especialista, para atuar em um projeto estratégico voltado ao desenvolvimento de soluções de Inteligência Artificial, agentes LLM e integração de tecnologias avançadas.\nEsta é uma excelente oportunidade para profissionais que desejam atuar com tecnologias inovadoras, contribuindo para a construção de soluções inteligentes, arquiteturas escaláveis e aplicações de alto impacto para o negócio.\nInformações da oportunidade\nModelo de contratação: PJ\nModelo de trabalho: Remoto\nIdioma: Inglês avançado\nPrazo do projeto: 6 meses\nInício previsto: Janeiro/2027\nQuantidade de vagas: 09\nPrincipais responsabilidades\n\n- Desenvolver soluções Full Stack com foco em agentes de Inteligência Artificial baseados em LLM.\n\n- Projetar, desenvolver e implementar agentes LLM e soluções utilizando arquitetura RAG.\n\n- Desenvolver e integrar aplicações utilizando Python, LangChain e Langfuse.\n\n- Implementar integrações e soluções utilizando o protocolo MCP.\n\n- Desenvolver aplicações Front-end Web utilizando a abordagem SDD (Spec-Driven Development).\n\n- Atuar na definição de arquiteturas, padrões de desenvolvimento e boas práticas de engenharia.\n\n- Exercer liderança técnica, orientando equipes e apoiando decisões relacionadas à arquitetura e ao desenvolvimento das soluções.\n\nRequisitos\n\n- Experiência profissional em desenvolvimento Python.\n\n- Experiência com desenvolvimento de agentes LLM e arquitetura RAG.\n\n- Conhecimento e experiência com LangChain e/ou Langfuse.\n\n- Experiência com integração e utilização de MCP (Model Context Protocol).\n\n- Experiência em desenvolvimento Front-end Web.\n\n- Conhecimento em metodologias ágeis.\n\n- Conhecimento e utilização de GIT.\n\n- Experiência com SDD (Spec-Driven Development).\n\n- Perfil Sênior ou Especialista, com experiência em liderança técnica, desenho de arquitetura e orientação de equipes.\n\n- Inglês avançado.\n\nDiferenciais\n\n- Experiência na construção de arquiteturas escaláveis para soluções de Inteligência Artificial.\n\n- Vivência com definição de padrões técnicos e boas práticas de desenvolvimento.\n\n- Experiência na liderança e mentoria de equipes de desenvolvimento.\n\nO que esperamos de você\n\n- Capacidade de liderança técnica e tomada de decisões arquiteturais.\n\n- Perfil analítico, colaborativo e orientado à resolução de problemas.\n\n- Autonomia, proatividade e facilidade para trabalhar em ambientes ágeis e inovadores.\n\nPor que fazer parte deste projeto?\n\n- Wellhub (antigo Gympass): benefício ao titular, com possibilidade de inclusão de até +3 familiares.\n\n- Desconto em Instituições de Ensino: FGV e ESEG - Grupo Etapa.\n\n- Desconto em Escolas de Idiomas: Wise Up e Open English, com até 70% de desconto para profissionais ecomm|it.\n\nSe você possui o perfil para esta oportunidade e busca novos desafios em projetos de Inteligência Artificial, será um prazer conhecer sua trajetória profissional.\nCandidate-se e venha fazer parte da ecomm|it!\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:stefanini/fullstack-developer-semi-senior",
-      "source": "himalayas",
-      "company": "Stefanini",
-      "title": "FullStack Developer Semi Senior",
-      "url": "https://himalayas.app/companies/stefanini/jobs/fullstack-developer-semi-senior",
-      "location": "Peru",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-12T11:20:33.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "¡Sé parte de Stefanini !\nEn Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.\nEl objetivo del puesto es desarrollar e implementar módulos funcionales de negocio de punta a punta, abarcando componentes Frontend con Angular 22 y Backend mediante Java 25, asegurando la correcta integración entre ambos componentes, la publicación de contratos de servicios y la calidad de las soluciones mediante pruebas automatizadas.\n\n- Desarrollar módulos funcionales de negocio de punta a punta, integrando componentes frontend y backend.\n\n- Construir módulos remotos utilizando Angular 22 y Module Federation.\n\n- Desarrollar el BFF o microservicio correspondiente al módulo asignado, utilizando Java 25.\n\n- Definir, documentar y publicar contratos de integración mediante OpenAPI.\n\n- Implementar y mantener pruebas de contrato automatizadas e integrarlas en los pipelines CI/CD.\n\n- Componer e integrar información de diferentes servicios backend para responder a las necesidades funcionales de las pantallas.\n\n- Implementar mecanismos de manejo de errores, tiempos de espera y respuestas degradadas ante demoras de servicios dependientes.\n\n- Estimar el esfuerzo de desarrollo de los módulos asignados y comunicar oportunamente riesgos o dependencias.\n\n- Identificar y resolver defectos de integración entre los componentes frontend, backend y servicios externos.\n\n- Participar en revisiones de código y aplicar los estándares técnicos definidos por el equipo.\n\n- Coordinar con desarrolladores, arquitectos y otros equipos para asegurar la correcta integración de las soluciones.\n\n1. Formación académica\n\n- Bachiller, egresado o titulado en Ingeniería de Sistemas, Ingeniería de Software, Informática, Computación o carreras afines.\n\n2. Experiencia requerida\n\n- Experiencia profesional de mínimo 3 años en desarrollo de software Full Stack.\n\n- Experiencia comprobada desarrollando aplicaciones frontend con Angular.\n\n- Experiencia en desarrollo backend utilizando Java y arquitectura de microservicios.\n\n- Experiencia en desarrollo e integración de servicios BFF (Backend for Frontend).\n\n- Haber participado en la implementación y entrega de al menos un módulo funcional que incluya componentes de interfaz de usuario y backend.\n\n- Experiencia en integración de servicios y consumo de APIs REST.\n\n3. Conocimientos técnicos indispensables\nFrontend\n\n- Desarrollo de aplicaciones con Angular.\n\n- Construcción e integración de microfrontends.\n\n- Manejo de Module Federation para la implementación de módulos remotos.\n\n- Integración de componentes frontend con servicios backend.\n\nBackend\n\n- Desarrollo de aplicaciones y servicios utilizando Java.\n\n- Implementación de microservicios y componentes BFF.\n\n- Diseño de servicios REST y lógica de negocio.\n\n- Composición e integración de datos provenientes de diferentes servicios para atender las necesidades de las interfaces.\n\nIntegración y calidad\n\n- Manejo de OpenAPI para definición y publicación de contratos de servicios.\n\n- Implementación de pruebas de contrato automatizadas.\n\n- Integración de pruebas en pipelines CI/CD.\n\n- Manejo de errores, tiempos de espera y respuestas degradadas ante demoras o indisponibilidad de servicios dependientes.\n\n4. Conocimientos técnicos deseables\n\n- Conocimientos de servicios y componentes de AWS.\n\n- Experiencia en pruebas automatizadas de frontend.\n\n- Conocimientos básicos de observabilidad y monitoreo de aplicaciones.\n\n- Experiencia en herramientas de integración y despliegue continuo.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:stefanini/fullstack-developer-7641801851",
-      "source": "himalayas",
-      "company": "Stefanini",
-      "title": "FullStack Developer",
-      "url": "https://himalayas.app/companies/stefanini/jobs/fullstack-developer-7641801851",
-      "location": "Peru",
-      "workplace": "remote",
-      "region_hint": "latam",
-      "published_at": "2026-12-12T10:19:49.000Z",
-      "first_seen_at": "2026-12-13T10:17:50.661Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": null,
-      "hints": {
-        "years": [],
-        "mentions_react": false,
-        "mentions_typescript": false
-      },
-      "description": "¡Sé parte de Stefanini !\nEn Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.\nEl objetivo del puesto es Diseñar, desarrollar y liderar técnicamente la implementación de módulos Frontend y Backend for Frontend (BFF), asegurando una arquitectura escalable, contratos de integración estables entre equipos y criterios adecuados de rendimiento, disponibilidad y resiliencia de las soluciones.\n\n- Diseñar, desarrollar e implementar módulos frontend basados en Angular 22 y arquitectura de microfrontends.\n\n- Definir e implementar módulos remotos utilizando Module Federation.\n\n- Diseñar y desarrollar componentes BFF utilizando Java 25 y arquitectura de microservicios.\n\n- Definir y mantener contratos de integración estables para el consumo de servicios entre los diferentes equipos de desarrollo.\n\n- Establecer estándares técnicos para la definición, versionamiento y validación de contratos mediante OpenAPI.\n\n- Definir estrategias de manejo de latencia, resiliencia y degradación controlada de los servicios.\n\n- Implementar y mantener pruebas de contrato automatizadas dentro de los pipelines CI/CD.\n\n- Velar por el rendimiento, calidad, escalabilidad y mantenibilidad de las soluciones desarrolladas.\n\n- Brindar mentoría y acompañamiento técnico a desarrolladores Junior y Semi-Senior.\n\n- Participar en revisiones de código, decisiones de arquitectura y definición de buenas prácticas de desarrollo.\n\n1. Formación académica\n\n- Bachiller o titulado en Ingeniería de Sistemas, Ingeniería de Software, Informática, Computación o carreras afines.\n\n2. Experiencia requerida\n\n- Experiencia profesional de mínimo 4 años en desarrollo de software Full Stack.\n\n- Experiencia comprobada en desarrollo frontend con Angular y arquitectura de microfrontends.\n\n- Experiencia en implementación de microservicios y Backend for Frontend (BFF) utilizando Java.\n\n- Experiencia definiendo y gestionando contratos de integración entre diferentes equipos de desarrollo.\n\n- Experiencia participando en decisiones técnicas y definición de estándares de desarrollo.\n\n3. Conocimientos técnicos indispensables\nFrontend\n\n- Dominio de Angular.\n\n- Experiencia en arquitectura de microfrontends.\n\n- Manejo de Module Federation.\n\n- Capacidad para diseñar e implementar módulos remotos e integrarlos dentro de arquitecturas distribuidas.\n\nBackend\n\n- Dominio de Java.\n\n- Experiencia desarrollando microservicios y arquitecturas BFF.\n\n- Diseño e implementación de servicios backend orientados a la integración con diferentes aplicaciones y equipos.\n\nIntegración y contratos\n\n- Dominio de OpenAPI para definición y documentación de contratos de servicios.\n\n- Experiencia en definición, versionamiento y mantenimiento de contratos de integración entre equipos.\n\n- Implementación de pruebas de contrato automatizadas e integración en pipelines CI/CD.\n\n- Conocimiento de estrategias de manejo de latencia, tolerancia a fallos y degradación controlada de servicios.\n\n4. Conocimientos técnicos deseables\n\n- Experiencia trabajando con servicios y componentes de AWS.\n\n- Conocimientos de pruebas automatizadas de frontend.\n\n- Experiencia implementando soluciones de observabilidad para servicios y aplicaciones.\n\n- Conocimientos de monitoreo de rendimiento y análisis de comportamiento de servicios distribuidos.\n\nOriginally posted on Himalayas"
     }
   ]
 }
