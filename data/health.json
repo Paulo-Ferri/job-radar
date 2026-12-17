@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:17:56.590Z",
+  "generated_at": "2026-12-17T10:17:51.115Z",
   "boards": {
     "greenhouse:engine": {
       "name": "Engine",
@@ -7,7 +7,7 @@
       "jobs": 79,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:canonical": {
       "name": "Canonical",
@@ -15,23 +15,23 @@
       "jobs": 320,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:lumimeds": {
       "name": "Lumimeds",
       "ok": true,
-      "jobs": 28,
+      "jobs": 27,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:vtex": {
       "name": "VTEX",
       "ok": true,
-      "jobs": 25,
+      "jobs": 31,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:arenaim": {
       "name": "Arena.im",
@@ -39,15 +39,15 @@
       "jobs": 12,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:gitlab": {
       "name": "GitLab",
       "ok": true,
-      "jobs": 236,
+      "jobs": 238,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:gympass": {
       "name": "Wellhub",
@@ -55,15 +55,15 @@
       "jobs": 74,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:clara": {
       "name": "Clara",
       "ok": true,
-      "jobs": 125,
+      "jobs": 120,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:ilia": {
       "name": "ília",
@@ -71,15 +71,15 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:monks": {
       "name": "Monks",
       "ok": true,
-      "jobs": 311,
+      "jobs": 318,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:coinbase": {
       "name": "Coinbase",
@@ -87,47 +87,47 @@
       "jobs": 225,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:brex": {
       "name": "Brex",
       "ok": true,
-      "jobs": 273,
+      "jobs": 274,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:vercel": {
       "name": "Vercel",
       "ok": true,
-      "jobs": 77,
+      "jobs": 78,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:grafanalabs": {
       "name": "Grafana Labs",
       "ok": true,
-      "jobs": 121,
+      "jobs": 119,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:sezzle": {
       "name": "Sezzle",
       "ok": true,
-      "jobs": 161,
+      "jobs": 162,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:jusbrasil": {
       "name": "Jusbrasil",
       "ok": true,
-      "jobs": 18,
+      "jobs": 19,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:rdstation": {
       "name": "RD Station",
@@ -135,15 +135,15 @@
       "jobs": 1,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:cloudbeds": {
       "name": "Cloudbeds",
       "ok": true,
-      "jobs": 50,
+      "jobs": 51,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:yalochatinc": {
       "name": "Yalo",
@@ -151,7 +151,7 @@
       "jobs": 5,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:cobre": {
       "name": "Cobre",
@@ -159,7 +159,7 @@
       "jobs": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:kardfinancialinc": {
       "name": "Kard Financial",
@@ -167,31 +167,31 @@
       "jobs": 3,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:alphasights": {
       "name": "AlphaSights",
       "ok": true,
-      "jobs": 67,
+      "jobs": 68,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:encora10": {
       "name": "Encora",
       "ok": true,
-      "jobs": 272,
+      "jobs": 271,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:moduscreate": {
       "name": "Modus Create",
       "ok": true,
-      "jobs": 20,
+      "jobs": 19,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:amplemarket": {
       "name": "Amplemarket",
@@ -199,7 +199,7 @@
       "jobs": 16,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:aestudio": {
       "name": "AE Studio",
@@ -207,23 +207,23 @@
       "jobs": 8,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:thrivecart": {
       "name": "ThriveCart",
       "ok": true,
-      "jobs": 3,
+      "jobs": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:coderoad": {
       "name": "CodeRoad",
       "ok": true,
-      "jobs": 17,
+      "jobs": 18,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:arcoeducacao": {
       "name": "Arco Educação",
@@ -231,55 +231,55 @@
       "jobs": 15,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:automatticcareers": {
       "name": "Automattic",
       "ok": false,
       "jobs": 0,
       "error": "http_404",
-      "consecutive_failures": 19,
+      "consecutive_failures": 20,
       "last_ok_at": "2026-11-27T10:17:50.257Z"
     },
     "greenhouse:stripe": {
       "name": "Stripe",
       "ok": true,
-      "jobs": 734,
+      "jobs": 737,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:cloudflare": {
       "name": "Cloudflare",
       "ok": true,
-      "jobs": 552,
+      "jobs": 554,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:datadog": {
       "name": "Datadog",
       "ok": true,
-      "jobs": 401,
+      "jobs": 402,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:elastic": {
       "name": "Elastic",
       "ok": true,
-      "jobs": 302,
+      "jobs": 310,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:mongodb": {
       "name": "MongoDB",
       "ok": true,
-      "jobs": 452,
+      "jobs": 449,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:sourcegraph91": {
       "name": "Sourcegraph",
@@ -287,7 +287,7 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:netlify": {
       "name": "Netlify",
@@ -295,23 +295,23 @@
       "jobs": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:figma": {
       "name": "Figma",
       "ok": true,
-      "jobs": 153,
+      "jobs": 155,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:realtimeboardglobal": {
       "name": "Miro",
       "ok": true,
-      "jobs": 11,
+      "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:airtable": {
       "name": "Airtable",
@@ -319,55 +319,55 @@
       "jobs": 11,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:mercury": {
       "name": "Mercury",
       "ok": true,
-      "jobs": 63,
+      "jobs": 65,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:affirm": {
       "name": "Affirm",
       "ok": true,
-      "jobs": 220,
+      "jobs": 218,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:chime": {
       "name": "Chime",
       "ok": true,
-      "jobs": 76,
+      "jobs": 77,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:robinhood": {
       "name": "Robinhood",
       "ok": true,
-      "jobs": 186,
+      "jobs": 212,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:binance": {
       "name": "Binance",
       "ok": true,
-      "jobs": 235,
+      "jobs": 236,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:okx": {
       "name": "OKX",
       "ok": true,
-      "jobs": 403,
+      "jobs": 408,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:consensys": {
       "name": "Consensys (MetaMask)",
@@ -375,7 +375,7 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:fireblocks": {
       "name": "Fireblocks",
@@ -383,31 +383,31 @@
       "jobs": 39,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:newrelic": {
       "name": "New Relic",
       "ok": true,
-      "jobs": 43,
+      "jobs": 40,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:pagerduty": {
       "name": "PagerDuty",
       "ok": true,
-      "jobs": 52,
+      "jobs": 54,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:twilio": {
       "name": "Twilio",
       "ok": true,
-      "jobs": 102,
+      "jobs": 105,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:mattermost": {
       "name": "Mattermost",
@@ -415,15 +415,15 @@
       "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:circleci": {
       "name": "CircleCI",
       "ok": true,
-      "jobs": 18,
+      "jobs": 19,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:jetbrains": {
       "name": "JetBrains",
@@ -431,23 +431,23 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:algolia": {
       "name": "Algolia",
       "ok": true,
-      "jobs": 23,
+      "jobs": 21,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:contentful": {
       "name": "Contentful",
       "ok": true,
-      "jobs": 47,
+      "jobs": 45,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:storyblok": {
       "name": "Storyblok",
@@ -455,7 +455,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:typeform": {
       "name": "Typeform",
@@ -463,23 +463,23 @@
       "jobs": 6,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:customerio": {
       "name": "Customer.io",
       "ok": true,
-      "jobs": 17,
+      "jobs": 14,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:mozilla": {
       "name": "Mozilla",
       "ok": true,
-      "jobs": 161,
+      "jobs": 158,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:wikimedia": {
       "name": "Wikimedia Foundation",
@@ -487,23 +487,23 @@
       "jobs": 15,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:discord": {
       "name": "Discord",
       "ok": true,
-      "jobs": 26,
+      "jobs": 25,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:reddit": {
       "name": "Reddit",
       "ok": true,
-      "jobs": 183,
+      "jobs": 180,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:dropbox": {
       "name": "Dropbox",
@@ -511,15 +511,15 @@
       "jobs": 81,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:hubspotjobs": {
       "name": "HubSpot",
       "ok": true,
-      "jobs": 36,
+      "jobs": 35,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:intercom": {
       "name": "Intercom",
@@ -527,7 +527,7 @@
       "jobs": 151,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:calendly": {
       "name": "Calendly",
@@ -535,23 +535,23 @@
       "jobs": 2,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:asana": {
       "name": "Asana",
       "ok": true,
-      "jobs": 120,
+      "jobs": 119,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:okta": {
       "name": "Okta",
       "ok": true,
-      "jobs": 343,
+      "jobs": 337,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:bitwarden": {
       "name": "Bitwarden",
@@ -559,15 +559,15 @@
       "jobs": 27,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:proton": {
       "name": "Proton",
       "ok": true,
-      "jobs": 45,
+      "jobs": 44,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:cockroachlabs": {
       "name": "Cockroach Labs",
@@ -575,7 +575,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:planetscale": {
       "name": "PlanetScale",
@@ -583,55 +583,55 @@
       "jobs": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:fivetran": {
       "name": "Fivetran",
       "ok": true,
-      "jobs": 168,
+      "jobs": 173,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:quintoandar": {
       "name": "QuintoAndar",
       "ok": true,
-      "jobs": 88,
+      "jobs": 87,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:wildlifestudios": {
       "name": "Wildlife Studios",
       "ok": true,
-      "jobs": 10,
+      "jobs": 11,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:stone": {
       "name": "Stone",
       "ok": true,
-      "jobs": 200,
+      "jobs": 197,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:ifoodcarreiras": {
       "name": "iFood",
       "ok": true,
-      "jobs": 80,
+      "jobs": 79,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:c6bank": {
       "name": "C6 Bank",
       "ok": true,
-      "jobs": 170,
+      "jobs": 173,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:hotmartcareersbr": {
       "name": "Hotmart",
@@ -639,7 +639,7 @@
       "jobs": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:hotmartcareersesp": {
       "name": "Hotmart (ESP)",
@@ -647,7 +647,7 @@
       "jobs": 3,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:zupinnovation": {
       "name": "Zup",
@@ -655,7 +655,7 @@
       "jobs": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:ebanx": {
       "name": "EBANX",
@@ -663,7 +663,7 @@
       "jobs": 46,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:blip-global": {
       "name": "Blip",
@@ -671,39 +671,39 @@
       "jobs": 8,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:agibank": {
       "name": "Agibank",
       "ok": true,
-      "jobs": 87,
+      "jobs": 94,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:inter": {
       "name": "Banco Inter",
       "ok": true,
-      "jobs": 83,
+      "jobs": 82,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:thoughtworks": {
       "name": "Thoughtworks",
       "ok": false,
       "jobs": 0,
       "error": "http_404",
-      "consecutive_failures": 23,
+      "consecutive_failures": 24,
       "last_ok_at": "2026-11-23T10:18:07.920Z"
     },
     "greenhouse:wizeline": {
       "name": "Wizeline",
       "ok": true,
-      "jobs": 33,
+      "jobs": 32,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:arionkoder": {
       "name": "Arionkoder",
@@ -711,15 +711,15 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "greenhouse:lokainc": {
       "name": "Loka",
       "ok": true,
-      "jobs": 11,
+      "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:caliza-financial-technologies": {
       "name": "Caliza",
@@ -727,7 +727,7 @@
       "jobs": 17,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:tractian": {
       "name": "Tractian",
@@ -735,15 +735,15 @@
       "jobs": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:ciandt": {
       "name": "CI&T",
       "ok": true,
-      "jobs": 76,
+      "jobs": 75,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:oowlish": {
       "name": "Oowlish",
@@ -751,15 +751,15 @@
       "jobs": 13,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:fly": {
       "name": "Fly.io",
       "ok": true,
-      "jobs": 2,
+      "jobs": 1,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:airtm": {
       "name": "Airtm",
@@ -767,7 +767,7 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:contentsquare": {
       "name": "Contentsquare",
@@ -775,15 +775,15 @@
       "jobs": 21,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:neon": {
       "name": "Neon",
       "ok": true,
-      "jobs": 7,
+      "jobs": 6,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:tryjeeves": {
       "name": "Jeeves",
@@ -791,7 +791,7 @@
       "jobs": 89,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:kavak": {
       "name": "Kavak",
@@ -799,7 +799,7 @@
       "jobs": 2,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:flashapp": {
       "name": "Flash",
@@ -807,7 +807,7 @@
       "jobs": 13,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:swile": {
       "name": "Swile",
@@ -815,7 +815,7 @@
       "jobs": 20,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:bluecoding": {
       "name": "Blue Coding",
@@ -823,7 +823,7 @@
       "jobs": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "lever:bluelightconsulting": {
       "name": "Bluelight Consulting",
@@ -831,7 +831,7 @@
       "jobs": 1357,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:kraken.com": {
       "name": "Kraken",
@@ -839,23 +839,23 @@
       "jobs": 45,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:truelogic": {
       "name": "Truelogic",
       "ok": true,
-      "jobs": 83,
+      "jobs": 75,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:savvy": {
       "name": "Savvy",
       "ok": true,
-      "jobs": 38,
+      "jobs": 39,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:infisical": {
       "name": "Infisical",
@@ -863,23 +863,23 @@
       "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:elevenlabs": {
       "name": "ElevenLabs",
       "ok": true,
-      "jobs": 93,
+      "jobs": 90,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:supabase": {
       "name": "Supabase",
       "ok": true,
-      "jobs": 82,
+      "jobs": 81,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:railway": {
       "name": "Railway",
@@ -887,7 +887,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:kamino": {
       "name": "Kamino",
@@ -895,7 +895,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:nango": {
       "name": "Nango",
@@ -903,7 +903,7 @@
       "jobs": 2,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:sardine": {
       "name": "Sardine",
@@ -911,7 +911,7 @@
       "jobs": 34,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:alternativepayments": {
       "name": "Alternative Payments",
@@ -919,7 +919,7 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:trustly": {
       "name": "Trustly",
@@ -927,15 +927,15 @@
       "jobs": 44,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:dualentry": {
       "name": "DualEntry",
       "ok": true,
-      "jobs": 65,
+      "jobs": 63,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:archy": {
       "name": "Archy",
@@ -943,15 +943,15 @@
       "jobs": 11,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:oscilar": {
       "name": "Oscilar",
       "ok": true,
-      "jobs": 23,
+      "jobs": 20,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:wagmo": {
       "name": "Wagmo",
@@ -959,23 +959,23 @@
       "jobs": 9,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:sensor-tower": {
       "name": "Sensor Tower",
       "ok": true,
-      "jobs": 71,
+      "jobs": 70,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:zapier": {
       "name": "Zapier",
       "ok": true,
-      "jobs": 4,
+      "jobs": 3,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:oyster": {
       "name": "Oyster",
@@ -983,15 +983,15 @@
       "jobs": 16,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:posthog": {
       "name": "PostHog",
       "ok": true,
-      "jobs": 11,
+      "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:linear": {
       "name": "Linear",
@@ -999,31 +999,31 @@
       "jobs": 32,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:notion": {
       "name": "Notion",
       "ok": true,
-      "jobs": 169,
+      "jobs": 171,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:webflow": {
       "name": "Webflow",
       "ok": true,
-      "jobs": 21,
+      "jobs": 20,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:plaid": {
       "name": "Plaid",
       "ok": true,
-      "jobs": 134,
+      "jobs": 133,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:ramp": {
       "name": "Ramp",
@@ -1031,7 +1031,7 @@
       "jobs": 185,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:consensys": {
       "name": "Consensys",
@@ -1039,7 +1039,7 @@
       "jobs": 3,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:alchemy": {
       "name": "Alchemy",
@@ -1047,7 +1047,7 @@
       "jobs": 14,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:phantom": {
       "name": "Phantom",
@@ -1055,7 +1055,7 @@
       "jobs": 17,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:uniswap": {
       "name": "Uniswap Labs",
@@ -1063,7 +1063,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:ledger": {
       "name": "Ledger",
@@ -1071,7 +1071,7 @@
       "jobs": 15,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:sentry": {
       "name": "Sentry",
@@ -1079,23 +1079,23 @@
       "jobs": 38,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:docker": {
       "name": "Docker",
       "ok": true,
-      "jobs": 26,
+      "jobs": 25,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:sanity": {
       "name": "Sanity",
       "ok": true,
-      "jobs": 36,
+      "jobs": 35,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:buffer": {
       "name": "Buffer",
@@ -1103,7 +1103,7 @@
       "jobs": 2,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:close": {
       "name": "Close",
@@ -1111,7 +1111,7 @@
       "jobs": 1,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:helpscout": {
       "name": "Help Scout",
@@ -1119,7 +1119,7 @@
       "jobs": 8,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:kit": {
       "name": "Kit",
@@ -1127,7 +1127,7 @@
       "jobs": 8,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:duck-duck-go": {
       "name": "DuckDuckGo",
@@ -1135,39 +1135,39 @@
       "jobs": 6,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:clickup": {
       "name": "ClickUp",
       "ok": true,
-      "jobs": 51,
+      "jobs": 43,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:monday.com": {
       "name": "Monday.com",
       "ok": true,
-      "jobs": 148,
+      "jobs": 149,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:1password": {
       "name": "1Password",
       "ok": true,
-      "jobs": 61,
+      "jobs": 60,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:temporal": {
       "name": "Temporal",
       "ok": true,
-      "jobs": 102,
+      "jobs": 101,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:apollo-graphql": {
       "name": "Apollo GraphQL",
@@ -1175,23 +1175,23 @@
       "jobs": 8,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:kong": {
       "name": "Kong",
       "ok": true,
-      "jobs": 132,
+      "jobs": 131,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:snyk": {
       "name": "Snyk",
       "ok": true,
-      "jobs": 34,
+      "jobs": 35,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:airbyte": {
       "name": "Airbyte",
@@ -1199,15 +1199,15 @@
       "jobs": 10,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:nubank": {
       "name": "Nubank",
       "ok": true,
-      "jobs": 92,
+      "jobs": 91,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:belvo": {
       "name": "Belvo",
@@ -1215,15 +1215,15 @@
       "jobs": 1,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "ashby:andela": {
       "name": "Andela",
       "ok": true,
-      "jobs": 1,
+      "jobs": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "workable:revstar": {
       "name": "RevStar",
@@ -1231,15 +1231,15 @@
       "jobs": 93,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "workable:minderacraft": {
       "name": "Mindera",
       "ok": true,
-      "jobs": 76,
+      "jobs": 78,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "workable:bask-health-1": {
       "name": "Bask Health",
@@ -1247,7 +1247,7 @@
       "jobs": 580,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "workable:huggingface": {
       "name": "Hugging Face",
@@ -1255,7 +1255,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "workable:azumo": {
       "name": "Azumo",
@@ -1263,15 +1263,15 @@
       "jobs": 57,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "smartrecruiters:psicro": {
       "name": "PSI CRO",
       "ok": true,
-      "jobs": 174,
+      "jobs": 171,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "smartrecruiters:applaudostudios": {
       "name": "Applaudo",
@@ -1279,31 +1279,31 @@
       "jobs": 38,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "smartrecruiters:wise": {
       "name": "Wise",
       "ok": true,
-      "jobs": 339,
+      "jobs": 327,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "smartrecruiters:canva": {
       "name": "Canva",
       "ok": true,
-      "jobs": 42,
+      "jobs": 41,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "recruitee:tether": {
       "name": "Tether",
       "ok": true,
-      "jobs": 182,
+      "jobs": 190,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "recruitee:curotec": {
       "name": "Curotec",
@@ -1311,7 +1311,7 @@
       "jobs": 12,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "recruitee:somniosoftware": {
       "name": "Somnio Software",
@@ -1319,15 +1319,15 @@
       "jobs": 11,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:warren": {
       "name": "Warren",
       "ok": true,
-      "jobs": 4,
+      "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:contaazul": {
       "name": "Conta Azul",
@@ -1335,31 +1335,31 @@
       "jobs": 13,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:olist": {
       "name": "Olist",
       "ok": true,
-      "jobs": 22,
+      "jobs": 20,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:nuvemshop-tiendanube": {
       "name": "Nuvemshop",
       "ok": true,
-      "jobs": 15,
+      "jobs": 16,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:loggi": {
       "name": "Loggi",
       "ok": true,
-      "jobs": 26,
+      "jobs": 25,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:alice": {
       "name": "Alice",
@@ -1367,7 +1367,7 @@
       "jobs": 7,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:unico": {
       "name": "Unico",
@@ -1375,15 +1375,15 @@
       "jobs": 1,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:dock": {
       "name": "Dock",
       "ok": true,
-      "jobs": 37,
+      "jobs": 40,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:cora": {
       "name": "Cora",
@@ -1391,31 +1391,31 @@
       "jobs": 6,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:alun": {
       "name": "Alura",
       "ok": true,
-      "jobs": 86,
+      "jobs": 85,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:db1": {
       "name": "DB1",
       "ok": true,
-      "jobs": 48,
+      "jobs": 47,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:objective": {
       "name": "Objective",
       "ok": true,
-      "jobs": 15,
+      "jobs": 14,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:venturus": {
       "name": "Venturus",
@@ -1423,7 +1423,7 @@
       "jobs": 13,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:kanastra": {
       "name": "Kanastra",
@@ -1431,15 +1431,15 @@
       "jobs": 6,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:contabilizei": {
       "name": "Contabilizei",
       "ok": true,
-      "jobs": 55,
+      "jobs": 54,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:sympla": {
       "name": "Sympla",
@@ -1447,7 +1447,7 @@
       "jobs": 34,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "inhire:cobli": {
       "name": "Cobli",
@@ -1455,15 +1455,15 @@
       "jobs": 13,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "himalayas": {
       "name": "Himalayas",
       "ok": true,
-      "jobs": 380,
+      "jobs": 463,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "remoteok": {
       "name": "RemoteOK",
@@ -1471,15 +1471,15 @@
       "jobs": 100,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     },
     "wwr": {
       "name": "We Work Remotely",
       "ok": true,
-      "jobs": 455,
+      "jobs": 445,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-16T10:17:56.590Z"
+      "last_ok_at": "2026-12-17T10:17:51.115Z"
     }
   }
 }

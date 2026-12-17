@@ -1,13 +1,210 @@
 {
-  "generated_at": "2026-12-16T10:17:56.590Z",
+  "generated_at": "2026-12-17T10:17:51.115Z",
   "window_hours": 72,
   "stats": {
     "boards_ok": 183,
     "boards_failed": 2,
-    "jobs_seen": 11224,
-    "jobs_in_window": 15
+    "jobs_seen": 11281,
+    "jobs_in_window": 24
   },
   "jobs": [
+    {
+      "id": "himalayas:beon-tech/full-stack-engineer",
+      "source": "himalayas",
+      "company": "BEON.tech",
+      "title": "Full Stack Engineer",
+      "url": "https://himalayas.app/companies/beon-tech/jobs/full-stack-engineer",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-17T04:20:00.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": "5000 - 5000 USD monthly",
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "You'll have the opportunity to shape and scale a credit platform trusted by millions of members, driving its next stage of technical evolution. The role focuses on backend architecture, designing scalable services and APIs, optimizing performance, and building security and reliability into the platform. You'll also take ownership of features end-to-end, from backend implementation to mobile development using Expo and React Native, while improving integrations, automating operational processes, and leveraging AI tools to accelerate development. Working closely with Product and leadership, you'll have significant influence over technical decisions and the platform's long-term direction.\nSalary: Up to USD 5,000 per month\nRequirements\nMust have\n\n- 5+ years in Full Stack Engineering, backend-oriented\n\n- Strong backend experience with PHP and Laravel.\n\n- Solid API design and relational data modeling skills.\n\n- Strong backend and architecture experience. You can explain a consequential architecture decision, its tradeoffs, and how you rolled it out safely.\n\n- Experience modernizing a monolith incrementally (modules or services, no full rewrite) while keeping production stable.\n\n- Meaningful contributions to a production React Native app with TypeScript, including tracing bugs from the screen through the API to the data.\n\n- AI-first development: daily, hands-on use of coding agents and LLMs (e.g., Claude Code, Cursor) across planning, implementation, testing, review, and shipping, with a clear method for validating the output.\n\n- Experience improving performance and handling security and sensitive data in production.\n\n- Ability to work independently and take problems from ambiguous to shipped without close supervision.\n\nNice to have\n\n- Expo, including EAS builds and over-the-air updates.\n\n- Consumer fintech, credit, or other products handling sensitive consumer data.\n\n- Complex third-party integrations.\n\n- Automated support or operations workflows, with measurable time saved.\n\n- Python and LLM experience.\n\n- AWS experience.\n\nBenefits\n\n- USD compensation comparable to U.S.-based positions\n\n- A US$ 1,000 welcome package to get you started with the right gear\n\n- Flexible payments in crypto, wire transfer, Wise, PayPal, or Payoneer\n\n- Paid time off\n\n- Health insurance\n\n- Psychotherapy sessions\n\n- English conversation club & workshops\n\n- Unlimited reskilling in Udemy, Education IT & O'Reilly\n\n- AI Tools & Learning Program\n\n- Internet service\n\n- Co-working spaces\n\n- Trip to Headquarters in Buenos Aires\n\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:stefanini/fullstack-developer-1289348140",
+      "source": "himalayas",
+      "company": "Stefanini",
+      "title": "FullStack Developer",
+      "url": "https://himalayas.app/companies/stefanini/jobs/fullstack-developer-1289348140",
+      "location": "Colombia; Peru",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-17T02:23:57.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "¡Sé parte de Stefanini !\nEn Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.\n\n- Analizar requerimientos técnicos y funcionales.\n\n- Desarrollar componentes frontend y backend.\n\n- Diseñar, implementar y consumir APIs REST y SOAP.\n\n- Desarrollar aplicaciones móviles utilizando Flutter.\n\n- Implementar microservicios y servicios serverless en AWS.\n\n- Realizar integraciones con sistemas empresariales y servicios externos.\n\n- Participar en iniciativas de modernización y migración de aplicaciones.\n\n- Ejecutar pruebas unitarias y funcionales.\n\n- Documentar las soluciones y componentes desarrollados.\n\n- Gestionar incidencias y apoyar la resolución de problemas técnicos.\n\n- Acompañar los procesos de certificación y despliegue a producción.\n\n- Garantizar el cumplimiento de los estándares de calidad, seguridad y arquitectura definidos por el cliente.\n\nProfesional en Ingeniería de Sistemas, Software o carreras afines, con mínimo 5 años de experiencia en desarrollo de software y experiencia comprobada en desarrollo Full Stack.\nDebe contar con experiencia en desarrollo e integración de APIs y microservicios, participación en proyectos del sector bancario, financiero o de seguros, y trabajo bajo metodologías ágiles.\n\nConocimientos técnicos requeridos\n\n- Backend: Java 8, 11 y 17, Spring Boot, y Python.\n\n- Frontend: Angular, TypeScript, JavaScript, Angular Material y Bootstrap.\n\n- Desarrollo móvil: Flutter.\n\n- Arquitectura: Microservicios, arquitectura hexagonal y programación reactiva.\n\n- Cloud AWS: Lambda, Step Functions, API Gateway y DynamoDB.\n\n- Integraciones: API REST, SOAP e IBM API Connect.\n\n- Bases de datos relacionales: PostgreSQL, Oracle y MySQL.\n\n- Bases de datos NoSQL: DynamoDB.\n\n- Seguridad de APIs: OAuth 2.0, API Key y TLS.\n\n- Documentación: Swagger y OpenAPI.\n\n- Pruebas funcionales: Postman y SoapUI.\n\n- Control de versiones: Git, Bitbucket, GitLab y GitHub.\n\n- Metodologías ágiles: Scrum.\n\nCompetencias\nPensamiento analítico, resolución de problemas, autonomía, capacidad de aprendizaje, comunicación efectiva, adaptabilidad tecnológica, trabajo colaborativo y orientación a resultados.\nConocimientos deseables\n\n- Desarrollo asistido por inteligencia artificial.\n\n- Integración y despliegue continuo (CI/CD).\n\n- Modernización de aplicaciones legacy.\n\n- Patrones de diseño de software.\n\n- Conocimientos en servicios cloud de Azure.\n\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "greenhouse:monks:6291094004",
+      "source": "greenhouse",
+      "company": "Monks",
+      "title": "Full Stack Developer",
+      "url": "https://www.monks.com/careers/6291094004/job?gh_jid=6291094004",
+      "location": "Kuala Lumpur",
+      "workplace": "unknown",
+      "region_hint": "worldwide",
+      "published_at": "2026-12-17T00:39:06.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "ats",
+      "employment_type": null,
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your personal information during any recruitment process. While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website ( monks.com/careers ).\n\nRole summary\n\nWe need a Full-Stack TypeScript Developer to build and run Real Time Radar (and other ATF projects). You will work across the whole app: screens in React, server logic and the database, the AI chat agents, and the Google Cloud setup it runs on. Most of the work is shipping features in small pull requests, reviewing others' work, and keeping the app reliable as real clients start using it.\n\nResponsibilities\n\n- Build new features end to end, from the database table to the screen, following the project's module conventions.\n\n- Build and improve the AI chat agents that interview participants, call tools to save answers, and write summaries.\n\n- Keep AI output safe to use: check it against a schema, fall back to plain logic first, and handle slow or failed model calls.\n\n- Write database changes as Drizzle migrations that are safe to run on staging and production.\n\n- Build screens with Tessra, the Monks design system, in light and dark mode, and attach screenshots to UI pull requests.\n\n- Look after access control: who can see and change what, by role and by workspace, and record sensitive actions in the audit log.\n\n- Write and maintain unit and integration tests with Jest.\n\n- Run background jobs (scoring, report generation, release emails) through Cloud Tasks and Cloud Scheduler.\n\n- Deploy to staging and production on Cloud Run, and change infrastructure with Terraform.\n\n- Review teammates' pull requests and fix review findings on your own.\n\n- Write down design decisions as short ADRs (architecture decision records) and keep docs up to date.\n\nMust-have skills\n\n- TypeScript , written strictly, across front end and back end.\n\n- React and Next.js : Next.js 15 with the pages router, React 18, server-side rendering.\n\n- tRPC and Zod : typed API routes with input checked by Zod schemas.\n\n- PostgreSQL and Drizzle ORM : writing queries, designing tables, transactions and locking, and writing migrations by hand when needed.\n\n- Building with LLMs : prompts, tool calls, structured output checked by a schema, and handling timeouts and bad answers. Our main model is Gemini on Google Vertex AI.\n\n- Testing with Jest : unit tests with fakes for dependencies, plus integration tests against a real database.\n\n- Clean layered code : router, service and repository layers, dependency injection through constructors, and small focused modules.\n\n- Authentication and access control : next-auth sign-in (Google and email), role-based permissions, and not leaking data across clients.\n\n- Git and GitHub : small pull requests, code review, and GitHub Actions CI (lint, type check, tests, build).\n\n- Clear writing : short pull request descriptions, plain-English notes on decisions, and asking product questions instead of guessing.\n\nNice-to-have skills\n\n- Google Cloud : Cloud Run, Cloud SQL, Cloud Tasks and Scheduler, Cloud Storage, Secret Manager, IAP, and load balancers with Cloud Armor.\n\n- Terraform for cloud infrastructure, and Docker for local development and builds.\n\n- Google's Agent Development Kit (ADK) or other agent frameworks, and other model providers (Anthropic, OpenAI).\n\n- Tailwind CSS 4 and shadcn/Radix components; experience with a company design system.\n\n- Real-time features over WebSockets.\n\n- Email sending (SES, SendGrid or Resend) and PDF generation.\n\n- Speech-to-text for voice input in the browser.\n\n- Working with AI coding agents such as Claude Code: briefing them, reviewing their pull requests, and keeping their changes to the project's conventions.\n\n- Domain knowledge : consulting, marketing or advertising technology, or maturity and scoring models.\n\n#LI-CX1\nAbout Monks\n\nMonks is the global, digital-first, data-driven, unitary operating brand of S4Capital plc, where our culture centers on how we show up for the work and for one another. That begins with the commitment to strive for mastery—taking deep pride in our craft and creating work that sets the bar. In everyday execution, we drive momentum by choosing bold action rather than waiting for certainty. Above all, our teams are stronger together, bringing diverse perspectives into a unified team that communicates with clarity, trust, and mutual respect.\n\nThis commitment to craft and innovation translates directly into widespread industry acclaim: Monks was named a Contender in The Forrester Wave™: Global Marketing Services and a leader in the 2026 Gartner® Magic Quadrant™ for Global Digital Marketing Agencies. It ranks among Cannes Lions' Top 10 Creative Companies (2022-25) and remains the only partner featured in AdExchanger’s Programmatic Power Players list every year (2020-24). Named Adweek’s first AI Agency of the Year (2023) and The One Show’s inaugural AI Pioneer Organization (2025), Monks was also awarded Business Intelligence Group’s 2026 Excellence in Artificial Intelligence Award in the Human-Machine Interaction Team category. Additionally, Monks.Flow earned AI-based Marketing Solution of the Year at the 2026 AI Breakthrough Awards and a 2026 Global Generative AI Award in the Agentic Marketing Innovation category. Finally, Monks achieved a record-breaking number of FWAs and continues to hold the most of any partner.\n\nWe are an equal-opportunity employer committed to building a respectful and empowering work environment for all people to freely express themselves amongst colleagues who embrace diversity in all respects. Including fresh voices and unique points of view in all aspects of our business not only creates an environment where we can all "
+    },
+    {
+      "id": "himalayas:clera/freelance-senior-software-engineer-ai-agent-evaluation",
+      "source": "himalayas",
+      "company": "Clera",
+      "title": "Senior Software Engineer – AI Code Evaluation (Freelance Project)",
+      "url": "https://himalayas.app/companies/clera/jobs/freelance-senior-software-engineer-ai-agent-evaluation",
+      "location": "Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom, United States",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-17T00:38:20.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": null,
+      "hints": {
+        "years": [
+          10
+        ],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "Flexible remote freelance project | Up to $100 USD/hour | 10+ hours/week\nClera Labs is recruiting senior software engineers to bring deep technical judgment to an AI coding evaluation project with Sovrano AI. This project is for experienced individual contributors who know how to distinguish convincing-looking code from a correct, maintainable solution.\nYour work\n\n- Assess solutions to complex software engineering tasks and identify subtle defects, regressions and failure modes.\n\n- Compare agent outputs and explain which approach is technically stronger, including trade-offs and limitations.\n\n- Develop rigorous reference solutions, tests and evaluation criteria for realistic coding benchmarks.\n\n- Document findings clearly so researchers and engineers can understand where coding agents succeed or fail.\n\nYour experience\n\n- 10+ years of professional software engineering experience, or equivalent staff/principal-level technical depth.\n\n- Recent hands-on individual contributor experience with production systems.\n\n- Strong command of Python, TypeScript, Java or Go, with excellent code review, debugging and testing skills.\n\n- Clear, professional written English and strong technical reasoning.\n\n- Experience with complex codebases, CI, Docker or AI coding agents is a plus.\n\nEngagement\n\n- Independent contractor project, fully remote; minimum 10 hours/week.\n\n- Compensation up to $100 USD per hour depending on experience and project.\n\n- Work is based on technical tasks and evaluation deliverables, not a permanent full-time position.\n\n- The selection process includes a coding assessment to be completed independently, without AI assistance. Work must not contain confidential or proprietary material from previous employers or clients.\n\nYou must be based in one of the following countries: Argentina, Australia, Brazil, Canada, Denmark, Germany, Ireland, Netherlands, New Zealand, Norway, Poland, Romania, Sweden, Ukraine, United Kingdom or United States.\nUse the Apply button to be considered for this senior evaluation project.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:mcfadyen-digital/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-3801140115",
+      "source": "himalayas",
+      "company": "McFadyen Digital",
+      "title": "Senior Adobe Commerce / Magento UI Developer – Full-Stack Commerce & EDS",
+      "url": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-3801140115",
+      "location": "India",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T23:16:51.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          15
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Opportunity:\nDo you have strong hands-on experience with Adobe Commerce/Magento frontend development and a passion for building innovative eCommerce solutions? Are you interested in modern storefronts, Adobe Edge Delivery Services (EDS), headless commerce, composable architecture, and AI-assisted software development?\nWe are looking for a Senior Adobe Commerce / Magento UI Developer with strong expertise in Magento 2 / Adobe Commerce frontend development and the ability to contribute to modern storefront implementations.\nThe ideal candidate should have strong knowledge of Magento frontend architecture, custom themes, layout XML, PHTML templates, UI Components, JavaScript, HTML, CSS, and responsive web development.\nThe primary requirement is Magento UI expertise. The preferred full-stack combination is Magento UI + React/Next.js + Node.js/TypeScript, with the ability and willingness to work on Adobe Edge Delivery Services (EDS).\nThe role involves contributing to traditional Adobe Commerce implementations, modern storefront development using Adobe Edge Delivery Services, headless commerce, composable commerce, middleware/BFF services, and API-driven commerce integrations.\nCandidates with hands-on EDS experience will be preferred. However, strong Magento frontend developers with solid JavaScript fundamentals and a willingness to learn EDS will also be considered.\nCandidates should be comfortable using Claude, Claude Code, GitHub Copilot, Cursor, or equivalent AI-assisted development tools to improve engineering productivity while maintaining code quality, security, and maintainability.\nResponsibilities\nTop 5 Responsibilities\n\n-\nAdobe Commerce / Magento Frontend Development: Design, develop, customize, and maintain Adobe Commerce/Magento frontend applications, including custom themes, layout XML, PHTML templates, UI Components, JavaScript, LESS/CSS, and responsive user interfaces.\n\n-\nAdobe Edge Delivery Services (EDS) and Modern Storefront Development: Develop and enhance modern storefront experiences using Adobe Edge Delivery Services (EDS), including block development, component customization, client-side JavaScript, CSS, content integration, and performance optimization. Contribute to React.js / Next.js storefront implementations where applicable.\n\n-\nFull-Stack Development and Commerce Integrations: Develop or integrate Node.js / TypeScript middleware, Backend-for-Frontend (BFF) services, REST and GraphQL APIs, and integrations with Adobe Commerce and other commerce platforms based on project requirements.\n\n-\nTechnical Ownership and Engineering Quality: Independently analyze requirements, propose technical solutions, provide estimates, implement complex frontend changes, troubleshoot issues, optimize performance, conduct code reviews, and mentor junior developers.\n\n-\nAI-Assisted Development: Use Claude Code, GitHub Copilot, Cursor, or equivalent tools for code development, debugging, refactoring, testing, documentation, and technical analysis. Review and validate AI-generated code for correctness, security, maintainability, performance, and production readiness.\n\nAdditional Responsibilities\n\n- Develop and customize Magento 2 / Adobe Commerce themes, layouts, templates, blocks, widgets, and frontend UI Components.\n\n- Work with Magento frontend technologies, including RequireJS, Knockout.js, jQuery, LESS/CSS, and JavaScript.\n\n- Develop and maintain storefronts using Adobe Edge Delivery Services (EDS) , including reusable blocks, frontend components, JavaScript modules, CSS styling, and responsive layouts.\n\n- Work with EDS project structure, block-based development, content-driven rendering, and frontend customization.\n\n- Integrate EDS storefronts with Adobe Commerce services and APIs where applicable.\n\n- Collaborate with content and business teams to support EDS content authoring and publishing workflows.\n\n- Follow EDS development best practices, including lightweight JavaScript, reusable components, accessibility, and performance optimization.\n\n- Contribute to storefront modernization and migration initiatives involving Magento Luma, EDS, React.js / Next.js, and headless commerce architectures.\n\n- Troubleshoot Magento-specific frontend issues involving layouts, templates, JavaScript dependencies, static content deployment, and theme customization.\n\n- Optimize storefront performance, including Core Web Vitals, page load performance, frontend asset optimization, and caching behavior.\n\n- Participate in frontend technical design discussions, architecture reviews, estimations, and implementation planning.\n\n- Develop reusable, maintainable, secure, and scalable frontend components.\n\n- Integrate storefront applications with REST and GraphQL APIs.\n\n- Contribute to middleware/BFF services using Node.js and TypeScript where applicable.\n\n- Work with Adobe Commerce Cloud environments and deployment workflows where applicable.\n\n- Support commerce and marketplace integrations involving platforms such as commercetools and Mirakl.\n\n- Participate in peer code reviews and ensure adherence to coding standards, security practices, and engineering guidelines.\n\n- Develop and maintain unit tests, integration tests, and frontend automated tests where applicable.\n\n- Collaborate with Solution Architects, Technical Leads, Backend Developers, QA Engineers, DevOps teams, and business stakeholders.\n\n- Identify technical risks, propose solutions, and take ownership of assigned deliverables.\n\n- Mentor junior and mid-level developers and share technical knowledge.\n\n- Use AI-assisted development tools responsibly to improve engineering productivity, debugging, testing, documentation, and problem-solving.\n\nQualifications\nTop 5 Qualifications\n\n-\nStrong hands-on experience in Magento 2 / Adobe Commerce frontend development , including Luma-based theme customization, layout XML, PHTML templates, and UI Components.\n\n-\nStrong knowledge of Magento frontend technologies , including RequireJS, Knockout.js, jQuery, JavaScript, LESS/"
+    },
+    {
+      "id": "himalayas:mazzatech/3806-engenheiro-a-de-software-front-end-senior-senior-front-end-software-engi",
+      "source": "himalayas",
+      "company": "mazzatech",
+      "title": "3806: Engenheiro(a) de Software Front-End Sênior (Senior Front End Software Engi",
+      "url": "https://himalayas.app/companies/mazzatech/jobs/3806-engenheiro-a-de-software-front-end-senior-senior-front-end-software-engi",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T17:55:18.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Principais responsabilidades\n- Desenvolver e manter aplicações React (micro-frontends) e seus respectivos serviços BFF (Backend-for-Frontend), abrangendo todo o fluxo de roteamento, busca de dados e gerenciamento de estado da interface.\n- Projetar, desenvolver, testar, implementar, manter e aprimorar serviços, com foco em desempenho, escalabilidade e resiliência.\n- Trabalhar em parceria com as equipes de Produto e Design para desenvolver experiências altamente responsivas, intuitivas e modernas, que proporcionem uma excelente experiência aos clientes e estabeleçam um alto padrão para as aplicações web.\n- Dar suporte aos sistemas existentes, aprimorando funcionalidades, aumentando a capacidade de escala e adaptando as soluções às novas necessidades dos produtos.\n- Contribuir para o desenvolvimento de pacotes compartilhados de Front-End, incluindo componentes de interface (UI), utilitários HTTP e de busca de dados, além de tipagens utilizadas em múltiplas aplicações dentro do monorepo.\n- Atuar em um ambiente colaborativo e ágil, que prioriza as pessoas em vez de processos e tem foco total em produtividade.\n- Trabalhar com tecnologias de ponta e desafios técnicos em escala global.\nPerfil profissional – Requisitos\n- Formação superior em Ciência da Computação ou experiência profissional equivalente.\n- Experiência no desenvolvimento e na arquitetura de aplicações web modernas e complexas, preferencialmente utilizando React (versão 19 ou superior), incluindo bibliotecas de roteamento e busca de dados, como TanStack Router e TanStack Query.\n- Experiência no desenvolvimento de serviços Backend-for-Frontend (BFF) utilizando Node.js e TypeScript, trabalhando com REST e GraphQL (por exemplo, Apollo Client/Server), em colaboração com equipes de Back-End para definição de contratos, criação de mocks e aplicação das melhores práticas HTTP.\n- Conhecimento e experiência em ambientes monorepo (por exemplo, Turborepo e pnpm workspaces), com pacotes compartilhados entre múltiplas aplicações.\n- Experiência relevante no ecossistema React. Profissionais com conhecimento sólido em Angular ou Vue também serão considerados.\n- Domínio de diversos padrões e práticas de UX (User Experience). Conhecimento em bibliotecas de componentes, como MUI, será considerado um diferencial.\n- Boa compreensão do funcionamento interno dos navegadores (browsers).\n- Experiência com testes automatizados, unitários e de integração/comportamentais em aplicações Front-End, utilizando ferramentas como Vitest, Playwright, Testing Library e Mock Service Workers.\n- Experiência consolidada trabalhando em equipes modernas de desenvolvimento ágil de produtos, compostas por engenheiros, gerentes de produto e designers.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "wwr:m3usa-software-engineer-remote",
+      "source": "wwr",
+      "company": "M3USA",
+      "title": "Software Engineer (Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "USA Only",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T17:20:07.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Full-Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          2
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Headquarters: Creve Coeur, MO, United States\n\nCompany Description\nAbout M3: A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 Inc. is a publicly traded company on the Tokyo Stock Exchange (jp:2413, NIKKEI 225) with subsidiaries in major markets including the US, UK, Japan, South Korea, and China, and in 2020 was ranked in Forbes’ Global 2000 list. The M3 Group provides services to healthcare and the life science industry. In addition to market research, these services include medical education, ethical drug promotion, clinical development, job recruitment, and clinic appointment services. M3 has offices in Japan, UK, France, Germany, Brazil, Sweden, China, USA, and South Korea, as well as India.\nDue to our continued growth, we are hiring for a Software Engineer to join PracticeMatch, an M3 Company.\nAbout the Business Unit:\nPracticeMatch is the industry leader in providing practicing physician and resident/fellow data and services to in-house physician staffing professionals and offers a continuum of services designed to provide a clear competitive hiring advantage to health organizations.\nAs the physician recruiting industry evolves, PracticeMatch continues to innovate with new solutions for physician sourcing, developing sourcing solutions enhanced with the power of PracticeMatch databases. With an in-house staff of experts, telemarketing, email marketing, and direct marketing, PracticeMatch offers healthcare sourcing solutions and customer service unsurpassed in the industry.\nJob Description\n\n- Design and implement features for PracticeMatch products that drive impact for the business and its customers.\n\n- Contribute to the design of software systems, and review the code of other engineers.\n\n- Apply software engineering best practices, including automated testing, clean code, peer review, and documentation, to build maintainable and adaptable applications.\n\n- Improve the performance, security, and compliance of PracticeMatch products.\n\n- Contribute to the repository context, conventions, automated tests, quality gates, and executable plans that make agentic coding reliable.\n\n- Find repetitive or time-intensive engineering work that can move to AI-assisted or automated workflows, keeping human review where it protects quality, accuracy, and compliance.\n\n- Troubleshoot production web applications and help fix the causes of system problems.\n\n- Work with people inside and outside engineering to meet team and company objectives.\n\n- Contribute to projects that benefit M3 USA as a whole, collaborating across business units beyond your own team when the company needs it.\n\nQualifications\n\n- Associate or bachelor's degree in a relevant field, or equivalent experience in software engineering.\n\n- 2+ years of professional software development experience.\n\n- Able to review code in Python and TypeScript.\n\n- Clear communication with both technical and non-technical people.\n\n- Knowledge of ColdFusion and SQL Server, including stored procedures and relational database design, plus React and version control with Git, preferred,\n\n- Knowledge of the physician recruiting and sourcing domain, with a commitment to deepening it, preferred.\n\nAdditional Information\nCompany Emphasis on Agentic AI:\nM3 USA's engineering organization is committed to using agentic AI across the full engineering lifecycle, from planning and development through testing, deployment, and production operation. Engineers in this role use agentic coding with tools such as Claude Code and Codex, and apply generative AI to building systems, as a standard part of daily work. This includes reviewing what these tools produce: engineers are accountable for the correctness, quality, and security of AI-generated plans and code, and for curating the documentation and repository context that keep the tools effective over time. Active, daily use of agentic coding is a core expectation of the role.\nBenefits:\nA career opportunity with M3USA offers competitive wages, and benefits such as:\n\n- Health and Dental\n\n- Life, Accident and Disability Insurance\n\n- Prescription Plan\n\n- Flexible Spending Account\n\n- 401k Plan and Match\n\n- Paid Holidays and Vacation\n\n- Sick Days and Personal Day\n\n*M3 reserves the right to change this job description to meet the business needs of the organization\n#LI-MM1\n\n#LI-Remote\n\nTo apply: https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    {
+      "id": "himalayas:mazzatech/3807-engenheiro-a-de-software-front-end-senior-senior-front-end-software-engi",
+      "source": "himalayas",
+      "company": "mazzatech",
+      "title": "3807: Engenheiro(a) de Software Front-End Sênior (Senior Front End Software Engi",
+      "url": "https://himalayas.app/companies/mazzatech/jobs/3807-engenheiro-a-de-software-front-end-senior-senior-front-end-software-engi",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T08:35:09.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "Principais responsabilidades\n- Desenvolver e manter aplicações React (micro-frontends) e seus respectivos serviços BFF (Backend-for-Frontend), abrangendo todo o fluxo de roteamento, busca de dados e gerenciamento de estado da interface.\n- Projetar, desenvolver, testar, implementar, manter e aprimorar serviços, com foco em desempenho, escalabilidade e resiliência.\n- Trabalhar em parceria com as equipes de Produto e Design para desenvolver experiências altamente responsivas, intuitivas e modernas, que proporcionem uma excelente experiência aos clientes e estabeleçam um alto padrão para as aplicações web.\n- Dar suporte aos sistemas existentes, aprimorando funcionalidades, aumentando a capacidade de escala e adaptando as soluções às novas necessidades dos produtos.\n- Contribuir para o desenvolvimento de pacotes compartilhados de Front-End, incluindo componentes de interface (UI), utilitários HTTP e de busca de dados, além de tipagens utilizadas em múltiplas aplicações dentro do monorepo.\n- Atuar em um ambiente colaborativo e ágil, que prioriza as pessoas em vez de processos e tem foco total em produtividade.\n- Trabalhar com tecnologias de ponta e desafios técnicos em escala global.\nPerfil profissional – Requisitos\n- Formação superior em Ciência da Computação ou experiência profissional equivalente.\n- Experiência no desenvolvimento e na arquitetura de aplicações web modernas e complexas, preferencialmente utilizando React (versão 19 ou superior), incluindo bibliotecas de roteamento e busca de dados, como TanStack Router e TanStack Query.\n- Experiência no desenvolvimento de serviços Backend-for-Frontend (BFF) utilizando Node.js e TypeScript, trabalhando com REST e GraphQL (por exemplo, Apollo Client/Server), em colaboração com equipes de Back-End para definição de contratos, criação de mocks e aplicação das melhores práticas HTTP.\n- Conhecimento e experiência em ambientes monorepo (por exemplo, Turborepo e pnpm workspaces), com pacotes compartilhados entre múltiplas aplicações.\n- Experiência relevante no ecossistema React. Profissionais com conhecimento sólido em Angular ou Vue também serão considerados.\n- Domínio de diversos padrões e práticas de UX (User Experience). Conhecimento em bibliotecas de componentes, como MUI, será considerado um diferencial.\n- Boa compreensão do funcionamento interno dos navegadores (browsers).\n- Experiência com testes automatizados, unitários e de integração/comportamentais em aplicações Front-End, utilizando ferramentas como Vitest, Playwright, Testing Library e Mock Service Workers.\n- Experiência consolidada trabalhando em equipes modernas de desenvolvimento ágil de produtos, compostas por engenheiros, gerentes de produto e designers.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:segura/senior-software-engineer-remote-brazil",
+      "source": "himalayas",
+      "company": "Segura®",
+      "title": "Senior Software Engineer - Remote/Brazil",
+      "url": "https://himalayas.app/companies/segura/jobs/senior-software-engineer-remote-brazil",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-16T06:58:22.000Z",
+      "first_seen_at": "2026-12-17T10:17:51.115Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "At Segura™, we are building the future of identity and access management. Just as we lead the global market with our PAM, IAM, and DSM products, we are assembling an elite squad to build an innovative, stealth security product from scratch.\nWe are looking for a Senior Software Engineer who combines technical excellence, autonomy, and an unshakeable drive to ship high-quality software — someone who takes full ownership of what they build from concept to production.\nOur Vision on Engineering & AI\nThe game has changed. Tools like Claude Code and Codex aren’t just assistants; they are the new baseline. We don't write every line of code manually anymore. Most of our intellectual effort goes into architecture decisions and Spec-Driven Design (SDD). You will act as an AI-empowered builder: defining specs, orchestrating AI agents, and taking full ownership of code quality, security, and final delivery.\nIf you're proactive, take extreme ownership of what you build, and care more about real results than buzzwords, you'll feel at home here.\nResponsibilities\n\n- Drive Spec-Driven Design (SDD): Spend significant time crafting unambiguous technical specs, API contracts (OpenAPI, gRPC/Protobuf), and system behavior documents that feed both AI agents and system components.\n\n- Orchestrate AI-Assisted Development: Leverage AI agents (Claude Code, Codex) as your primary force multiplier to design and build full-stack features rapidly, taking responsibility for judgment, safety, and rigorous verification.\n\n- Build Resilient & Secure Architecture: Apply clean architectural patterns (Hexagonal, Ports & Adapters) to build resilient, scalable distributed systems that are secure by design.\n\n- Enforce Continuous Quality: Implement rigorous automated testing strategies (Unit, Integration, E2E) to validate code continuously — whether written manually or generated by AI.\n\n- Leverage Platform Infrastructure: Build cloud-native software designed to seamlessly integrate with our internal platform services (GKE, Istio, OPA, Flux v2, GitLab CI).\n\n- End-to-End Technical Ownership: Own feature lifecycle end-to-end, taking full accountability for architectural decisions, implementation quality, and production performance.\n\nRequirements\n\n- Language Agnostic Engineering Fundamentals: Strong background in computer science fundamentals, design patterns, and distributed systems — ready to adapt to our stack (Go, React, Postgres) smoothly.\n\n- AI-First Mindset & Daily Practice: Practical, daily experience using autonomous coding agents and LLM tools as a central part of your real development workflow.\n\n- Architectural Excellence: Practical mastery of decoupled, testable architectures (Clean Architecture, Hexagonal / Ports & Adapters) and Spec-Driven Design.\n\n- Defensive Development & Security Mindset: Deep understanding of software security concepts, building systems that proactively handle hostile environments and edge failures.\n\n- Testing Culture & Rigor: High proficiency in designing complete automated test suites (Unit, Integration, E2E) for continuous delivery.\n\n- Cloud-Native Awareness: Strong comprehension of how microservices operate in containerized environments (Kubernetes, service meshes, sidecars, configuration injection).\n\n- High Autonomy & Ownership: Proven track record of independently driving complex technical tasks to production with minimal supervision.\n\n- English Proficiency: Advanced technical writing and speaking skills to communicate decisions and collaborate clearly.\n\nNice to Have\n\n- Hands-on experience with Go, React, PostgreSQL, and gRPC/Protobuf.\n\n- Familiarity with cloud-native tooling such as Istio, Open Policy Agent (OPA), Keycloak, or Flux v2.\n\n- Prior experience building early-stage or greenfield products from zero to production (0 to 1).\n\n- Domain knowledge in Identity & Access Management (IAM), PAM, or cybersecurity.\n\n- Public technical contributions (Open Source, articles, talks, GitHub projects).\n\nBenefits:\n\n- Hiring Model: “CLT”;\n\n- Health Insurance (no employee co-payment);\n\n- Dental Insurance (no employee co-payment);\n\n- Meal benefit | CAJU card (R$1,210.00/month);\n\n- Home office allowance (R$100.00/month);\n\n- Wellhub (Gympass);\n\n- Birthday off;\n\n- English classes 100% covered by the company;\n\n- ALURA access for technical and personal/professional development courses;\n\n- All necessary equipment to perform your activities;\n\n- Fully remote position, with opportunities to visit the office in São Paulo when possible/wanted.\n\nOriginally posted on Himalayas"
+    },
     {
       "id": "himalayas:clicksign/desenvolvedor-a-front-end-senior",
       "source": "himalayas",
