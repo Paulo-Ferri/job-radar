@@ -1,13 +1,217 @@
 {
-  "generated_at": "2026-12-24T10:17:55.644Z",
+  "generated_at": "2026-12-25T10:17:57.527Z",
   "window_hours": 72,
   "stats": {
     "boards_ok": 181,
     "boards_failed": 4,
-    "jobs_seen": 10745,
-    "jobs_in_window": 21
+    "jobs_seen": 10755,
+    "jobs_in_window": 29
   },
   "jobs": [
+    {
+      "id": "himalayas:addvisor/desenvolvedor-fullstack",
+      "source": "himalayas",
+      "company": "Addvisor",
+      "title": "Desenvolvedor Fullstack",
+      "url": "https://himalayas.app/companies/addvisor/jobs/desenvolvedor-fullstack",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-25T06:03:24.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "Desenvolvedor Fullstack\n100% Remoto\nInglês Avançado para conversação\nRequisitos\nRequisitos técnicos\n\n- Experiência sólida em desenvolvimento Back-end com Node.js.\n\n- Experiência em desenvolvimento Front-end com React.\n\n- Conhecimento em desenvolvimento e integração de APIs REST.\n\n- Experiência com bancos de dados relacionais e/ou não relacionais.\n\n- Conhecimento em arquitetura de software, boas práticas de desenvolvimento e versionamento de código.\n\n- Capacidade de atuar de ponta a ponta no desenvolvimento de aplicações.\n\nDiferencial\n\n- Conhecimento ou experiência com RAG (Retrieval-Augmented Generation).\n\n- Familiaridade com soluções de Inteligência Artificial Generativa e integração com LLMs.\n\nIdioma\n• Inglês avançado para conversacao\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:avenga/fullstack-node-js-aws-serverless-engineer",
+      "source": "himalayas",
+      "company": "Avenga",
+      "title": "Fullstack Node.js / AWS Serverless Engineer",
+      "url": "https://himalayas.app/companies/avenga/jobs/fullstack-node-js-aws-serverless-engineer",
+      "location": "Argentina",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-25T05:07:16.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          4
+        ],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "Avenga is an international engineering firm helping businesses operate with AI at the core. With 6,000+ experts worldwide, we combine engineering expertise with AI-native thinking to turn ambitious ideas into real-world impact across industries, technologies, and markets.\nAt the core of the role\nWe are looking for an experienced backend-oriented Fullstack Developer Tech Lead to join our team and lead the modernization of an industrial software platform.\nIn this role, you will drive the migration of an existing application built on .NET Core 3.1 to a modern, scalable architecture using Angular for the frontend and AWS Lambda (Node.js/TypeScript) for the backend.\nCore skills you’ll bring\n\n- 4+ years of professional experience in Fullstack Development or Backend/Frontend Development, with ownership of end-to-end features.\n\n- Proven experience developing APIs using Node.js, preferably with TypeScript.\n\n- Strong hands-on experience with C#/.NET, preferably .NET Core 3.1, including legacy application modernization and migration.\n\n- Solid experience with Angular (preferably Angular 12+), TypeScript, and RxJS.\n\n- Good understanding of frontend architecture, including modules, services, component design, and state management.\n\n- Hands-on experience with AWS Lambda and serverless application development.\n\n- Practical knowledge of AWS services, particularly API Gateway, Lambda, IAM, and CloudWatch.\n\n- Experience designing and integrating REST APIs using OpenAPI/Swagger.\n\n- Understanding of API security standards, including OAuth 2.0, OpenID Connect (OIDC), and JWT.\n\n- Experience working with relational and/or NoSQL databases, including data modeling, indexing, and performance optimization.\n\n- Experience implementing CI/CD pipelines using GitHub Actions, GitLab CI, Jenkins, or similar tools.\n\n- Familiarity with Infrastructure as Code tools such as AWS CDK, Terraform, or CloudFormation.\n\n- English-intermediate.\n\nNice-to-have\n\n- Experience in industrial environments and IoT technologies (telemetry, machine events, SCADA/MES) and/or AWS IoT Core.\n\n- Practical knowledge of Overall Equipment Effectiveness (OEE) and manufacturing KPIs, including dashboard development for monitoring trends, production losses, downtime, and scrap.\n\n- Experience with event-driven architectures using technologies such as Amazon Kinesis, Apache Kafka, or Amazon EventBridge, as well as WebSockets and MQTT.\n\n- Experience with advanced observability practices, including OpenTelemetry and distributed tracing, and a basic understanding of Site Reliability Engineering (SRE) principles.\n\n- Experience with security and compliance in industrial environments, including IEC 62443 or ISO 27001 standards.\n\nThe impact you'll create\n\n- Design and implement scalable, maintainable solutions using Angular, Node.js, TypeScript, and AWS serverless technologies.\n\n- Lead the modernization of an existing .NET Core 3.1 application, defining an incremental migration strategy, technical roadmap, and architectural improvements.\n\n- Develop reusable Angular components, interactive dashboards, forms, and data visualizations while ensuring excellent application performance and usability.\n\n- Design and build serverless backend services using AWS Lambda, API Gateway, and other AWS services.\n\n- Develop and maintain secure REST APIs, following best practices for API design, versioning, authentication, authorization, and error handling.\n\n- Integrate the platform with IoT systems to process machine telemetry, production events, and operational data.\n\n- Implement business logic for manufacturing KPIs, including equipment availability, performance, quality, downtime, and production efficiency.\n\n- Design solutions for processing and visualizing near-real-time and historical manufacturing data.\n\n- Establish and maintain CI/CD pipelines, Infrastructure as Code (IaC), and automated deployment processes.\n\n- Implement monitoring, logging, distributed tracing, and alerting to ensure system reliability and observability.\n\n- Apply security best practices, including AWS IAM, secrets management, authentication, authorization, and OWASP guidelines.\n\nPeople are at the core of Avenga . We provide equal opportunities regardless of race, ethnicity, gender identity, sexual orientation, disability, age, religion, or any other characteristic. We are committed to a respectful environment where everyone can be themselves, share their ideas, and feel that they belong.\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:shapedigital/desenvolvedor-full-stack",
+      "source": "himalayas",
+      "company": "Shape",
+      "title": "Desenvolvedor Full-Stack",
+      "url": "https://himalayas.app/companies/shapedigital/jobs/desenvolvedor-full-stack",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-25T02:13:23.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "The Full Stack Developer gathers user requirements, writes and codes using an agile methodology, and continuously updates the back-end code of the product. Collaborates with internal stakeholders, the development team, and Scrum Master to develop, design, build, and launch the product.\nResponsibilities:\n\n- Works on systems analysis and programming assignments;\n\n-\nModels and tools: Builds applications according to the design; Works on complex systems analysis and programming assignments; expected to independently determine solutions; Develops high quality, well documented, and efficient code;\n\n-\nStrategy: works closely with end-users to identify issues and capture business requirements; Work closely with frontend developers to design and develop functional APIs, complete with good performance;\n\n-\nData usage: Performs appropriate development and testing activities; Designs and develops the business logic and backend systems of the product; Understands existing software systems and is able to connect the application to data sources;\n\n-\nBusiness intuition: derive business value drivers together with business domain experts;\n\n-\nValue assurance: work with business process owners to validate outputs; Deploys regular releases in an agile approach.\n\n-\nData usage: Experience with relational and non-relational databases, as well as past working knowledge with cloud (+ Azure);\n\n-\nAgile skills: Experience working on a collaborative Agile product team;\n\nRequirements:\n\n- Python experience;\n\n- Experience with architecture;\n\n- Experience with DevOps and Docker;\n\n- Knowledge of Frontend development frameworks such as Angular, React and/or Vue.js ;\n\n- Significant experience writing and using RESTful API services and large-scale apps to improve performance;\n\n- Ability to create effective unit and integration tests ;\n\n- Strong ability to understand user's needs and problem-solving ;\n\n- Ensures the code follows good practices on software engineering and industry standards;\n\n- Understands the concepts around automated software testing and develop unit tests and effective integration;\n\n- Advanced English;\n\nBenefits:\n\n-\nPPR (Profit Sharing): Possibility of extra compensation based on the company’s results, according to your performance.\n\n-\nHealth and Dental Plan: To ensure your care and well-being!\n\n-\nFlexible Benefit: Receive an amount that can be used according to your needs, including food, transportation, education, culture, and health. You decide how to use it!\n\n-\nFlexible Hours: Work at the best time for you and have a better quality of life.\n\n-\nMassages and Manicure in the Office: So you can relax and feel good about yourself.\n\n-\nTotalPass: To keep your health in check and take care of your body.\n\n-\nZenklub: Access to mental health and emotional well-being support.\n\n-\nInclusive Environment: We value diversity and always strive to create a space where everyone can be authentic, respected, and feel part of something bigger.\n\n-\nDay off in Your Birthday Month: A day off in your birthday month to celebrate in any way you prefer\n\n-\nExtended Maternity/Paternity Leave: So you can enjoy this important time with your family, with peace of mind that your professional life will remain well-supported.\n\n-\nChildcare Assistance: To support you with the care of your young children.\n\n-\nContinuous Individualized Development Support: We offer support for your professional growth, respecting your personal needs and goals.\n\n-\nCulture and Well-being: We create an environment that values mental health, work-life balance, and encourages connection with culture.\n\nThe benefits provided with this position are not deducted from your paycheck!\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:quality-digital/pessoa-desenvolvedora-senior-full-stack",
+      "source": "himalayas",
+      "company": "Quality Digital",
+      "title": "PESSOA DESENVOLVEDORA SÊNIOR (FULL-STACK)",
+      "url": "https://himalayas.app/companies/quality-digital/jobs/pessoa-desenvolvedora-senior-full-stack",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-25T00:38:02.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          5,
+          10
+        ],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "Nós somos a Quality Digital ! Saiba mais sobre a gente:\n\n-\nUma frase que nos define - Somos especialistas em soluções de TI e apaixonados por inovação! 🚀\n\n-\nAo infinito e além - Somos #semfronteiras . Nosso time está espalhado pelo Brasil e pelo mundo 🌎\n\n-\nNossa cultura - Mesmo distantes, estamos juntos 🧡 Temos cerimônias para estarmos mais próximos, compartilhar conhecimento e ficar por dentro das novidades da nossa empresa!\n\n-\nSomos diversos - Um dos nossos compromissos é fazer da companhia um ambiente cada vez mais diverso, inclusivo e respeitoso, valorizando e promovendo a pluralidade. Por isso, aqui temos espaço para todas as pessoas, independente de raça, gênero, idade, orientação sexual, crença religiosa ou deficiência. 🏳️‍🌈👩🏾‍🦽\n\n-\nNosso objetivo - Potencializar os negócios dos nossos clientes através de soluções inovadoras e sustentáveis. Topa vir com a gente nessa? 🎯\n\nO que buscamos?\nBuscamos um profissional Sênior , com sólida experiência em desenvolvimento de sistemas, especialmente C#/.NET, React e tecnologias Web e Mobile . Conhecimentos em arquitetura de software, APIs, bancos de dados, cloud e boas práticas de desenvolvimento. Perfil analítico, proativo, com autonomia, pensamento crítico e capacidade de resolução de problemas. Boa comunicação, postura consultiva e facilidade de relacionamento com clientes e equipes multidisciplinares. Capacidade de compreender necessidades do negócio, propor soluções, compartilhar conhecimentos e garantir entregas de qualidade.\nComo será o seu dia a dia:\n\n- Desenvolvimento e manutenção de sistemas. Criar, evoluir e sustentar aplicações utilizando C#/.NET, React e tecnologias Web e Mobile\n\n- Análise de requisitos, Participar de reuniões com usuários e áreas de negócio para entender necessidades e propor soluções.\n\n- Desenvolver APIs, integrar sistemas e apoiar decisões técnicas relacionadas à arquitetura de software.\n\n- Atuar na resolução de incidentes, correção de falhas, otimização de desempenho e evolução das aplicações.\n\n- Mentorar sobre práticas, ferramentas e conceitos de testes, bem como atuar no refactor e apoiar o time de QA na construção de cenários complexos e automatizados;\n\n- Atuar na identificação de falhas de segurança geradas ou não no processo de desenvolvimento e apoiar na correção, gerar documentação mapeando o cenário identificado;\n\n- Conhecer bem modelos e práticas de arquitetura e quando necessário, apoiar o time de arquitetura na validação e desenho de soluções;\n\n- Acompanhar as métricas que o time usa e analisá-las sugerindo mudanças e no processos de planejamento e para alinhamentos;\n\n- Documentar e demonstrar soluções, desenvolvendo documentação, fluxogramas, layouts, diagramas, gráficos, comentários de código e código claro;\n\n- Irá se certificar de que a solução que está sendo construída atenderá as necessidades dos clientes e contém a aplicação de boas práticas.\n\nConhecimento avançado em:\n\n- Desenvolvimento de sistemas;\n\n- Mais de 10 anos em análise e desenvolvimento de sistemas, sendo pelo menos 5 anos com C#/.NET, incluindo .NET Framework, .NET Core e MVC .\n\n- Experiência com ReactJS, React Native, Angular, HTML5, CSS, PWA, PhoneGap e aplicações responsivas e adaptativas.\n\n- Capacidade de discutir e definir soluções Web e Mobile, aplicando padrões de projeto e boas práticas como SOLID e DDD.\n\n- Experiência no desenvolvimento e consumo de APIs RESTful e integração entre sistemas.]\n\n- Conhecimento em modelagem de dados e experiência com bancos relacionais e não relacionais, como Oracle 12g+, SQL Server e MongoDB\n\n- Experiência com tecnologias em nuvem (AWS e Azure) e desenvolvimento de aplicações utilizando Docker.\n\n- Conhecimento e experiência com ferramentas de mensageria e comunicação assíncrona, como Kafka e RabbitMQ.\n\n- Domínio de práticas de CI/CD, testes automatizados, testes unitários e desenvolvimento orientado a testes (TDD).\n\n- Familiaridade com padrões e protocolos de segurança, incluindo TLS, SSL, OAuth e OpenID.\n\n- Experiência com metodologias ágeis, levantamento e especificação de requisitos funcionais e técnicos, atendimento de demandas corretivas e evolutivas e apoio técnico a desenvolvedores.\n\nSerão diferenciais\n\n- Certificações Microsoft ou AWS.\n\n- Atuações em projetos de Arquitetura.\n\nHorário de Trabalho\n\n-\n08:00h às 17:30h (1:30 de almoço - das 11:30h às 13:00h)\n\n-\nRegime : 100% Remoto\n\nOBS.: Hey! Caso você não preencha todos os requisitos da vaga, te convidamos a se candidatar mesmo assim, ok? Faremos uma análise cuidadosa do seu perfil considerando todas as suas qualificações 😉\nInformações adicionais\nO que você vai encontrar aqui:\n\n- Um ambiente propício para aprendizado e crescimento profissional 🎯\n\n-\nAvaliação de desempenho e feedbacks , visando o desenvolvimento contínuo das nossas pessoas 📊\n\n-\nVale alimentação e/ou refeição para suas compras de mercado e refeições 🍴\n\n-\nAssistência médica e odontológica para que você e sua família estejam com a saúde em dia 💙\n\n-\nConvênio com farmácias para descontos em medicamentos 💊\n\n-\nAuxílio creche de acordo com política vigente 🍼\n\n-\nParceria com o SESC para programações variadas de cultura e lazer ✈\n\n-\nParcerias para seus estudos de idiomas, tecnologia e plataforma de cursos 📚\n\n-\nEmpréstimo consignado com taxas atrativas + programa de educação financeira 💰\n\n-\nUniversidade Corporativa e trilhas de conhecimento com conteúdos diversos de tecnologia, soft skills, tendências de mercado e muito mais 👨‍💻\n\n-\nPrograma de Indicações com possibilidade de prêmios e bonificações 🎁\n\n-\nSeguro de vida coletivo ⛑\n\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:coderio-co/sr-frontend-engineer",
+      "source": "himalayas",
+      "company": "Coderio",
+      "title": "Sr Frontend Engineer",
+      "url": "https://himalayas.app/companies/coderio-co/jobs/sr-frontend-engineer",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-24T21:42:05.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": null,
+      "hints": {
+        "years": [
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "🌍 About Us\nCoderio designs and delivers scalable digital solutions for global companies. We combine strong technical expertise with a product mindset to lead complex software initiatives end-to-end. We work with international clients, value autonomy and clear communication, and build long-term partnerships through technical excellence. 🔗 More information:\n💻 About the Project\nWe are looking for a Senior Front-End Engineer specialized in Design Systems to build, from scratch, the component library of a new design system for a leading global private wealth management firm. Starting from designs already defined in Figma, you will lead the technical implementation of reusable components that power a new authenticated portal for financial advisors and coexist with the client's existing platform. You will work embedded in the client's engineering team, alongside product designers and CMS engineers.\nResponsibilities\n\n- Component Library: Build, version, and maintain a modern, modular, and scalable component library in React and TypeScript from Figma specifications.\n\n- Tokens & Theming: Implement a design token architecture, theming, and consistent styles that can be consumed seamlessly within the client's existing portal.\n\n- Quality Standards: Ensure high standards of accessibility (WCAG 2.1 AA), performance, responsiveness, and cross-browser compatibility.\n\n- Documentation: Document components, usage patterns, and interactive examples in Storybook (or an equivalent tool) to ease adoption by other development teams.\n\n- Collaboration & Delivery: Work closely with product designers and CMS/Front-End engineers to ensure visual fidelity, visual and unit testing, and a smooth release cycle (internal NPM packages and CI/CD).\n\nRequirements\n\n- Experience: 5+ years in front-end development, with proven experience building or maintaining Design Systems / Component Libraries in production.\n\n- Core Stack: Expert command of React, TypeScript, semantic HTML, and modern CSS architecture (CSS Modules, Tailwind, Styled Components, or CSS tokens).\n\n- Design to Code: Experience translating complex Figma systems into reusable code, using Storybook, automated testing (Jest, React Testing Library, Playwright/Cypress, or visual regression), and library packaging/versioning.\n\n- Language: Advanced or fluent English, with excellent communication skills to act as a bridge between design and engineering.\n\n- Soft Skills: High autonomy and cultural adaptability to join a demanding product team.\n\nNice to Have\n\n- Experience integrating a new design system into an existing enterprise application or portal (coexistence strategies, micro-frontends, or style isolation).\n\n- Previous experience in financial applications, complex dashboards, or data visualization.\n\nBenefits\n\n- Remote Work: Collaborate in a dynamic environment from anywhere in LATAM.\n\n- High Impact: Long-term engagement building the visual foundation of a platform used by top-tier financial professionals.\n\n- Modern Engineering Culture: Work with a modern front-end stack (React, TypeScript, Storybook) alongside strong technical leadership.\n\n- Global Networking: Work within a collaborative international team.\n\n🤝 Why Join Coderio ?\nAt Coderio , we value talent and excellence. We are a remote-first company passionate about technology, collaboration, and fair compensation. We offer an inclusive, challenging environment with real growth opportunities. If you are a problem-solver who is motivated to design solutions that make a difference, we are waiting for you.\nApply now!\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:addvisor/desenvolvedor-fullstack-agents",
+      "source": "himalayas",
+      "company": "Addvisor",
+      "title": "Desenvolvedor Fullstack (agents)",
+      "url": "https://himalayas.app/companies/addvisor/jobs/desenvolvedor-fullstack-agents",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-24T20:55:22.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": true,
+        "mentions_typescript": false
+      },
+      "description": "Desenvolvedor Fullstack (agents)\n100% Remoto\nInglês Avançado para conversação\nRequisitos\n\n- Experiência sólida com Node.js.\n\n- Experiência no desenvolvimento, customização e implementação de AI Agents (Agentes de IA).\n\n- Conhecimento prático em OpenAI Codex e desenvolvimento de soluções utilizando LLMs.\n\n- Experiência com integração de APIs e desenvolvimento de aplicações customizadas.\n\n- Conhecimento em arquitetura de agentes, ferramentas (tools), workflows e automações.\n\n- Experiência com engenharia de software, versionamento e boas práticas de desenvolvimento.\n\nDiferenciais\n\n- Experiência com RAG (Retrieval-Augmented Generation).\n\n- Conhecimento em React / Full Stack.\n\n- Experiência com frameworks de desenvolvimento de agentes de IA.\n\nIdioma\n• Inglês avançado para conversação\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:virtasant/sr-fullstack-engineer",
+      "source": "himalayas",
+      "company": "Virtasant",
+      "title": "Sr. Fullstack Engineer",
+      "url": "https://himalayas.app/companies/virtasant/jobs/sr-fullstack-engineer",
+      "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-24T17:51:58.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [
+          3,
+          5,
+          7
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "About Virtasant\n\nVirtasant is a global technology services company with a network of over 4,000 technology professionals across 130+ countries. We specialize in cloud architecture, infrastructure, migration, and optimization, helping enterprises scale efficiently while maintaining cost control.\nOur clients range from Fortune 500 companies to fast-growing startups, relying on us to build high-performance infrastructure, optimize cloud environments, and enable continuous delivery at scale.\nAbout the role\nDesigns, troubleshoots, and maintains serverless, event-driven applications on AWS, built with Python (FastAPI) on the backend and React/TypeScript on the frontend. Supports existing business systems applications and their underlying infrastructure. Ensures that application design aligns with the organization’s strategic technology direction. Provides consultation with application design assistance, technical requirement specification, and level of effort estimates. Recommends strategies for improving system applications with a focus on ease of deployment, security, reliability, stability, and performance.\nFor this role, we can only consider candidates located in Latin America. Work hours are US East Coast office hours\nWhat You’ll Do\n\n- Drives the development of a global system and software architecture.\n\n- Contributes to business requirement definition and use case design as a technical expert.\n\n- Plans and executes “zero downtime” software deployments.\n\n- Converts business requirements into architectural designs and detailed technical designs.\n\n- Identifies tasks, effort, and dependencies based on software architecture and specifications\n\n- Drives optimal solution design, collaborating with product owners, architects, and cross-functional teams\n\n- Translates designs and specifications into software components and writes software code/components\n\n- Develops the data layer and objects using object-oriented design skills\n\n- Defines test cases, leads code reviews, and generates and maintains relevant documentation.\n\n- Develop and maintain continuous deployment architectures\n\n- Deploys services and applications to AWS\n\n- Serve on the on-call rotation with other engineers on the team\n\nWhat We’re Looking For\nMust-Have Experience\n\n- 5-7 years of software application development and design experience, including 3+ yrs with AWS serverless (Lambda, DynamoDB, EventBridge) and CI/CD.\n\n- Proficient in Python 3.12, FastAPI, Pydantic, Async Programming, REST APIs, NoSQL (DynamoDB via PynamoDB), cloud-based platforms, React, TypeScript, HTML; exposure to WebSockets\n\n- Understand fundamental principles of serverless architecture, REST APIs, document databases and design patterns, Multi-region deployment expertise.\n\n- Working knowledge of AWS serverless architecture leveraging: Lambda (Mangum/FastAPI), DynamoDB, API Gateway, S3, CloudFront, boto3, Serverless Framework, CloudFormation\n\n- Working knowledge of Datadog, AWS X-Ray, Lambda Powertools, Docker, React, Storybook, Async Python, Scrum\n\n- Code versioning with Git and GitHub Actions (shared reusable workflows); Poetry and Yarn workspaces for dependency management\n\n- Testing with pytest, moto, , Jest and Postman/Newman; linting with black, flake8, bandit\n\n- Event-driven design with EventBridge and CloudEvents, DynamoDB Streams; AWS AppConfig for configuration\n\nNice-to-haves\n\n- Working knowledge of Aurora, Logging Frameworks and Monitoring Tools (Datadog)\n\n- Familiarity with MongoDB, PostgreSQL, SNS/SQS.\n\n- Working knowledge of Amazon Connect (contact-center integrations)\n\nOur recruitment process\n\n- Recruiter interview (30 min)\n\n- Technical Interview (30 min)\n\n- Client Interview 1 (30 min)\n\n- Client Interview 2 (30 min)\n\n- Client Interview 3 (45min)\n\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:tech6-group/it-software-engineer",
+      "source": "himalayas",
+      "company": "Tech6 Group",
+      "title": "IT Software Engineer",
+      "url": "https://himalayas.app/companies/tech6-group/jobs/it-software-engineer",
+      "location": "Brazil",
+      "workplace": "remote",
+      "region_hint": "brazil",
+      "published_at": "2026-12-24T17:10:25.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Contractor",
+      "salary": null,
+      "hints": {
+        "years": [
+          2,
+          3,
+          5
+        ],
+        "mentions_react": true,
+        "mentions_typescript": true
+      },
+      "description": "As an IT Software Engineer, a typical day might include:\n1. Architecting solutions and execution through hands-on development, quality assurance, and prototyping\n2. Delivering code in an Agile framework using test-driven development methodologies.\n3. Participating in development life cycle activities like design, coding, testing, code review, production, release and production support.\n4. Partnering closely with product to craft great product experiences.\n5. Participating and promoting architectural initiatives, balancing long-term velocity with short-term customer needs\n\nWe Have:\n• A startup culture with enterprise resources\n• Cutting edge technology\n• Opportunity to create impact\n• A culture of innovation -- you’ll be surrounded by people who think outside the box and are constantly looking for ways to improve, just like you do!\n• An agile team with dedicated people – we care about you and work hard for each other!\nYou Have:\n1. Minimum of 5 years total experience delivering enterprise class web applications with at least 3 most recent years working with ES6/7 JavaScript, TypeScript and/or similar technologies\n2. 2-3 years of experience with Node.JS and Docker\n3. 3 years current experience building single page applications with popular JS frameworks and libraries (React, Angular, Ember, Babel, Webpack, Underscore, etc.)\n4. Previous experience with Microservices, preferably with frameworks such as Seneca.js or Moleculer\n5. Experience with AWS toolset and AWS Lambda or containerization tool experience preferred.\nCompetencies – Skills/Knowledge/Abilities:\n1. Innovator and experimenter. Strong desire to learn, push the envelope, and try new things\n2. Strong critical thinking and problem-solving skills\n3. Passion for quality and writing clean, solid, readable code that scales and performs well.\n4. Solid fundamental understanding of testing (including stubbing, functional, unit, and e2e)\n5. Practical experience building and consuming RESTful APIs\n6. Solid understanding of the full web technology stack (e.g. HTTP, cookies, asset loading, caching, REST)\n7. Experience using CI/CD tools and systems such as Jenkins, Hudson, GitLab, GitHub, etc.\n8. Experience with HTML5, CSS3, SASS/LESS, Bootstrap, and cross-browser and device development\n9. Solid understanding of object-oriented design and programming concepts, core JavaScript concepts like scope/closures, the event loop and asynchronous callbacks, promises.\n10. Strong database knowledge (table design, complex query creation, best practices)\nOriginally posted on Himalayas"
+    },
+    {
+      "id": "himalayas:oportun/software-engineer-incident-management-r14422",
+      "source": "himalayas",
+      "company": "Oportun",
+      "title": "Software Engineer, Incident Management (R14422)",
+      "url": "https://himalayas.app/companies/oportun/jobs/software-engineer-incident-management-r14422",
+      "location": "Mexico",
+      "workplace": "remote",
+      "region_hint": "latam",
+      "published_at": "2026-12-24T16:10:31.000Z",
+      "first_seen_at": "2026-12-25T10:17:57.527Z",
+      "date_confidence": "feed",
+      "employment_type": "Full Time",
+      "salary": null,
+      "hints": {
+        "years": [],
+        "mentions_react": false,
+        "mentions_typescript": true
+      },
+      "description": "Who We Are\nOportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually.\nThe Opportunity\nWe’re looking for a Software Engineer to join our Incident Management team within Engineering Ecosystem and build software solutions that help Oportun restore services faster, reduce recurring operational work, and improve production reliability.\nIn this role, you’ll design, develop, test, deploy, and maintain AI-powered automations and capabilities within Oportun ’s internal incident management portal. You’ll also actively participate in incident response, from initial alert and impact assessment through service recovery and post-incident follow-up.\nThis is a hands-on, AI-first engineering role. You’ll independently own software features and smaller projects, ship frequent production changes, and collaborate with experienced engineers on more complex technical designs and implementations.\nSuccess means delivering reliable automation and portal capabilities that increase the volume of work completed, accelerate incident response, improve operational quality, and reduce manual effort and operating costs.\nAt Oportun , we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in.\nWhat You'll Do\nYour day-to-day\n\n- You’ll personally design, develop, test, deploy, and maintain AI-powered incident management automations, taking ownership from problem definition through production support.\n\n- You’ll build and maintain Oportun ’s internal incident management portal, including user-facing features, APIs, integrations, and operational workflows.\n\n- You’ll integrate systems such as Rootly, Slack, ServiceNow, and monitoring tools through APIs and event-driven workflows.\n\n- You’ll automate recurring incident management activities, including assembling incident timelines, preparing status updates, identifying missing information, tracking corrective actions, and generating operational reports.\n\n- You’ll validate AI-generated outputs against incident records and other authoritative data sources, incorporating appropriate testing, failure handling, and human review into automated workflows.\n\n- You’ll ship frequent, tested production changes through version control, code reviews, automated testing, and continuous delivery practices.\n\n- You’ll monitor the software you own after deployment, troubleshoot defects, identify root causes, and resolve production regressions promptly.\n\n- You’ll triage alerts and escalations, investigate service disruptions, and coordinate incident response and recovery using established processes.\n\n- You’ll assess member and business impact, prioritize incidents according to severity criteria, and engage the appropriate technical teams, business owners, and processing partners when needed.\n\n- You’ll coordinate with application, platform, database, network, and other engineering specialists, escalating complex decisions or stalled recovery efforts when appropriate.\n\n- You’ll maintain accurate incident timelines, decisions, and actions, communicate timely updates to stakeholders, and verify service recovery before incident closure.\n\n- You’ll support post-incident reviews, track corrective actions through completion, and translate lessons learned into portal improvements, reusable automations, knowledge articles, and runbooks.\n\n- You’ll measure engineering and operational effectiveness across volume, speed, quality, and cost, including changes shipped, workflow completion time, incident response time, output accuracy, production regressions, manual effort, AI usage, and operating costs.\n\n- You’ll participate in a 24/7 on-call rotation following the required training, including incident response outside regular working hours.\n\n- You’ll collaborate with experienced incident responders and support business continuity and disaster recovery exercises.\n\nWho You Are\nThe right fit looks like this\nYou’re a hands-on software engineer who enjoys solving operational problems through code, automation, and practical applications of AI. You recognize opportunities to turn recurring manual work into reliable, reusable software solutions.\nYou take ownership of the features you build, from initial requirements through deployment and production support. You care about maintainable code, accurate outputs, reliable systems, and measurable improvements.\nYou’re comfortable working through unfamiliar technical problems and communicating clearly during time-sensitive situations. You know when to investigate independently, when to involve other specialists, and when to escalate.\nYou’re curious about AI and its potential to improve engineering and operational workflows, but you also understand the importance of testing, verification, security, and human judgment.\nYou're comfortable navigating complexity and don't wait for perfect information to move forward. You communicate clearly, give direct feedback, and expect the same in return.\nWhat You Bring\nSkills & experience\nRequired\n\n- Experience independently delivering software features or smaller projects from requirements through production, with a demonstrated ability to ship useful, tested changes promptly.\n\n- Hands-on software development experience using Python, JavaScript, TypeScript, Java, or a comparable programming language.\n\n- Solid understanding of data structures, algorithms, software design principles, debugging, and maintainable code.\n\n- Demonstrated hands-on experience building, testing, deploying, and maintaining working AI-po"
+    },
     {
       "id": "greenhouse:encora10:5336444007",
       "source": "greenhouse",
@@ -450,29 +654,6 @@
         "mentions_typescript": true
       },
       "description": "About FinStrat Management\n\nFinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.\nWe are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.\nThe Role\nWe are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions.\nThe ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.\nResponsibilities\n\n- Design, develop, and maintain scalable frontend applications using React and TypeScript.\n\n- Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.\n\n- Build interactive dashboards, chart-heavy interfaces, and financial data visualizations.\n\n- Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery.\n\n- Translate complex business requirements into intuitive and functional user experiences.\n\n- Develop reusable UI components and maintain scalable design systems.\n\n- Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs.\n\n- Optimize frontend performance, accessibility, responsiveness, and usability.\n\n- Take ownership of frontend development from initial design through production deployment.\n\nJob Requirements\nTechnical Qualifications\n\n-\n8+ years of professional experience in frontend engineering or UI/UX-focused software development.\n\n- Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS.\n\n- Strong UI/UX design skills with proficiency in Figma or similar design tools.\n\n- Proven experience building enterprise-grade, dashboard- and chart-heavy applications.\n\n- Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies.\n\n- Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions.\n\n- Experience with API integration, frontend architecture, state management, and reusable design systems.\n\n- Strong portfolio demonstrating UI/UX design and frontend development capabilities.\n\nPreferred Qualifications\n\n- Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications.\n\n- Familiarity with financial reporting, accounting workflows, and financial analytics.\n\n- Experience with Next.js, Tailwind CSS, and AWS.\n\n- Experience building interfaces for AI-powered applications and Agentic AI solutions.\n\n- Experience working in startups or fast-paced product development environments.\n\nSoft Skills\n\n- Strong sense of ownership and accountability.\n\n- Exceptional attention to detail and visual design sensibility.\n\n- Excellent analytical, creative, and problem-solving skills.\n\n- Strong communication and collaboration skills.\n\n- Self-starter with the ability to work independently.\n\n- Adaptable to emerging technologies and evolving business requirements.\n\nWhat We Offer\n\n- Fully remote working environment.\n\n- Competitive compensation.\n\n- Opportunity to shape an innovative proprietary accounting platform.\n\n- Exposure to AI-driven financial technology.\n\n- Professional growth and continuous learning opportunities.\n\nOriginally posted on Himalayas"
-    },
-    {
-      "id": "himalayas:nadia-solver/senior-full-stack-engineer-latin-america",
-      "source": "himalayas",
-      "company": "Nadia Solver",
-      "title": "Senior Full Stack Engineer, Latin America",
-      "url": "https://himalayas.app/companies/nadia-solver/jobs/senior-full-stack-engineer-latin-america",
-      "location": "Argentina, Brazil, Colombia, Mexico",
-      "workplace": "remote",
-      "region_hint": "brazil",
-      "published_at": "2026-12-17T02:28:53.000Z",
-      "first_seen_at": "2026-12-24T10:17:55.644Z",
-      "date_confidence": "feed",
-      "employment_type": "Full Time",
-      "salary": "2600 - 4200 USD monthly",
-      "hints": {
-        "years": [
-          7
-        ],
-        "mentions_react": true,
-        "mentions_typescript": true
-      },
-      "description": "Nadia Solver NG is hiring a Senior Full Stack Engineer to build AI-powered tools that help students learn. You'll work across the frontend, backend, and AI features of our learning platform. This is a fully remote, work from home role.\nAt a glance\n\n-\nPay: US$2,600 to US$4,200 per month\n\n-\nEmployment: Full-time, through Deel, our employer of record\n\n-\nLocation: Remote. You must live and be authorized to work in Mexico, Brazil, Argentina, or Colombia\n\n-\nHours: 8 hours a day overlapping with U.S. working hours\n\nAbout the role\nYou'll build new features, improve our platform, and work on AI-powered educational tools. We're looking for someone who enjoys solving problems, learning new technologies, and taking ownership of their work.\nWorking U.S. hours means you can collaborate with the team in real time.\nWhat you'll do\n\n- Build and maintain scalable web applications with responsive, user-friendly interfaces.\n\n- Build backend services and REST APIs, and design and optimize databases.\n\n- Integrate AI and large language models (LLMs) into our platform.\n\n- Improve application performance, security, and reliability.\n\n- Write clean, maintainable, and well-tested code, and troubleshoot technical issues.\n\n- Work with the team on new features and technical decisions.\n\nWhat you'll need\n\n- 7+ years of professional software development experience.\n\n- A bachelor's degree in Computer Science or equivalent practical experience.\n\n- Strong programming skills in JavaScript, TypeScript, or Python.\n\n- Experience with React, Next.js, or similar frontend frameworks.\n\n- Experience with backend development and API integration.\n\n- An understanding of application security and performance.\n\n- Strong problem-solving and communication skills.\n\nNice to have\nYou don't need any of these to apply.\n\n- Experience with OpenAI, Gemini, or other AI models.\n\n- Familiarity with retrieval-augmented generation (RAG) and AI-powered applications.\n\n- Experience with AWS, Azure, or Google Cloud.\n\n- Familiarity with Docker and Kubernetes.\n\n- Experience building Progressive Web Applications (PWAs).\n\n- Experience with EdTech or online learning platforms.\n\n- Experience optimizing applications for low-bandwidth environments.\n\nWhat we offer\n\n- Fully remote work in a flexible and supportive environment.\n\n- Opportunities to work with AI and modern technologies.\n\n- Freedom to share ideas and make technical decisions.\n\n- Opportunities for professional growth.\n\n- Meaningful work that helps students learn.\n\nAbout Nadia Solver NG\nNadia Solver NG is an EdTech company making education more accessible through AI and modern technology. We build AI-powered tools that help students with homework, personalized learning, practice questions, and exam preparation. Our goal is simple: make learning easier, smarter, and more accessible to everyone.\nOriginally posted on Himalayas"
     }
   ]
 }
